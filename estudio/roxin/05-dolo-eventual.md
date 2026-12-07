@@ -2,13 +2,13 @@
 
 # Roxin, episodio 5. El dolo eventual
 
-Hoy vemos cómo Roxin separa el dolo eventual de la imprudencia consciente. Es el punto donde más casos se discuten: el autor no quería el resultado, pero lo vio venir. Para el caso final importa porque de esa frontera depende si el hecho es doloso o imprudente.
+Hoy vemos cómo Roxin separa el dolo eventual de la imprudencia consciente. El autor no quería el resultado, pero lo vio venir. Para el caso final importa porque de esa frontera depende si el hecho es doloso o imprudente.
 
 ## Dónde estamos
 
 Estamos en el tipo subjetivo. Ya sabemos que Roxin entiende la imputación objetiva como algo más que causalidad. En este ensayo dice lo mismo del dolo: la imputación al dolo es más que un resultado psicológico.
 
-El problema es este. Hay un dolo eventual, en latín dolus eventualis, cuando el autor no busca el resultado pero cuenta con la posibilidad de que ocurra. Hay imprudencia consciente cuando también ve esa posibilidad, pero confía en que no pasará. Las dos situaciones se parecen mucho por dentro. Y la diferencia de pena es enorme.
+El problema es este. Hay un dolo eventual, en latín dolus eventualis, cuando el autor no busca el resultado pero cuenta con la posibilidad de que ocurra. Hay imprudencia consciente cuando también ve esa posibilidad, pero confía en que no pasará. Las dos situaciones se parecen mucho por dentro. Y la diferencia de pena es grande.
 
 ## El dolo no es un dato puramente psicológico
 
@@ -20,7 +20,7 @@ Roxin dice que esa división se fue relativizando. Cada vez más, las dos corrie
 
 Para Roxin, actúa con dolo eventual quien se ha decidido a favor de una posible lesión del bien jurídico. Esa es la idea central. Quien actúa así, aunque sea por necesidad o de manera eventual, se decidió contra el bien jurídico protegido.
 
-Dos aclaraciones. La primera: esa decisión no es un acto reflexivo, como una resolución tomada con calma. Se juzga con parámetros normativos, como todos los conceptos jurídicos. Por eso Roxin dice que quien reconoce claramente la posibilidad del resultado y, por indiferencia, no toma posición ni se aparta de lo que hace, ya se decidió en contra del bien jurídico.
+Dos aclaraciones. La primera: no es un acto reflexivo, como una resolución tomada con calma. Se juzga con parámetros normativos, como todos los conceptos jurídicos. Roxin dice que quien reconoce claramente la posibilidad del resultado y, por indiferencia, no toma posición ni se aparta de lo que hace, ya se decidió en contra del bien jurídico.
 
 La segunda: la decisión se juzga mirando todo el hecho. Roxin pide ponderar todas las circunstancias objetivas y subjetivas relevantes para la actitud del autor. No alcanza con un solo criterio, aunque sea importante.
 
@@ -30,7 +30,7 @@ La segunda: la decisión se juzga mirando todo el hecho. Roxin pide ponderar tod
 
 Roxin usa un caso del Tribunal Federal alemán. Un hombre cuidaba al hijo de un año de su novia. Lo había cuidado bien otras veces y también esa noche. Pero se enojó por los gritos, le pegó varias veces en la cabeza, le dio de comer un plátano y, cuando el niño volvió a gritar, le dio un golpe fuerte con el canto de la mano en la nuca y la sien. Tenía formación de karateca. El niño murió. El hombre intentó reanimarlo sin éxito.
 
-¿Homicidio con dolo eventual o homicidio imprudente? Con la doctrina del peligro de dolo, que veremos enseguida, el caso se resuelve rápido: homicidio doloso. El Tribunal Federal, en cambio, se inclina por el homicidio imprudente. Dice que saber que la conducta es peligrosa no prueba que el autor aceptara el resultado.
+¿Homicidio con dolo eventual o homicidio imprudente? Con la doctrina del peligro de dolo, que veremos enseguida, sería homicidio doloso. El Tribunal Federal se inclina por el homicidio imprudente: saber que la conducta es peligrosa no prueba que el autor aceptara el resultado.
 
 Roxin comparte esa solución. Pesan varias circunstancias: nunca había mostrado violencia parecida, se comportaba con cuidado con el niño, estaba afectivamente excitado, le dio de comer en medio de los dos maltratos, intentó reanimarlo. Además no tenía un motivo comprensible para querer la muerte. Y había razones fuertes en contra: el umbral inhibitorio más alto del homicidio doloso, que el Tribunal Federal siempre destaca, y que el descubrimiento era seguro cuando volviera la madre del niño.
 
@@ -64,11 +64,11 @@ Un ejemplo es la sentencia de 1971: disparo a la parte superior del vientre desd
 
 Las señales del enunciado son estas: el sujeto no quería la muerte o la lesión, pero la acción era peligrosa y el resultado ocurrió. Ahí aparece la pregunta por dolo eventual o imprudencia consciente.
 
-Primero, medí el peligro que el autor reconoció. Es un dato importante, pero no el único. Segundo, no te quedes ahí: mirá todo el hecho. Su personalidad y conducta previa, el motivo, el estado afectivo, lo que hizo durante y después. Por ejemplo, si pidió ayuda o intentó reanimar. Tercero, preguntate si de todo eso surge que se decidió, aunque fuera eventualmente, a favor de la lesión del bien jurídico, o si es plausible que confiara en que no pasaría nada. Cuarto, si hay indiferencia total frente al resultado, eso apunta a la decisión contra el bien jurídico. Y no cambies los hechos: trabajá solo con los datos que da el enunciado.
+Primero, medí el peligro que el autor reconoció. Es importante, pero no el único dato. Segundo, mirá todo el hecho: personalidad y conducta previa, motivo, estado afectivo, lo que hizo durante y después, por ejemplo si pidió ayuda o intentó reanimar. Tercero, preguntate si de todo eso surge que se decidió, aunque fuera eventualmente, a favor de la lesión del bien jurídico, o si es plausible que confiara en que no pasaría nada. Cuarto, si hay indiferencia total frente al resultado, eso apunta a la decisión contra el bien jurídico. Y no cambies los hechos: trabajá solo con los datos que da el enunciado.
 
 ## Resumen en tres ideas
 
-Una. Para Roxin el dolo eventual es la decisión a favor de una posible lesión del bien jurídico, y esa decisión se juzga con parámetros normativos, no como un dato psicológico desnudo.
+Una. Para Roxin el dolo eventual es la decisión a favor de una posible lesión del bien jurídico, juzgada con parámetros normativos.
 
 Dos. Esa decisión se deduce de la valoración global de todas las circunstancias objetivas y subjetivas, no solo de la magnitud del peligro.
 
@@ -92,6 +92,6 @@ Pregunta tres. Nombrá dos críticas de Roxin a la doctrina del peligro de dolo.
 
 [PAUSA]
 
-Respuesta: por ejemplo, que restringe el dolo cuando alguien tiene la intención de matar pero con poca chance, y que imputa dolo automáticamente una vez admitido el peligro, sin mirar el resto de los hechos. También que no ofrece un parámetro claro y que choca con la ley.
+Respuesta: por ejemplo, que restringe el dolo cuando hay intención de matar pero poca chance, y que imputa dolo automáticamente sin mirar el resto de los hechos. También que no da un parámetro claro y que choca con la ley.
 
 Fin del episodio 5. En el próximo: El error.

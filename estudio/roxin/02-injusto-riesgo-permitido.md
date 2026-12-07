@@ -12,9 +12,9 @@ Durante mucho tiempo se respondió con la causación del resultado, o con la fin
 
 ## El injusto como afección de un bien jurídico
 
-Roxin arranca con una frase de Jescheck: el bien jurídico es la base reconocida de la estructura y de la interpretación de los tipos. Él la toma como punto de partida. No define en ese ensayo qué es un bien jurídico. Tampoco decide si el concepto sirve para criticar al legislador, ni si existen tipos que no protegen ningún bien jurídico. Esas cuestiones las deja abiertas.
+Roxin arranca con una frase de Jescheck: el bien jurídico es la base reconocida de la estructura y de la interpretación de los tipos. Él la toma como punto de partida. No define en ese ensayo qué es un bien jurídico. Deja abiertas si el concepto sirve para criticar al legislador y si hay tipos sin bien jurídico.
 
-Lo que sí afirma es que, por regla general,, el injusto penal se presenta como una afección de bienes jurídicos. Afección quiere decir lesión o puesta en peligro. Los ejemplos que da son la vida, la integridad corporal y el patrimonio. También menciona bienes de la generalidad, como la moneda o la administración de justicia.
+Lo que sí afirma es que, por regla general, el injusto penal se presenta como una afección de bienes jurídicos. Afección quiere decir lesión o puesta en peligro. Los ejemplos que da son la vida, la integridad corporal y el patrimonio. También menciona bienes de la generalidad, como la moneda o la administración de justicia.
 
 Roxin dice que esto suena trivial, pero no lo es, porque hay teorías que ubican el injusto en otro lado.
 
@@ -34,7 +34,7 @@ La regla de equilibrio es esta. Si prevalece el interés de seguridad, hay un ri
 
 El ejemplo más fácil que usa Roxin es el tráfico rodado. Los autos son un riesgo para la vida, la salud y los bienes. Pero prohibir manejar restringiría demasiado la libertad de movimiento y la calidad de vida de las personas modernas. Al ponderar, resulta que hasta cierta medida prevalece la libertad de acción. Esa medida está marcada por el cumplimiento de las reglas de tránsito fijadas por ley. Más allá de ese límite el riesgo está prohibido, y las consecuencias dañinas que salgan de él se imputan al conductor como acción típica.
 
-Roxin agrega otro caso, de una sentencia del Tribunal Federal alemán publicada pocos meses antes. Un médico de una clínica psiquiátrica dejó salir sin vigilancia a un preso muy peligroso. El preso cometió después varios asesinatos. Había que ponderar el interés de seguridad de la generalidad contra el derecho terapéutico del paciente. Había muchos indicadores de riesgo no permitido: se infringieron disposiciones legales y el principio de confianza no operaba, porque la inclinación al hecho era reconocible. Por eso los asesinatos se le imputan al médico como homicidios culposos.
+Roxin agrega un caso del Tribunal Federal alemán. Un médico de una clínica psiquiátrica dejó salir sin vigilancia a un preso muy peligroso. El preso cometió después varios asesinatos. Había que ponderar la seguridad de la generalidad contra el derecho terapéutico del paciente. Había muchos indicadores de riesgo no permitido: se infringieron disposiciones legales y el principio de confianza no operaba, porque la inclinación al hecho era reconocible. Por eso los asesinatos se le imputan al médico como homicidios culposos.
 
 De acá Roxin saca una conclusión sobre la causalidad. Es una condición necesaria del injusto, pero no alcanza. Y la finalidad es solo un elemento del injusto doloso, no de todo injusto.
 
@@ -50,7 +50,7 @@ Además, la realización del riesgo no es un simple hecho. Depende del fin de pr
 
 Roxin repasa tres posiciones para mostrar que su punto de partida rinde más.
 
-Primero, el finalismo moderado de Welzel. Al principio Welzel excluía del tipo, con la adecuación social, las conductas que no creaban un riesgo relevante. Roxin dice que bastaba descomponer esa idea difusa en los criterios precisos de la imputación objetiva. Después Welzel pasó a una finalidad de las leyes del ser, sin valoración alguna. Su ejemplo: quien manda a otro al bosque con una tormenta, esperando que lo alcance un rayo. Welzel decía que faltaba el dolo, porque había deseo y no voluntad de realización. Roxin responde que la explicación exacta es otra. El autor no creó ningún riesgo jurídicamente relevante, y por eso el resultado no se le imputa como homicidio.
+Primero, el finalismo moderado de Welzel. Al principio Welzel excluía del tipo, con la adecuación social, las conductas que no creaban un riesgo relevante. Roxin dice que bastaba precisar esa idea con los criterios de la imputación objetiva. Después Welzel pasó a una finalidad de las leyes del ser, sin valoración alguna. Su ejemplo: quien manda a otro al bosque con una tormenta, esperando que lo alcance un rayo. Welzel decía que faltaba el dolo, porque había deseo y no voluntad de realización. Roxin responde que la explicación exacta es otra. El autor no creó ningún riesgo jurídicamente relevante, y por eso el resultado no se le imputa como homicidio.
 
 Segundo, la orientación subjetivo-monista, que ve el injusto solo en el desvalor de la acción. Roxin la rechaza. Dice que si el injusto es solo la representación del autor, que incluso puede ser errónea, se pierde su dimensión social y el equilibrio entre protección y libertad. Contesta sus dos argumentos. El Derecho no prohíbe resultados como sucesos causales, pero sí la realización de riesgos no permitidos. Y cuando el resultado responde a las reglas de imputación, es obra del autor y no azar.
 
@@ -60,11 +60,11 @@ Tercero, Jakobs. Roxin reconoce que se acerca a su concepción, porque incluye e
 
 La primera es la tentativa inidónea. La explica con la puesta en peligro de bienes jurídicos, que es una forma menor de afección. Vista desde el momento de actuar, por regla general también es peligrosa. En cambio, castigar la tentativa que desde el principio era inocua es, para Roxin, una anomalía que no se concilia con la protección de bienes jurídicos. Dice que debe derogarse.
 
-La segunda es el conocimiento especial. El caso de Jakobs es un estudiante de biología que trabaja de mozo. Descubre una fruta venenosa en una ensalada exótica gracias a lo que aprendió en la facultad, y sirve la ensalada igual. El comensal muere. Roxin dice que, si la tarea del Derecho penal es proteger bienes jurídicos, no hay dudas. El mozo creó un riesgo mortal para la vida del comensal, y ese riesgo se realizó en el resultado. La solución de Jakobs, que niega el homicidio porque como mozo no debía aportar sus conocimientos universitarios, no lo convence. No entiende qué interés habría en no calificar como homicidio doloso un hecho totalmente innecesario y fácil de evitar.
+La segunda es el conocimiento especial. El caso de Jakobs es un estudiante de biología que trabaja de mozo. Descubre una fruta venenosa en una ensalada exótica gracias a lo que aprendió en la facultad, y sirve la ensalada igual. El comensal muere. Para Roxin, si la tarea del Derecho penal es proteger bienes jurídicos, no hay dudas. El mozo creó un riesgo mortal para la vida del comensal, y ese riesgo se realizó en el resultado. La solución de Jakobs, que niega el homicidio porque como mozo no debía aportar sus conocimientos universitarios, no lo convence. No entiende qué interés habría en no calificar como homicidio doloso un hecho totalmente innecesario y fácil de evitar.
 
 ## Cómo usarlo en el caso final
 
-Las señales del enunciado son una conducta de riesgo cotidiano, como manejar, operar o dar una autorización, y un resultado lesivo. Ahí se activa este tema. Primero identificá el bien jurídico afectado y si hubo lesión o puesta en peligro. Después preguntate si la conducta creó un riesgo no permitido. Para eso ponderá seguridad contra libertad y fijate si se cumplieron las reglas de cuidado. Finalmente, verificá si ese riesgo es el que se realizó en el resultado, mirando el fin de protección de la norma de cuidado. Si el autor tenía un conocimiento especial, el ejemplo de la ensalada muestra que Roxin igual mira si creó el riesgo para el bien jurídico.
+Las señales del enunciado son una conducta de riesgo cotidiano, como manejar, operar o dar una autorización, y un resultado lesivo. Ahí se activa este tema. Primero identificá el bien jurídico y si hubo lesión o puesta en peligro. Después preguntate si la conducta creó un riesgo no permitido. Para eso ponderá seguridad contra libertad y fijate si se cumplieron las reglas de cuidado. Finalmente, verificá si ese riesgo es el que se realizó en el resultado, mirando el fin de protección de la norma de cuidado. Si el autor tenía un conocimiento especial, el ejemplo de la ensalada muestra que Roxin igual mira si creó el riesgo para el bien jurídico.
 
 ## Resumen en tres ideas
 
@@ -80,7 +80,7 @@ Primera pregunta. Según Roxin, ¿cuál es la categoría central del injusto pen
 
 [PAUSA]
 
-Respuesta. La categoría central es la realización de un riesgo no permitido sobre un bien jurídico. La causalidad es una condición necesaria, pero no suficiente. Que una causación de muerte sea una acción de matar se decide de manera normativa, mirando si se respetó o se infringió el riesgo permitido.
+Respuesta. Es la realización de un riesgo no permitido sobre un bien jurídico. La causalidad es condición necesaria, pero no suficiente: que una causación de muerte sea una acción de matar se decide de manera normativa, según se haya respetado o no el riesgo permitido.
 
 Segunda pregunta. ¿Cómo explica Roxin, con el tráfico rodado, el equilibrio entre seguridad y libertad?
 
@@ -92,6 +92,6 @@ Tercera pregunta. En el caso del conductor que había superado la velocidad pero
 
 [PAUSA]
 
-Respuesta. Porque el fin de protección del límite de velocidad no abarca ese caso. El límite quiere evitar la falta de margen de maniobra y la mayor violencia del choque. En el ejemplo esos peligros no existían, y el choque era objetivamente inevitable. Falta entonces la tipicidad objetiva de las lesiones.
+Respuesta. Porque el fin de protección del límite de velocidad no abarca ese caso. El límite quiere evitar la falta de margen de maniobra y la mayor violencia del choque. Esos peligros no existían, y falta la tipicidad objetiva de las lesiones.
 
 Fin del episodio 2. En el próximo: imputación objetiva y prohibición de regreso.

@@ -21,3 +21,4 @@ Thumbs.db
 
 # Audios de estudio (se regeneran con scripts/md_to_audio.py; se pasan al celular por Drive)
 estudio/**/*.mp3
+!estudio/**/RESUMEN_*.pdf
