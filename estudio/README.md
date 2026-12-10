@@ -24,16 +24,37 @@ acción, omisión ni imprudencia como temas propios (el libro no les dedica ensa
 | 09 | Tentativa: fundamento, comienzo, desistimiento, tentativa inidónea | 199-246 |
 | 10 | Autoría y participación: dominio del hecho, de la organización, complicidad | 247-297 |
 
+## Frister — *Derecho Penal. Parte General* (`estudio/frister/`)
+
+Manual completo de Parte General: la serie sigue el orden del libro (caps. 2-3, 7-20, 22-29).
+Desde la p. 163 el texto viene de OCR, así que algún pasaje puede tener ruido; los guiones usan
+solo lo legible. Resumen para leer: `RESUMEN_FRISTER.pdf`.
+
+| Nº | Tema | Páginas del libro |
+|----|------|-------------------|
+| 01 | Fundamentos: culpabilidad como autodeterminación y estructura del delito | 67-86, 148-158 |
+| 02 | Acción, tipo y causalidad | 161-197 |
+| 03 | Imputación objetiva | 201-217 |
+| 04 | Dolo y error de tipo | 221-248 |
+| 05 | Imprudencia | 249-262 |
+| 06 | Justificación en general y consentimiento | 265-318 |
+| 07 | Legítima defensa y estado de necesidad | 322-360 |
+| 08 | Culpabilidad: imputabilidad, error de prohibición y exigibilidad | 364-404 |
+| 09 | El delito de omisión | 425-459 |
+| 10 | Tentativa y desistimiento | 455-527 |
+| 11 | Autoría: coautoría y autoría mediata | 533-605 |
+| 12 | Participación: instigación y complicidad | 609-635, 644-646 |
+
 ## Próximas series
-Otto, Wessels, Frister, Hilgendorf, Jakobs: misma mecánica, con los temas según el índice de cada libro.
+Otto, Wessels, Hilgendorf, Jakobs: misma mecánica, con los temas según el índice de cada libro.
 Antes de armar una serie, verificar que el `.txt` del autor esté completo (el de Roxin estaba cortado
-en la página ~120 y se reextrajo del PDF de Drive).
+en la página ~120 y el de Frister en la 163; los dos se completaron desde el PDF de Drive).
 
 ## Cómo generar los audios
 
 ```
 python3 -m pip install edge-tts
-for f in estudio/roxin/*.md; do python3 scripts/md_to_audio.py "$f"; done
+for f in estudio/roxin/[0-9]*.md; do python3 scripts/md_to_audio.py "$f"; done
 ```
 
 Opciones: `--voz es-AR-ElenaNeural` (voz de mujer), `--rate +10%` (más rápido), `--pausa 8`

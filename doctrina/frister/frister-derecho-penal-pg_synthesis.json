@@ -2,105 +2,368 @@
   "autor": "Helmut Frister",
   "obra": "Derecho Penal. Parte General",
   "edicion": "Traducción de la 4.ª edición alemana (2009), Editorial Hammurabi, 2011",
-  "linea_teorica": "Teoría funcional-normativa de la imputación con énfasis en la capacidad de auto-determinación como concepto normativo (no psicológico). Proximidad a concepciones de Roxin sobre imputación objetiva y teoría del dominio del hecho.",
+  "linea_teorica": "Prevención general positiva como fin de la pena; culpabilidad como capacidad de autodeterminación entendida como presupuesto normativo de la vida social (no como libertad psíquica). En el tipo: imputación objetiva por riesgo jurídicamente reprobado, dolo como decisión consciente sin elemento volitivo autónomo (teoría de la posibilidad), imprudencia como error de tipo evitable medido por la capacidad individual. Teoría limitada de la culpabilidad. Criterio propio de coautoría (ejecución de propia mano o competencia interna en la decisión) en lugar del dominio del hecho global.",
   "overview": "Manual sistemático que expone la Parte General del Derecho Penal alemán de forma ilustrativa y coherente, resolviendo problemas similares sin contradicciones valorativas. Eje central: la teoría general del delito bajo el principio de culpabilidad entendido como postulado normativo de auto-determinación. Abarca fundamentos (pena, culpabilidad, legalidad), estructura del delito (acción, tipicidad, antijuridicidad, culpabilidad), formas especiales (omisión, tentativa, autoría y participación) y consecuencias jurídicas.",
-  "tesis_central": "La culpabilidad se fundamenta en la capacidad de auto-determinación del agente, entendida no como hecho psicológico sino como construcción social y normativa. El Derecho penal sólo puede imponer pena sobre conductas auto-determinadas que lesionen materialmente bienes jurídicos, respetando los límites del principio de legalidad. La imputación del resultado al sujeto requiere concurrencia de causalidad, imputación objetiva (riesgo jurídicamente reprobado) y dolo o imprudencia.",
+  "tesis_central": "La pena se legitima por prevención general positiva y presupone una conducta autodeterminada que lesione materialmente un bien jurídico. El ilícito tiene dos caras: disvalor del acontecer (tipo objetivo: causación imputable de un riesgo jurídicamente reprobado) y disvalor de motivación (dolo como decisión consciente a favor del acontecer típico, o imprudencia como desconocimiento evitable). La estructura del delito es un método de análisis, no fuente de Derecho.",
   "estructura_delito": {
-    "accion": "La acción es el fundamento del análisis de la tipicidad. Frister concibe la acción como conducta causante de un resultado o como omisión de impedir un resultado cuando existe obligación de garante. La acción presupone movimiento corporal conducible por la voluntad, distinto de sucesos de la naturaleza. Nexo causal entre conducta y resultado es necesario pero insuficiente: requiere además imputación objetiva.",
-    "tipicidad_objetiva": "Estructura compuesta por: (1) conducta típica (acción u omisión), (2) resultado típico (en delitos de resultado), (3) elementos del tipo objetivo (circunstancias, cualidades). La tipicidad objetiva es condición de la tipicidad en su conjunto; su ausencia excluye tipicidad subjetiva. Los elementos del tipo pueden ser descriptivos (perceptibles empíricamente) o normativos (requieren valoración jurídica).",
-    "imputacion_objetiva": "Teoría del riesgo permitido: un resultado es objetivamente imputable cuando (1) el comportamiento crea un riesgo jurídicamente relevante, (2) no es permitido por el ordenamiento (riesgos permitidos se excluyen), (3) se realiza el riesgo en el resultado concreto, no mediante despliegue causal hipotético. Crítico: fin de protección de la norma de deber; acciones de terceros y del lesionado pueden interrumpir la imputación objetiva si son autónomas o si el deber no las abarcaba. Realización del riesgo reprobado es determinante.",
-    "tipicidad_subjetiva_dolo": "Dolo como decisión consciente en favor del acontecer típico. Frister rechaza elemento volitivo adicional (no requiere 'querer'); basta la representación. Dolo contiene: (a) conocimiento de los elementos fácticos del tipo, (b) conciencia de la realización (no basta representación calificada de posibilidad: debe haber representación de realización). Clases: dolo directo (intención inmediata), dolo directo de segundo grado (aceptación consciente), dolo eventual (representación de posibilidad con indiferencia-—pero NO mero dolo eventual de imprudencia consciente). En imprudencia: no hay dolo, sino incumplimiento del deber de cuidado conocible.",
-    "error_de_tipo": "Error sobre elementos fácticos del tipo excluye el dolo (error de tipo esencial). Si es evitable, subsiste delito imprudente si el hecho es punible a título de imprudencia. Error ineversable excluye responsabilidad penal. No hay error de tipo cuando el autor ignora elementos normativos (para estos rige regla especial). Error sobre causalidad es error de tipo si afecta representación de realización.",
-    "antijuridicidad": "Juicio de valor sobre la acción típica: declara que el hecho viola el ordenamiento jurídico. La antijuridicidad es divisible: un mismo hecho puede ser típico pero justificado (p. ej., legítima defensa). Estructura de causas de justificación: (1) tipo permisivo objetivo (situación de hecho justificante: agresión, peligro, consentimiento), (2) tipo permisivo subjetivo (conocimiento de requisitos). Frister adopta estructura cerrada de justificaciones: consentimiento, legítima defensa, estado de necesidad justificante, derechos de función pública. Cumplimiento del deber es causa de justificación.",
-    "culpabilidad": "Reproche personal basado en capacidad de auto-determinación. Presupuestos: (1) imputabilidad (capacidad de comprensión y conducción conforme a derecho; §§ 19-21 StGB), (2) consciencia de ilicitud (posibilidad de comprender que el hecho es antijurídico; § 17 StGB), (3) exigibilidad (ausencia de estado de necesidad exculpante; § 35 StGB). Frister subraya que auto-determinación es construcción normativa preconfigurada por la vida social, no dato psicológico. La culpabilidad es grado del reproche, no binario sino variable según intensidad de decisión y circunstancias.",
-    "error_de_prohibicion": "Error sobre la antijuridicidad del hecho (consciencia del ilícito). Si es inevitable, excluye culpabilidad. Si es evitable, modifica culpabilidad (§ 17 StGB): depende de si el autor pudo conocer, en la situación concreta, que el hecho era antijurídico. Criterio: capacidad de información técnica del sujeto (no equivale a conocimiento jurídico profesional). Error de prohibición en delito imprudente: requiere consciencia de violación de deber de cuidado.",
-    "tentativa": "Punible desde el comienzo de ejecución (§ 22 StGB). Comienzo de ejecución requiere: (1) decisión al hecho (plan delictivo firme), (2) inmediatez (inicio de realización típica). Frister distingue entre tentativa acabada (todo ejecutado conforme al plan pero falta resultado) e inacabada. Tentativa inidónea es punible si el autor cree erróneamente en la idoneidad del medio; si sabe de la inidoneidad, subsiste tentativa (error sobre capacidad de ejecución no excusa). Desistimiento antes de comienzo de ejecución exime de pena por tentativa. Desistimiento en tentativa inacabada extingue punibilidad si es voluntario (§ 24 StGB). Tentativa acabada: punible aunque sea voluntario el abandono si logra impedir la consumación.",
-    "autoria_participacion": "Distinción entre autoría (dominio del hecho) y participación (accesoriedad). Autoría directa: quien realiza personalmente el tipo. Coautoría: comunidad del actuar (plan común vinculante, decisión común, necesidad de intervención). Autoría mediata: utilizar a otro como instrumento (dominio de la voluntad mediante coacción o error). Participación: complicidad (contribución a tipo ajeno) e instigación (determinación consciente a comisión del delito). Elemento personal especial: delitos que requieren cualidades especiales del autor (p. ej., funcionario) limita coautoría y requiere complicidad si partícipe no reúne cualidad.",
-    "dolus_generalis": "Frister trata desviaciones del curso causal representado: si curso fáctico diverge del representado por el dolo pero resultado coincide, es imputable al dolo si la desviación no excede el ámbito de protección de la norma. Error sobre objeto del hecho (aberratio ictus) o persona (error in persona): si el resultado se produce sobre bien jurídico similar, es imputable; si sobre bien distinto, no hay dolo consumado.",
-    "imprudencia": "Contraparte del dolo: conocibilidad del peligro en lugar de representación. Estructura: (1) incumplimiento del deber de cuidado, (2) conocibilidad individual para el sujeto (no baremo abstracto), (3) resultado típico causalmente conectado. Clases: imprudencia inconsciente (sin conocimiento del peligro evitable), consciente (con conocimiento pero convicción erróneo de evitar resultado). Imprudencia no admite grados (no hay imprudencia leve/grave en estructura, sólo si ley lo contempla)."
+    "fundamentos_culpabilidad": "Frister sigue la prevención general positiva: la pena mantiene en la generalidad el reconocimiento interno de la norma infringida, neutralizando la contradicción a la vigencia de la norma con un mal proporcionado al ilícito. Valora que la ejecución se oriente a que el interno viva sin delitos, aunque la pena rara vez resocialice. El principio de culpabilidad exige que no haya pena sin culpabilidad y que la gravedad no supere su medida; tiene rango constitucional y vincula al legislador. Con la prevención general positiva, pena necesaria y pena merecida coinciden. Distingue dos aspectos. Primero, la conducta autodeterminada (principio de culpabilidad formal): la capacidad de autodeterminación no es una capacidad psíquica real de decidir distinto (libertad de voluntad en ese sentido no existe, por razones de teoría del conocimiento), sino un presupuesto de la vida social basado en el reconocimiento recíproco de autonomía. Sus parámetros surgen de la interacción social (conducta conducible por una decisión de voluntad de cierta calidad formal; excluye niños pequeños, enfermos mentales, ebrios totales) y la ley los concreta en las zonas grises. Segundo, el ilícito material: una conducta lo es si contradice las condiciones del desarrollo de la personalidad en igualdad de derechos; esas condiciones son los bienes jurídicos (individuales y de la generalidad; el consentimiento justifica en los individuales salvo vida y lesiones graves, no en los de la generalidad). Defiende los delitos de peligro abstracto con condiciones (bien importante, conducta peligrosa en la mayoría de los casos, pena adecuada). Una conducta que no perjudica a otros, aunque inmoral, no es ilícito material. La culpabilidad exige además prueba: rige in dubio pro reo, también respecto de hechos que exculpan.",
+    "sistema_delito": "Para Frister la estructura del delito no es fuente de Derecho sino una secuencia metódicamente conveniente que impide pasar por alto puntos y permite soluciones uniformes con conceptos generales como dolo y causalidad; no resuelve problemas materiales. No toma partido en la discusión sobre la estructura correcta y adopta la predominante. Parte de la culpabilidad por el hecho individual y de la cuestión de subsunción (conducta concreta y ley penal precisas). Tres pasos. Primero, el tipo (descripción de la Parte especial más reglas de la Parte general como autoría, participación y comisión por omisión), donde hoy se analiza ya el dolo, no en la culpabilidad. Segundo, la antijuridicidad: no se fundamenta positivamente, solo se verifica que no haya causa de justificación (consentimiento, legítima defensa, estado de necesidad, atribuciones del Derecho público, de todo el ordenamiento). Tipo y antijuridicidad forman el ilícito. Tercero, la culpabilidad como reproche personal del ilícito: capacidad de culpabilidad, conciencia potencial del ilícito y exigibilidad. Algunos delitos suman condiciones objetivas de punibilidad o causas de exclusión de la pena. Clasifica los delitos en comisión y omisión (omisión impropia con posición de garante), dolosos e imprudentes, consumación, tentativa y preparación, autoría y participación (accesoriedad limitada). Crimen y delito se distinguen solo por el mínimo de la pena: un año o más es crimen.",
+    "accion": "Frister define la acción como movimiento corporal que depende de la voluntad. No la trata como nivel autónomo: es parte de la situación de hecho del tipo y se subsume en él, como primer filtro. Las teorías de la acción (causal, final, social, personal) discuten la esencia de la conducta humana y no qué situaciones fundan el análisis del tipo, por lo que las considera poco productivas. El requisito de movimiento corporal distingue actuar de omitir y sobre todo de pensar (principio de que el pensamiento que no trasciende no es hecho punible). La dependencia de la voluntad se funda en el principio de culpabilidad. No hay acción en sueño, inconsciencia, ataque epiléptico, ni cuando la persona es movida (pasajero empujado en un accidente; gerente cuya mano es guiada a la fuerza). Solo la vis absoluta excluye la acción; la vis compulsiva (golpes, pistola) deja un movimiento voluntario y se trata en antijuridicidad o culpabilidad. Los actos reflejos no son acciones (a lo sumo omisión si se podía frenar). Los automatismos (caso de la conductora de Frankfurt que esquiva un animal) sí son acciones, porque es posible un control voluntario con una decisión contraria; que no se alcance a reconocer el defecto es cuestión de conocibilidad, relevante recién en la imprudencia. Si el movimiento final no es controlable, el tipo puede cumplirse por una acción anterior controlable (caso de quien escala una fachada y cae sobre un espectador). Varios movimientos necesarios para una realización del tipo, o varios actos inmediatos de la misma naturaleza contra el mismo bien jurídico de la misma persona, forman una sola acción, según se perciban como unidad en la vida social.",
+    "tipicidad_objetiva": "El tipo objetivo comprende los elementos que describen un hecho externo a la psiquis de quien se juzga; el tipo subjetivo, los internos. La distinción se hace desde la perspectiva de quien se juzga (el dolo del autor es externo para el instigador) y ordena el análisis: primero objetivo, luego subjetivo. El tipo objetivo describe el disvalor del acontecer y el subjetivo el disvalor de motivación; Frister evita los rótulos disvalor de resultado y de acción para este par porque se usan también en otro sentido. Los elementos del tipo objetivo se averiguan por interpretación de cada descripción legal, no por un esquema general. Distingue delitos de actividad (se castiga ejecutar una acción) y de resultado (se castiga producir un resultado más allá de la acción; incluyen los de peligro concreto). En los de resultado hay que verificar si el resultado fue causado por la acción en forma imputable, misión central de la teoría del tipo objetivo; casi todos los delitos son de resultado, basta cualquier movimiento voluntario que cause la muerte, por ejemplo. Otras divisiones: delitos de estado y permanentes, generales y especiales. En el tipo subjetivo, el dolo de tipo es el conocimiento de todo el acontecer descripto por el tipo objetivo; el desconocimiento de una circunstancia excluye el dolo. Puede haber además intenciones y motivos adicionales según el delito.",
+    "causalidad": "Frister rechaza la teoría de la equivalencia como único criterio, porque vuelve ilimitado el tipo objetivo (los padres del homicida habrían causado la muerte); exige causalidad más una causación jurídicamente reprobada (imputación objetiva, próximo episodio). Mantiene la fórmula de la condicio sine qua non: la acción es causal si no puede suprimirse mentalmente sin que desaparezca el resultado. Rechaza la teoría de la condición ajustada a una ley porque deja sin definir qué es causa y decide los casos difíciles por sentimiento jurídico. En causalidad alternativa (dos dosis mortales independientes) rechaza la regla adicional de la opinión dominante, que equivale a abandonar la causa como condición necesaria: las acciones aisladas no son causa y solo cuentan como conjunto si hay actuación en común (coautoría); el que sabe que su acción no importa no tiene dolo de matar con ella. En causas de reserva, el curso aparentemente anticipado puede estar causado por el otro (caso de los martillazos y el cadáver colgado). La identidad del resultado se define por el disvalor típico que afecta al bien jurídico, no por su forma concreta: acortar la vida es causar la muerte; retrasar o atenuar el resultado no. Las causas naturales de reserva (un alud) se agregan mentalmente; las acciones humanas de reserva aún no realizadas no, salvo las conformes a Derecho que sean jurídicamente obligatorias. La causa alternativa ya actuada se trata como curso natural. Probar la causalidad no exige leyes causales estrictas, sino una regla general de experiencia, ausencia de otra causa posible: admite la causalidad transmitida psíquicamente (amenaza y huida) y la prueba estadística significativa (spray para cuero). En cursos hipotéticos (salvamento omitido) basta probabilidad lindante con la seguridad.",
+    "imputacion_objetiva": "Para Frister un resultado es objetivamente imputable solo si la acción creó un riesgo jurídicamente reprobado y ese riesgo se realizó en el resultado tal como ocurrió. El riesgo permitido se determina por ponderación de intereses: pesa el valor de la libertad de hacer esa clase de acción (no la utilidad en el caso concreto) contra el riesgo para el bien jurídico; muchas veces hay parámetros legales (p. ej. la Ordenanza de Tránsito Vial), pero no siempre bastan. Con terceros: el principio de confianza (no se cuenta con conducta antijurídica ajena sin puntos de apoyo concretos) es un caso de riesgo permitido por interés preponderante, con límites; la prohibición de regreso la rechaza (ej. el arma cargada colgada en la taberna, homicidio imprudente más allá del autor doloso). Con el lesionado: por respeto a su autonomía, posibilitar una autopuesta en peligro autónoma (decisión voluntaria imputable) no es riesgo no permitido (ej. el montañista); no rige si no puede apreciar el riesgo (turistas engañados, niño de diez años), y el salvador no hace autopuesta en peligro autónoma, por lo que se pondera según reglas generales (ej. el incendio, imputable la muerte del salvador salvo osadías manifiestamente desproporcionadas). La realización del riesgo falta con riesgos irrelevantes (cuchillada y rayo), con riesgos generales permitidos del tránsito (salvo viaje de salvamento con riesgo incrementado, que sí se imputa), con exceso de velocidad seguido de accidente inevitable kilómetros después, y con acciones del lesionado (carrera de motos por apuesta). Rechaza la teoría del incremento del riesgo y exige relación de contrariedad al deber: la propiedad reprobada debe ser causal del resultado (condicio sine qua non, sin acciones de reserva, probabilidad lindante con la seguridad; in dubio pro reo; ej. frenos defectuosos). Critica a la opinión dominante (observador objetivo con conocimiento especial del autor): el riesgo se juzga con toda la situación de hecho objetiva al momento de la acción, y lo que el autor sabía se decide en el tipo subjetivo (ej. ciclista ebrio).",
+    "tipicidad_subjetiva_dolo": "Para Frister el dolo es la decisión consciente a favor del acontecer del tipo objetivo, y esa decisión funda la pena. El conocimiento debe existir al actuar: el dolus subsequens (conocimiento posterior) y el dolus antecedens (conocimiento ya inexistente al actuar) no fundan dolo. Basta la co-consciencia: el dato forma parte del saber presente del autor aunque no piense en él. En delitos de varios actos (robo) el autor debe ser consciente de cada acto parcial en relación con el plan total. Para la consciencia de realización, el delito consumado no exige menos que la tentativa: según el plan, la acción debe ser comienzo inmediato de ejecución y no mero acto preparatorio, pero no hace falta que el plan esté ejecutado por completo. Formas: intención (dolus directus de primer grado, incluida la meta intermedia necesaria), dolo directo (de segundo grado, consecuencia colateral segura) y dolo eventual (consecuencia colateral posible, la forma más débil). Para el dolo eventual, Frister prefiere la teoría de la posibilidad: quien confía irracionalmente no aplica la regla de experiencia al caso concreto y no consideró posible el resultado, por lo que no hace falta un elemento volitivo autónomo. Rechaza la teoría de la probabilidad y la del peligro de dolo: la decisión existe cuando el riesgo reconocido era jurídicamente reprobado. La prueba se infiere de circunstancias externas, con la intensidad del riesgo como dato decisivo, sin inferencia esquemática (estado emocional, intoxicación, umbral de inhibición para matar).",
+    "error_de_tipo": "Hay error de tipo cuando el autor no conoce, o no conoce completamente, una circunstancia del tipo objetivo, y eso excluye el dolo aunque el error fuera evitable. La evitabilidad solo importa para el tipo imprudente (cazador que mata al ojeador creyéndolo jabalí). Alcanza elementos calificantes (no sabe que su coautor lleva un arma: tipo básico) y privilegiantes (cree que hay petición seria de la víctima: solo tipo atenuado). Se distingue del error de subsunción (relojero que cree que desarmar el reloj no es daño), que deja intacto el dolo y a lo sumo da error de prohibición. Criterio: imaginar al autor como jurista penal perfecto; si aun así no habría reconocido que realizaba el tipo, hay error de tipo. Elementos normativos: basta conocer la situación jurídica con valoración paralela en la esfera del lego, sin concepto jurídico ni compartir la valoración. Elementos en blanco: el dolo abarca los presupuestos de la norma remitida (ser comerciante), pero desconocer la norma remitida es error de prohibición. Elementos de valoración (pornográfico) y reprobación jurídica del riesgo: basta conocer la situación a valorar. Error in persona vel objecto: irrelevante si ambos objetos caen bajo el mismo tipo (caso Rose-Rosahl), porque el ilícito es lesionar un objeto protegido por la norma. La aberratio ictus se trata igual, contra la opinión dominante (tentativa más imprudencia); se excluye la imputación solo si el autor estaba convencido de que no había nadie cerca.",
+    "dolus_generalis": "Frister rechaza la idea de que el dolo deba abarcar el curso causal concreto. Propone que la imputación al dolo siga los criterios de la imputación objetiva, tomando como base la representación del autor: el resultado es imputable al dolo si causarlo por la vía representada es jurídicamente reprobado también por su aptitud para producirlo como ocurrió. No exige coincidencia empírica sino relación teleológica entre el curso representado y el real. Solo tiene significación autónoma cuando la acción creó riesgos que no estaban en la representación del autor (ejemplos: pescado podrido junto a hongos venenosos, auto con frenos defectuosos y conductor sin registro). El dolus generalis (el autor cree haber matado y mata con una acción posterior, como arrojar el supuesto cadáver) es para él un problema de imputación objetiva: el curso representado ya contenía el riesgo de esa muerte, así que corresponde homicidio doloso consumado, como decide la jurisprudencia. Frister dice que el nombre viene de una idea superada del dolo general.",
+    "imprudencia": "Frister toma el dolo como concepto neutral al valor y la imprudencia como concepto valorativamente negativo. Rechaza que la esencia de la imprudencia sea la lesión del deber de cuidado: eso es solo el riesgo jurídicamente reprobado de la imputación objetiva, que debe darse igual en el delito doloso y en el imprudente. Descontado eso, el autor actúa imprudentemente si sufre un error de tipo evitable, es decir, si no conoció las circunstancias del tipo pero le eran conocibles. La conocibilidad se mide con la capacidad de percepción y el conocimiento empírico individual del autor (no con un tercero imaginado), debe existir al momento de la acción (el médico con Parkinson actúa imprudentemente al cortar la vena; la actio illicita in causa solo hace falta si continuar está permitido o es obligatorio) y se analiza ya en el tipo, en paralelo con el conocimiento del dolo; es un hecho psíquico hipotético, y para exámenes recomienda no llamarla tipo subjetivo. El reproche se funda en un ilícito de motivación: evitar el hecho no fue suficientemente importante para el autor, por lo que no se viola la culpabilidad. Presupuestos: el conocimiento empírico propio (sin deber de informarse sobre todo; el asesoramiento técnico solo excluye una conocibilidad existente), el conocimiento de la base de la situación de hecho (solo hay reproche si había motivo para prestar atención) y tiempo suficiente; la evitabilidad no es un elemento especial porque ya está en el concepto de acción. Es graduable (la temeridad exige un grado alto), critica la punición de toda imprudencia y propone de lege ferenda no sancionar la leve. La llamada imprudencia consciente se reduce, si la confianza irracional es una falta de subsunción bajo las reglas de experiencia, a imprudencia inconsciente. La imprudencia debe referirse a todas las circunstancias del tipo (error de tipo inevitable excluye; el error de subsunción inevitable no) y el resultado se imputa con las reglas del dolo: no hace falta abarcar el curso causal en detalle, pero el resultado no es imputable si el curso realizado queda fuera del riesgo reprobado de la situación conocible (caso del pescado en mal estado y los hongos venenosos desconocidos).",
+    "antijuridicidad": "Para Frister la realización de un tipo fundamenta el ilícito solo si no está cubierta por una causa de justificación. Estas no son materia específica del Derecho penal, pueden provenir de todo el ordenamiento y del Derecho consuetudinario. Las divide en dos grupos: justificación por voluntad o interés del afectado (consentimiento) y por necesidad de resguardar bienes de otros preponderantes (derechos de la función pública, derechos de necesidad del ciudadano). Lo que se justifica no es la acción como totalidad sino su tipicidad, así que el juicio es divisible: un mismo hecho puede estar justificado para un delito y no para otro, o para un riesgo y no para otro, y solo la acción típica (no la valoración del resultado) es objeto del juicio. Llama tipo permisivo al conjunto de presupuestos, con parte objetiva y subjetiva. El objetivo se juzga por la situación de hecho realmente existente al momento de la acción, no por un observador razonable ex ante, para evitar que dos personas luchen ambas conforme a Derecho; los policías tienen un privilegio de error por el monopolio de la fuerza estatal. El subjetivo exige conocer las circunstancias justificantes; ante la duda se ponderan la probabilidad y la gravedad de equivocarse en cada dirección. Rechaza exigir una motivación especial de defensa (sería un Derecho penal de ánimo), salvo en las causas de dos actos como la aprehensión. Si falta el elemento subjetivo hay solo ilícito de motivación y tentativa (caso de la esposa que derriba al ladrón creyéndolo su marido). La suposición errónea de circunstancias justificantes es error de tipo permisivo: se aplica la idea del error de tipo, cae el ilícito doloso y queda el tipo imprudente si era evitable (teoría limitada de la culpabilidad). Rechaza la teoría estricta y la que solo excluye la culpabilidad dolosa. Distingue el error sobre el permiso, que es error de prohibición, subsumiendo la representación del autor bajo la causa de justificación.",
+    "consentimiento": "Frister lo mantiene como causa de justificación y considera materialmente irrelevante la discusión sobre si excluye el tipo; distingue el acuerdo excluyente del tipo, que se resuelve interpretando cada delito. El consentimiento no es un negocio jurídico: su efecto surge de que la acción coincide con la voluntad actual del afectado, sin necesidad de comunicarla al autor; basta la aprobación interna existente al momento del hecho (teoría de la dirección de la voluntad), y la comunicación posterior solo prueba. Requiere capacidad de consentimiento, sin edades fijas, a establecer en el caso concreto. No exige querer el resultado: basta asumirlo (llave doblada, auto con conductor ebrio), y el consentimiento en una puesta en peligro también justifica. Es ineficaz con error referido a la naturaleza y alcance del menoscabo y también con error sobre las ventajas supuestas, porque los bienes jurídicos son libertad preservada; si el afectado persiste tras ser esclarecido, es eficaz. La coacción como situación no lo invalida, sí la violencia o amenaza antijurídica del autor. Solo rige para bienes individuales. Para la vida, el homicidio consentido no justifica en dolo directo, pero sí puede justificar peligros mientras reflejen un estilo de vida riesgoso que reconoce el valor de la vida (la ruleta rusa lo traspasa); en la integridad corporal el consentimiento es ineficaz si el hecho es contrario a las buenas costumbres (leves justificadas, graves requieren motivo comprensible), sin extender esa restricción a otros bienes como el honor. El consentimiento presunto reemplaza la voluntad real por la hipotética, según todas las circunstancias y manifestaciones previas, y subsidiariamente por la situación objetiva de intereses; cuenta la voluntad efectivamente existente y la conocibilidad solo importa al tipo subjetivo. Critica el consentimiento hipotético de la jurisprudencia por no respetar la autodeterminación.",
+    "legitima_defensa": "Exige una agresión antijurídica y actual. Agresión es la amenaza de un hombre a un bien jurídico. La injerencia desproporcionada se justifica porque la colisión la produce la voluntad antijurídica del agresor. Por eso se exige al menos peligro individualmente imprudente, medido por lo que podía reconocer el propio causante, no un tercero imaginario. No se exige agresión culpable. La actualidad es inminente, comenzada o en curso. Frister rechaza aplicar el parágrafo 32 por analogía al caso del voyeur, porque el riesgo de error es demasiado alto cuando la agresión aún no es inminente. La amenaza de una lesión futura tampoco es agresión actual. La defensa puede ser de un tercero (auxilio necesario) según la voluntad real o presunta del agredido, y solo lesiona bienes del agresor. Debe ser necesaria: medio apropiado y el menos lesivo entre los igualmente apropiados. Eludir no es medio más leve, pero hay que recurrir a terceros dispuestos y a la policía si esta está disponible. Las restricciones ético-sociales son: grosera desproporción (más que falta de proporcionalidad: intolerable); agresor inculpable (debe eludir y asumir pequeños menoscabos); provocación (intencional excluye el derecho; la culpable obliga a una defensa de protección; además puede haber actio illicita in causa); y comunidades de vida estrechas (las rechaza). Exceso (parágrafo 33): lo explica como regulación tipificada del error de tipo permisivo inevitable sobre la necesidad de la defensa, propio de las emociones asténicas (confusión, temor, pánico). Rechaza la doble atenuación de la culpabilidad y la falta de necesidad preventiva. Cubre el exceso intensivo, no el extensivo, y lo aplica por analogía a la legítima defensa putativa.",
+    "estado_de_necesidad": "Agresivo (parágrafos 904 BGB y 34 StGB): exige peligro actual para un bien jurídico individual, de acción humana o natural, sin necesidad de antijuridicidad. No hay peligro si el menoscabo está objetivamente justificado (por ejemplo una condena conforme a derecho). La actualidad es más amplia que en la legítima defensa: un peligro permanente o que solo puede evitarse ahora es actual, y por eso en el voyeur hay peligro actual. La acción debe ser apropiada por naturaleza e intensidad y el medio menos lesivo (eludir siempre es más leve). Requiere esencial preponderancia del interés protegido, fundada en la solidaridad entre los hombres, ponderando chances de salvamento contra el riesgo creado según valor del bien, medida del daño y grado del peligro. Límite de la víctima: no se justifica la acción que causa con seguridad la muerte, ni un menoscabo grave y seguro a la integridad (riñón); la donación de sangre sí podría exigirse. La cláusula de adecuación protege competencias y procedimientos. Frister rechaza que el estado de coacción excluya la justificación. Defensivo: causa de justificación autónoma. Exige peligro jurídicamente reprobado, objetivamente imputable a la esfera jurídica de una persona (se resuelve con imputación objetiva). La inmediatez se exige como en la legítima defensa. La acción puede dirigirse contra otros bienes del responsable, no contra terceros. La ponderación se invierte: basta que el interés menoscabado no sea esencialmente preponderante frente al protegido, de modo que puede justificarse incluso matar. En ambos estados, la provocación culpable solo cuenta como actio illicita in causa. No hay norma de exceso emocional como el parágrafo 33; Frister propone aplicar su idea por analogía.",
+    "culpabilidad": "Frister define la capacidad de culpabilidad como la capacidad de tomar posición frente a una norma de manera autodeterminada. Los arts. 20 y 21 StGB siguen dos pasos: primero una perturbación psíquica (perturbación mental patológica, profunda perturbación de la consciencia, debilidad mental, otra grave anomalía psíquica; conceptos jurídicos, no diagnósticos), luego decidir si faltó o se disminuyó considerablemente la capacidad; sin capacidad no hay pena (solo medidas), con capacidad disminuida hay pena atenuada. Critica la fórmula legal comprensión/conducción: la conducción equivale a poder decidirse siempre de otro modo, indemostrable. Propone leerla como capacidad de decidirse de manera suficientemente sensata, comparando con el nivel de un adulto normal; la capacidad de comprensión de los arts. 20/21 y la posibilidad de comprender el ilícito del art. 17 son presupuestos distintos. El perito diagnostica, pero decide el juez; la alcoholemia es solo indicio. En la actio libera in causa rechaza los modelos de excepción (contradicen la ley) y adopta el modelo del tipo: solo vale en delitos de resultado, el tipo objetivo y subjetivo se realiza ya por la conducta anterior (embriagarse, cargar el arma, omitir), con dolo sobre el hecho futuro y sobre la propia incapacidad inminente; el autor ya no necesita otra decisión autodeterminada y se usa a sí mismo como instrumento; la acción ejecutiva en incapacidad no necesita ser dolosa. En exigibilidad: el art. 35 StGB (estado de necesidad exculpante) se funda en que al autor, como afectado personal, no se le exige decidirse contra su interés existencial; rechaza las explicaciones de presión psíquica, doble disminución de la culpabilidad y político-criminal. Requisitos: peligro actual para vida, cuerpo o libertad (no inminente, basta que solo pueda conjurarse ahora), propio o de pariente o allegado, medio necesario y menos lesivo, proporcionalidad limitada (vida sí; libertad de cuatro semanas no justifica un homicidio), deberes especiales de soportar (autocausación, relación jurídica especial, preso salvo excepciones), y motivación de salvamento. Error sobre el tipo exculpante: excluye pena si inevitable, atenúa si evitable; el error sobre la exculpación se trata por analogía con el art. 17. Rechaza una causa general de inexigibilidad en dolosos y la necesidad de conciencia como exculpante; admite exculpación supralegal en casos extremos (montañistas, guardagujas).",
+    "error_de_prohibicion": "Por el principio de culpabilidad, el autor solo puede ser penado si tuvo efectivamente la posibilidad de reconocer la antijuridicidad; el BGH la reconoció como presupuesto de la culpabilidad y adoptó la teoría de la culpabilidad: la consciencia del ilícito es requisito autónomo, no parte del dolo. Según el art. 17 StGB actúa sin culpabilidad quien no comprende que comete un ilícito y no pudo evitar el error; si era evitable, se puede atenuar la pena. El objeto es saber que el ordenamiento jurídico valora la conducta como antijurídica; no se requiere conocer la punibilidad y la valoración moral propia es irrelevante. La consciencia del ilícito es divisible y debe referirse a la norma realmente infringida (caso del incesto con la hijastra). Con dudas, Frister rechaza que baste considerarla posible y prefiere que alcance una duda de peso; si la duda nace de no esclarecer, el error es evitable. En delitos imprudentes solo hay error de prohibición si el autor no habría reconocido la antijuridicidad aun conociendo el hecho típico (cazador y batidor). La evitabilidad depende del saber jurídico propio: el esfuerzo de conciencia no sirve porque informa sobre el juicio moral, no jurídico; sin puntos de apoyo para sospechar la antijuridicidad no hay motivo de informarse y el error es inevitable; hay puntos de apoyo por la valoración ético-social o por moverse en ámbitos regulados (medicamentos, camión, taberna); el lego satisface con asesoramiento técnico y, si el abogado confirma la licitud, el error es en regla inevitable, salvo interés del asesor o informaciones contradictorias. Particularidades por instrucciones del servicio: el funcionario debe objetar y responde si pudo reconocer también la punibilidad; soldados y policías, solo si era ostensible el delito.",
+    "omision": "Frister trata la omisión impropia con dos requisitos legales: posición de garante y cláusula de equivalencia. La cláusula no tiene significado propio en los simples delitos de resultado, porque la posición de garante ya implica la equivalencia. Solo importa en delitos con resultado intermedio, como la estafa, donde la omisión debe producir el error y el daño. Si la acción típica no consiste en causar un resultado, no rige la regla de la omisión (el que omite impedir que otro conduzca ebrio no responde por conducir ebrio). La pena puede atenuarse, porque la intensidad de las relaciones que fundan la garantía varía y falta una injerencia activa en la esfera ajena. Actuar es un movimiento corporal conducible por la voluntad y omitir es no ejecutarlo. Con máquinas, la distinción depende de las consecuencias: mientras no se ponga fin a un movimiento de máquina conducido por uno, hay acción (caso de la desconexión del aparato: omisión; continuar un tratamiento contra la voluntad del paciente: acción). Si un actuar cumple el tipo hay comisión y la omisión queda por debajo como forma menos grave (caso de los pelos de cabra), sin buscar el 'punto neurálgico de la reprochabilidad'. La omisión exige acción omitida exactamente caracterizada y 'posibilidad física real' de ejecutarla, con la omissio libera in causa si el autor se quitó la capacidad actuando con dolo o imprudencia. La causalidad se determina como en el hacer (la acción omitida sumada mentalmente habría impedido el resultado), con 'probabilidad lindante con la seguridad' e in dubio pro reo; rechaza la teoría del incremento del riesgo; la imputación objetiva rige igual. Garantes de control: atribución de dominio actual (propio cuerpo, cosas, animales, personas), injerencia (causación del peligro objetivamente contraria al deber, sin importar la conocibilidad; no genera garantía el peligro no imputable ni el justificado, salvo justificación por solidaridad) y asunción de una función de control. Garantes de protección: vínculos familiares (patria potestad, tutela, cónyuges, parientes con deber de manutención), función pública y asunción efectiva de una función de protección. El tipo subjetivo no tiene particularidades: el error sobre la situación que funda la garantía es error de tipo y el error sobre el deber de garante es error de prohibición; basta dolo eventual, incluso sobre la posibilidad de impedir el resultado. La justificación opera por consentimiento (eutanasia pasiva), estado de necesidad defensivo (agresivo solo si el peligro proviene de la esfera del tercero), colisión de deberes (si los intereses son equivalentes ambas decisiones son conformes a Derecho) y la exigibilidad se resuelve como estado de necesidad. La culpabilidad tiene los requisitos generales; la exculpación del artículo 35 queda para los casos raros del estado de necesidad agresivo, y rechaza una causa no escrita de inexigibilidad.",
+    "tentativa": "Frister fundamenta la punición de la tentativa en la decisión antijurídica del autor: toda realización de esa decisión contradice la vigencia de la norma (la llamada impresión conmovedora del Derecho), por prevención general positiva, y se pena por el mismo fundamento que el delito consumado. Por eso la tentativa inidónea es punible; la ley solo la restringe para la burda insensatez (el autor puede ser eximido o atenuado). La tentativa supersticiosa no es punible: los delitos de resultado prohíben causar el resultado por vía natural. Tipicidad de tentativa en dos pasos: decisión al hecho (dolo y demás elementos subjetivos, salvo la consciencia de realización; el autor debe estar resuelto a todo el plan, aunque dependa de condiciones externas) y ponerse inmediatamente a realizar el tipo. La tentativa inidónea se distingue del delito putativo con las reglas del error de tipo y de subsunción: el autor como jurista penal perfecto; si yerra sobre los hechos hay tentativa inidónea, si yerra sobre la norma o sobre elementos valorativos hay delito putativo impune. El ponerse inmediatamente se juzga por la representación del autor: en los delitos de resultado, es la acción que según su plan puede producir el resultado sin otra decisión autónoma suya (no importa la conducta de terceros ni el momento del resultado; críticas al Tribunal Supremo Federal en el caso del farmacéutico). Si el autor cree que aún puede evitar con seguridad el resultado (bombones envenenados), no hay tentativa de comisión sino que empieza al ponerse a omitir evitarlo. La inmediatez no tiene límite tajante y se concreta caso por caso; realizar un elemento del tipo no siempre basta (somnífero al sereno). Los actos preparatorios solo se castigan si la ley lo prevé; critica la punición oculta como delito consumado de actos materialmente preparatorios, por falta de consciencia de realización y de posibilidad de desistir. DESISTIMIENTO: Dos ideas básicas: abandonar la ejecución posterior elimina el ilícito de motivación (se refuta la apariencia de que iba a consumar) y es complemento material del tipo de tentativa, causa de anulación del tipo; impedir la consumación se explica por el puente de oro, es causa personal de exclusión de la pena y es una ponderación de conveniencia que beneficia al autor más de lo merecido. Los delitos ya consumados quedan punibles. Abandono: requiere tentativa inacabada, medida por la representación del autor al ejecutar la acción (rechaza la consideración total del Tribunal Supremo Federal: quien ejecuta una acción apta para matar ya se decidió irrevocablemente); que no esté fracasada (falta de posibilidad físico-real, según la representación del autor); y abandono definitivo (no mero aplazamiento). Voluntariedad: concepto normativo, no psicológico (rechaza 'señor de sus decisiones'); es voluntario si el autor revoca su decisión originaria por valorar distinto las alternativas (motivación autónoma, aunque no sea éticamente digna, incluso con impulso externo), e involuntario si cambian las alternativas mismas (motivación heterónoma): aumento esencial del riesgo, ilícito más grave necesario, caída de utilidad del hecho o fin de acción ya alcanzado, inimputabilidad sobrevenida. Impedir la consumación: esfuerzo serio y voluntario, con decisión de evitar por su propio actuar; basta la representación aunque no haya peligro objetivo; debe elegir el medio de mayores chances; no desiste quien ya planeó la conducta salvadora. Admite impedir por omisión de acciones ulteriores (horizonte del desistimiento). Las dos variantes no se excluyen sino que están en relación gradual: ante la duda, analizar primero el abandono y luego el impedir.",
+    "autoria_participacion": "AUTORÍA: Frister distingue tres formas de intervención en delitos dolosos: coautoría, autoría mediata y participación (en los imprudentes todos son autores, concepto unitario). La autoría mediata exige un defecto de voluntad en el intermediario, que es usado como instrumento. Frister rechaza el 'principio de responsabilidad': la responsabilidad penal del ejecutor no desgrava al hombre de atrás, que responde por su propio dominio del hecho (médico, enfermera de buena fe y veneno). Los defectos de voluntad son: cualquier error que cause el hecho (sin dolo, sobre justificante, de prohibición aun evitable, sobre persona o motivos, siempre que sea sobre hechos comprobables; no hace falta engaño, basta aprovecharse del error), la coacción antijurídica (justificante, exculpante o cualquier coacción del tipo de coacciones, con responsabilidad del hombre de atrás por la situación) y la capacidad de decisión disminuida o excluida (inimputables, menores). También rige para auto-daños por error o coacción. Rechaza el dominio de la organización por aparatos de poder (instrumento fungible), el instrumento doloso sin intención y el instrumento sin deber especial: los resuelve por coautoría o por las reglas generales. La coautoría es una forma autónoma de imputación que exige un plan del hecho vinculante (aceptado como proyecto común, sin importar su origen ni que se tome en común; elemento del tipo objetivo, referido a la acción y no al resultado, por eso admite coautoría imprudente), una acción unitaria y ausencia de exceso (el exceso no se imputa; el error in persona del ejecutor sí). Para delimitar autoría y participación en delitos dolosos critica la teoría subjetiva y la del dominio del hecho (valoración 'como totalidad') y propone: es coautor quien ejecuta de propia mano una parte de la acción ejecutiva o quien, según el plan común, tiene competencia interna en la decisión sobre la comisión del hecho (jefe de banda, aunque haga de campana irrelevante). El planificador sin voz en la decisión, el campana sin derecho a decidir y el mensajero son cómplices. La desvinculación comunicada antes de la ejecución deja solo participación. En delitos de deber, y para el garante que interviene activamente, rige competencia normativa: es autor, no cómplice. El dolo debe cubrir el plan, la medida de intervención y el defecto de voluntad; se analiza el tipo objetivo antes que el subjetivo. PARTICIPACIÓN: Para Frister la instigación y la complicidad exigen un hecho principal antijurídico cometido dolosamente (accesoriedad limitada). Si el autor actúa en error sobre el tipo permisivo, con la teoría de la culpabilidad limitada su dolo no es antijurídico y no hay participación posible. Además, el bien jurídico debe estar penalmente protegido frente al partícipe (la víctima que instiga su propio homicidio, o el autor del hecho previo que instiga su propio encubrimiento, quedan impunes). Instigar es determinar, es decir, causar la decisión al hecho aconsejando un delito determinado en sus lineamientos esenciales; basta que el consejo sea condición necesaria, no suficiente. No hay causalidad si el autor era un omnimodo facturus (queda tentativa de instigación o complicidad psíquica), y la duda juega in dubio pro reo. Lo que distingue al instigador del cómplice es su participación en el proceso de decisión del autor; no se exige pedido ni orden. Lo que excede el consejo es exceso del autor y no se imputa al instigador (hurto con violencia sobre la cajera: instigación al hurto simple). En el tipo subjetivo basta dolo eventual sobre el consejo y la comisión por ese consejo, el dolo debe abarcar el carácter doloso del hecho principal y se requiere la intención especial dirigida a lesionar el bien jurídico. Para la complicidad rechaza exigir causalidad o incremento del riesgo: prestar ayuda es realizar una acción que es parte del hecho cometido, es decir, del plan del hecho efectivamente ejecutado. La ayuda posible va hasta el agotamiento material del hecho, la complicidad psíquica exige un actuar que dé al hecho un sentido adicional, y las acciones cotidianas no son impunes por neutrales (se mira su fin; para el riesgo permitido se pide reconocible propensión al hecho). El cómplice necesita dolo sobre el tipo realizado, pero no sobre los detalles de ejecución. La participación en la tentativa tiene estructura asimétrica: objetivamente basta ayudar o instigar a una tentativa, subjetivamente hace falta dolo de consumación, por lo que el agente provocador no es punible."
   },
   "posturas_debates": [
     {
       "tema": "Dolo eventual vs. imprudencia consciente",
-      "postura": "Frister rechaza elemento volitivo adicional en dolo (no requiere 'aceptación' más allá de representación). El dolo eventual se diferencia de imprudencia consciente por la representación del riesgo: en dolo hay conciencia de realización; en imprudencia consciente hay mera representación de posibilidad pero convicción de evitar el resultado. Criterio subjetivo: disposición interna del agente ante la representación del riesgo.",
-      "fuente_paginas": "Capítulo 11 (El dolo de tipo), § 224 ss."
+      "postura": "Sigue la teoría de la posibilidad: no hace falta un elemento volitivo autónomo. Quien confía irracionalmente en que no pasará no aplicó la regla de experiencia al caso y no consideró posible el resultado: es imprudencia (inconsciente). Rechaza la teoría de la probabilidad y la del peligro de dolo.",
+      "fuente_paginas": "cap. 11-12, pp. 221-262"
     },
     {
-      "tema": "Imputación objetiva y fin de protección de la norma",
-      "postura": "La realización del riesgo debe darse dentro del ámbito de protección de la norma de deber. Acciones de terceros o del lesionado pueden romper la cadena de imputación si son autónomas o caen fuera del fin de la norma. No basta causalidad: requiere imputación normativa conforme al sentido de la norma violada.",
-      "fuente_paginas": "Capítulo 10 (La imputación objetiva)"
+      "tema": "Incremento del riesgo",
+      "postura": "La rechaza, tanto en la imputación objetiva como en la omisión: exige relación de contrariedad al deber probada con la condicio sine qua non y probabilidad lindante con la seguridad; in dubio pro reo.",
+      "fuente_paginas": "cap. 10 y 22"
     },
     {
-      "tema": "Culpabilidad como postulado normativo, no hecho psicológico",
-      "postura": "La auto-determinación es construcción social y normativa (Luhmann), no capacidad psicológica real de poder-haber-actuado-de-otra-forma (libertad de voluntad kantiana). El Derecho penal se ancla en la vivencia social de reconocimiento mutuo de autonomía. Los parámetros de capacidad de auto-determinación son preconfigurados por la vida social pero concretos por la ley (p. ej., edad penal en § 19 StGB).",
-      "fuente_paginas": "Capítulo 3 (El principio de culpabilidad), n. m. 9-13"
+      "tema": "Prohibición de regreso",
+      "postura": "La rechaza: posibilitar un hecho doloso ajeno puede ser riesgo no permitido, al menos si el autor doloso ya mostraba de modo reconocible su inclinación al hecho.",
+      "fuente_paginas": "cap. 10"
     },
     {
-      "tema": "Tentativa inidónea",
-      "postura": "Es punible si el autor cree erróneamente en la idoneidad del medio (error sobre medio). Si sabe de la inidoneidad (p. ej., intenta matar con agua), subsiste tentativa porque el dolo abarca la intención de realizar el tipo aunque el medio sea necesariamente ineficaz. La punibilidad no depende de oportunidad fáctica sino de decisión del agente.",
-      "fuente_paginas": "Capítulo 23 (Tentativa y preparación)"
+      "tema": "Conocimiento especial y juicio de riesgo",
+      "postura": "Critica al observador objetivo ex ante con conocimiento especial del autor: el riesgo se juzga con la situación objetiva real; lo que el autor sabía va al tipo subjetivo.",
+      "fuente_paginas": "cap. 10"
     },
     {
-      "tema": "Autoría mediata por dominio de la voluntad",
-      "postura": "Autor mediato es quien domina la voluntad de un tercero mediante coacción (vis absoluta, coerción irresistible) o error (inducción de conducta típica sin consciencia). Coacción que elimina auto-determinación hace responsable al coactor, no al ejecutor. Diferente de instigación (determinación consciente a comisión).",
-      "fuente_paginas": "Capítulo 25 (La estructura básica de las formas de intervención)"
+      "tema": "Dolus generalis",
+      "postura": "Es un problema de imputación objetiva tomando como base la representación del autor: si el curso representado ya contenía el riesgo de esa muerte, homicidio doloso consumado.",
+      "fuente_paginas": "cap. 11"
     },
     {
-      "tema": "Desviación del curso causal e imputación al dolo",
-      "postura": "Desviaciones respecto del curso causal representado no excluyen dolo si el resultado se produce en el bien jurídico abarcado por el dolo. Ejemplo: intenta matar A por envenenamiento, falla el veneno pero A muere atropellado; es imputable si el dolo abarcaba muerte de A. Aberratio ictus: si se daña a persona distinta de la prevista, hay dolo respecto de la víctima si bien jurídico es similar.",
-      "fuente_paginas": "Capítulo 11, Sección IV (La imputación del resultado al dolo)"
+      "tema": "Aberratio ictus",
+      "postura": "Contra la opinión dominante (tentativa + imprudencia), la trata como el error in persona: no excluye la imputación al dolo si los objetos son equivalentes.",
+      "fuente_paginas": "cap. 11"
     },
     {
-      "tema": "Posiciones de garante y delitos de omisión",
-      "postura": "Obligación de impedir resultado surge de (1) dominio de la fuente del peligro (control de cosa), (2) conducta previa generadora de peligro, (3) asunción voluntaria de protección. No hay obligación de garante genérica por solidaridad, sino por vínculo jurídico específico. Garantes de control vs. de protección tienen regímenes distintos.",
-      "fuente_paginas": "Capítulo 22 (El delito de omisión)"
+      "tema": "Error sobre presupuestos de justificación",
+      "postura": "Teoría limitada de la culpabilidad: cae el ilícito doloso y queda el imprudente si el error era evitable. Rechaza la teoría estricta.",
+      "fuente_paginas": "cap. 14"
     },
     {
-      "tema": "Capacidad de culpabilidad y actio libera in causa",
-      "postura": "Imputabilidad requiere capacidad de comprensión (entender significado del deber) y conducción (poder actuar conforme a derecho). Actio libera in causa: quien se coloca a sí mismo en estado de incapacidad (ej. se emborracha antes de conducir) es punible por la acción anterior, no por la conducta posterior incapaz, porque en el acto de colocarse voluntariamente en ese estado sí tenía capacidad.",
-      "fuente_paginas": "Capítulo 18 (La capacidad de culpabilidad)"
+      "tema": "Elemento subjetivo de justificación",
+      "postura": "Basta conocer las circunstancias justificantes; no exige motivación de defensa. Si falta, hay solo ilícito de motivación: tentativa.",
+      "fuente_paginas": "cap. 14"
+    },
+    {
+      "tema": "Actio libera in causa",
+      "postura": "Rechaza los modelos de excepción y adopta el modelo del tipo, solo para delitos de resultado.",
+      "fuente_paginas": "cap. 18"
+    },
+    {
+      "tema": "Desistimiento en tentativa acabada/inacabada",
+      "postura": "Rechaza la consideración total del Tribunal Supremo Federal: se mide por la representación del autor al ejecutar la acción. Voluntariedad normativa: motivación autónoma vs. heterónoma.",
+      "fuente_paginas": "cap. 24"
+    },
+    {
+      "tema": "Autoría",
+      "postura": "Critica la teoría subjetiva y el dominio del hecho global. Coautor es quien ejecuta de propia mano parte de la acción ejecutiva o tiene competencia interna en la decisión sobre el hecho. Rechaza el principio de responsabilidad en la autoría mediata y el dominio por aparatos organizados de poder.",
+      "fuente_paginas": "cap. 25-27"
+    },
+    {
+      "tema": "Complicidad",
+      "postura": "No exige causalidad ni incremento del riesgo: prestar ayuda es realizar una acción que forma parte del plan del hecho ejecutado. Las acciones cotidianas no son impunes por ser 'neutrales'.",
+      "fuente_paginas": "cap. 28"
     }
   ],
   "glosario": [
     {
-      "termino": "Auto-determinación",
-      "definicion": "Capacidad normativa (no psicológica) de obrar conforme a la propia decisión, reconocida socialmente como autonomía. Base del principio de culpabilidad. Construcción social que estructura el mundo social distinto de la naturaleza."
+      "termino": "Prevención general positiva",
+      "definicion": "Teoría según la cual la pena mantiene en la generalidad el reconocimiento interno de la norma infringida, neutralizando la contradicción a su vigencia con un mal proporcionado al ilícito."
     },
     {
-      "termino": "Imputación objetiva",
-      "definicion": "Atribución normativa del resultado típico al comportamiento: requiere que el riesgo creado sea jurídicamente reprobado y se realice en el resultado concreto, dentro del fin de protección de la norma violada."
+      "termino": "Capacidad de autodeterminación",
+      "definicion": "No es un hecho psíquico de poder decidir distinto, sino un presupuesto de la vida social que reconoce a las personas como sujetos autónomos; sus parámetros salen de la interacción social y la ley los concreta."
+    },
+    {
+      "termino": "Ilícito material / bien jurídico",
+      "definicion": "Conducta que contradice las condiciones para el desarrollo de la personalidad en igualdad de derechos; esas condiciones son los bienes jurídicos, individuales o de la generalidad."
+    },
+    {
+      "termino": "Delito de peligro abstracto",
+      "definicion": "Delito que castiga acciones típicamente peligrosas sin exigir probar un peligro en el caso; Frister lo admite si protege un bien importante, la conducta es peligrosa en la mayoría de los casos y la pena es adecuada."
+    },
+    {
+      "termino": "In dubio pro reo",
+      "definicion": "Ante dudas insuperables sobre los hechos relevantes para la culpabilidad se decide a favor del acusado, incluso respecto de hechos que lo exculpan."
+    },
+    {
+      "termino": "Estructura del delito (tres pasos)",
+      "definicion": "Tipo (con el dolo), antijuridicidad (ausencia de causa de justificación) y culpabilidad (capacidad de culpabilidad, conciencia potencial del ilícito, exigibilidad); es un método y no una fuente de Derecho."
+    },
+    {
+      "termino": "vis absoluta / vis compulsiva",
+      "definicion": "Coacción física directa (el cuerpo es movido por otro) que excluye la acción, frente a coacción psíquica (golpes, amenaza con pistola) que deja el movimiento voluntario y se trata en antijuridicidad o culpabilidad."
+    },
+    {
+      "termino": "automatismo",
+      "definicion": "Movimiento regido por el sistema central pero sin consciencia despierta, fruto de práctica. Para Frister es acción, porque una decisión contraria puede evitarlo."
+    },
+    {
+      "termino": "condicio sine qua non",
+      "definicion": "Fórmula de causalidad: la acción es causal si no puede suprimirse mentalmente sin que el resultado desaparezca; causa es condición necesaria."
+    },
+    {
+      "termino": "causalidad alternativa",
+      "definicion": "Dos acciones independientes que producirían cada una el resultado. Para Frister ninguna es causa por sí sola, salvo actuación en común."
+    },
+    {
+      "termino": "causa de reserva",
+      "definicion": "Curso causal de reemplazo no realizado por completo. Las causas naturales se agregan mentalmente; las acciones humanas de reserva no realizadas, no (salvo deber jurídico de realizarlas)."
+    },
+    {
+      "termino": "identidad del resultado",
+      "definicion": "Se define por el disvalor típico que afecta al bien jurídico, no por la forma concreta; atenuar o retrasar el resultado no es causarlo."
     },
     {
       "termino": "Riesgo permitido",
-      "definicion": "Riesgos que el ordenamiento jurídico tolera, cuya materialización no es imputable objetivamente. Ejemplo: circulación de automóviles crea riesgo permitido de accidente."
+      "definicion": "Riesgo que, tras ponderar la libertad de realizar la acción contra el riesgo de lesión, queda justificado por interés preponderante o por su insignificancia; no fundamenta imputación."
     },
     {
-      "termino": "Fin de protección de la norma",
-      "definicion": "Ámbito que la norma de deber protege. La realización del riesgo fuera de este ámbito no es imputable. Determina si acciones de terceros o del lesionado interrumpen la imputación."
+      "termino": "Principio de confianza",
+      "definicion": "Se puede confiar en que otros actuarán conforme a deber salvo puntos de apoyo concretos en contrario; es resultado de una ponderación de intereses y no rige siempre."
     },
     {
-      "termino": "Dolo de tipo",
-      "definicion": "Conocimiento y conciencia de realización de los elementos fácticos del tipo. No requiere elemento volitivo adicional; basta representación consciente de que se realiza el tipo."
+      "termino": "Autopuesta en peligro autónoma",
+      "definicion": "Decisión voluntaria e imputable del lesionado de exponer sus bienes; excluye imputar al que solo la posibilitó, salvo falta de capacidad de apreciar el riesgo; no abarca al salvador en situación de necesidad."
     },
     {
-      "termino": "Dolo eventual",
-      "definicion": "Variante del dolo: representación de la posibilidad de realización del tipo con consciente indiferencia ante esa posibilidad. Se diferencia de imprudencia consciente en que la posibilidad es representada como efectiva, no sólo como potencial."
+      "termino": "Relación de contrariedad al deber",
+      "definicion": "Relación causal específica entre la propiedad que reprueba la acción y el resultado, comprobada con la condicio sine qua non; si no se puede descartar que sin esa propiedad el resultado ocurriría igual, no se imputa."
     },
     {
-      "termino": "Error de prohibición",
-      "definicion": "Desconocimiento o error sobre el carácter antijurídico del hecho. Si es inevitable, excluye culpabilidad; si es evitable, sólo la disminuye (§ 17 StGB)."
+      "termino": "Prohibición de regreso",
+      "definicion": "Tesis de que posibilitar un hecho doloso ajeno no sería riesgo no permitido; Frister la rechaza, al menos si el autor doloso ya se inclinó de modo reconocible a cometer el hecho."
     },
     {
-      "termino": "Garante",
-      "definicion": "Sujeto que por vínculo jurídico específico tiene obligación de impedir un resultado determinado. Categorías: garantes de control (dominio de cosa/fuente peligro) y garantes de protección (vínculos familiares, función pública)."
+      "termino": "Teoría del incremento del riesgo",
+      "definicion": "Tesis de que basta que la acción incremente el riesgo de modo reprobado, sin probar causalidad de esa propiedad; Frister no la acepta."
     },
     {
-      "termino": "Causalidad alternativa",
-      "definicion": "Hipótesis donde múltiples condiciones causan el mismo resultado, sin certeza de cuál fue determinante. Requisito: cada una de las condiciones debe ser condicio sine qua non del resultado."
+      "termino": "co-consciencia",
+      "definicion": "Saber que forma parte del conocimiento presente del autor al actuar, aunque no piense en él en ese momento; basta para el dolo."
     },
     {
-      "termino": "Aberratio ictus",
-      "definicion": "Desviación del golpe: quien pretende dañar a persona A y por error daña a persona B. Es imputable si ambos son bien jurídico similar; si bien distinto, no hay consumación del dolo."
+      "termino": "dolus directus de segundo grado (dolo directo)",
+      "definicion": "El autor prevé el acontecer típico como consecuencia colateral segura de su fin."
+    },
+    {
+      "termino": "dolus eventualis (dolo eventual)",
+      "definicion": "El autor prevé el acontecer típico como consecuencia colateral solo posible; es la forma más débil de dolo y debe delimitarse de la imprudencia."
+    },
+    {
+      "termino": "error de subsunción",
+      "definicion": "El autor conoce los hechos pero los califica mal jurídicamente; no excluye el dolo y, a lo sumo, genera error de prohibición."
+    },
+    {
+      "termino": "aberratio ictus",
+      "definicion": "El golpe o disparo alcanza un objeto distinto del apuntado; Frister la trata como el error in persona vel objecto y no excluye la imputación al dolo en principio."
+    },
+    {
+      "termino": "dolus generalis",
+      "definicion": "El autor cree haber producido ya el resultado con una acción dolosa y lo produce con una acción posterior; para Frister se resuelve por imputación objetiva."
+    },
+    {
+      "termino": "Conocibilidad",
+      "definicion": "Que el autor, prestando la atención debida y aplicando su conocimiento empírico, habría conocido las circunstancias que realizan el tipo; se mide según sus conocimientos y capacidades individuales."
+    },
+    {
+      "termino": "Ilícito de motivación",
+      "definicion": "En la imprudencia, el hecho de que evitar el acontecer típico no fuera suficientemente importante para el autor; es lo que fundamenta el reproche."
+    },
+    {
+      "termino": "Imprudencia por asunción",
+      "definicion": "Asumir una conducta sin poder mantener sus riesgos dentro de lo permitido (médico con Parkinson que opera); se actúa imprudentemente también al momento de la acción típica porque el riesgo era reconocible."
+    },
+    {
+      "termino": "Temeridad",
+      "definicion": "Grado elevado de imprudencia exigido por ciertos tipos: la posibilidad del acontecer típico es tan manifiesta que a poco de reflexionar habría sido conocida."
+    },
+    {
+      "termino": "Imprudencia consciente",
+      "definicion": "Concepto de la opinión dominante (reconoce la posibilidad y confía irracionalmente); Frister lo reduce a imprudencia inconsciente por falta de subsunción bajo las reglas de experiencia."
+    },
+    {
+      "termino": "Tipo permisivo",
+      "definicion": "Conjunto de los presupuestos de una causa de justificación, con una parte objetiva y otra subjetiva (conocimiento de las circunstancias justificantes)."
+    },
+    {
+      "termino": "Error de tipo permisivo",
+      "definicion": "Suposición errónea de circunstancias justificantes; se trata con la idea del error de tipo: cae el ilícito doloso y queda el tipo imprudente si era evitable (teoría limitada de la culpabilidad)."
+    },
+    {
+      "termino": "Error sobre el permiso",
+      "definicion": "Error de prohibición indirecto: el autor supone una causa de justificación inexistente o desconoce sus límites; excluye solo la consciencia del ilícito."
+    },
+    {
+      "termino": "Divisibilidad del juicio de antijuridicidad",
+      "definicion": "Lo justificado es la tipicidad de la acción, no la acción entera: de varios delitos o riesgos de una misma acción, uno puede estar justificado y otro no."
+    },
+    {
+      "termino": "Consentimiento presunto",
+      "definicion": "Justificación cuando el afectado no pudo decidir a tiempo: reemplaza su voluntad real por la hipotética, averiguada con las circunstancias y sus manifestaciones previas, o subsidiariamente por la situación objetiva de intereses."
+    },
+    {
+      "termino": "Auxilio necesario",
+      "definicion": "Defensa ejercida por un tercero en favor del agredido; está justificada si corresponde a la voluntad real o presunta de este."
+    },
+    {
+      "termino": "Restricciones ético-sociales",
+      "definicion": "Límites a la legítima defensa agregados al requisito de imperiosidad: grosera desproporción, agresor inculpable, provocación y comunidades de vida estrechas."
+    },
+    {
+      "termino": "Exceso intensivo y extensivo",
+      "definicion": "Intensivo: uso de un medio no necesario contra una agresión actual; lo cubre el parágrafo 33. Extensivo: defensa contra agresión aún no actual o ya no actual; no lo cubre."
+    },
+    {
+      "termino": "Actio illicita in causa",
+      "definicion": "Responsabilidad por la acción previa que provocó la agresión o el peligro, aunque la defensa posterior esté justificada, si esa acción previa es típica y objetivamente imputable."
+    },
+    {
+      "termino": "Esencial preponderancia",
+      "definicion": "Requisito del estado de necesidad agresivo: el interés protegido debe pesar esencialmente más que el menoscabado; una simple preponderancia no alcanza."
+    },
+    {
+      "termino": "Estado de necesidad defensivo",
+      "definicion": "Justificación autónoma contra un peligro reprobado de la esfera jurídica ajena; basta que el interés menoscabado no sea esencialmente preponderante."
+    },
+    {
+      "termino": "capacidad de culpabilidad disminuida",
+      "definicion": "Estado en que, por una perturbación psíquica, el proceso de decisión del autor queda considerablemente por debajo del de un adulto normal; el autor es penado, con atenuación (art. 21 StGB)."
+    },
+    {
+      "termino": "actio libera in causa",
+      "definicion": "Acción libre en su causa: el autor se coloca en incapacidad de culpabilidad y comete en ese estado un delito de resultado; se lo pena porque el tipo objetivo y subjetivo se realizó ya por su conducta anterior, cuando era capaz (modelo del tipo)."
+    },
+    {
+      "termino": "teoría de la culpabilidad",
+      "definicion": "La consciencia del ilícito no es parte del dolo sino un requisito autónomo de la culpabilidad; el error de prohibición excluye la culpabilidad si es inevitable."
+    },
+    {
+      "termino": "estado de necesidad exculpante",
+      "definicion": "Art. 35 StGB: exculpa el delito necesario para repeler un peligro actual para vida, cuerpo o libertad propios o de un allegado, porque al autor como afectado personal no se le exige decidirse contra su interés existencial."
+    },
+    {
+      "termino": "error sobre el tipo exculpante",
+      "definicion": "El autor supone erróneamente circunstancias que, de existir, lo habrían exculpado según el art. 35; excluye la pena si fue inevitable y la atenúa si fue evitable."
+    },
+    {
+      "termino": "tabla de Carnéades",
+      "definicion": "Caso paradigmático: un náufrago arrebata el tablón a otro, que se ahoga; no está justificado pero sí exculpado."
+    },
+    {
+      "termino": "Cláusula de equivalencia",
+      "definicion": "Requisito legal por el cual la omisión debe equivaler a la realización del tipo mediante un hacer; en los simples delitos de resultado se agota en la posición de garante."
+    },
+    {
+      "termino": "Posición de garante",
+      "definicion": "Deber jurídico de impedir el resultado, que puede ser de control (dominio, injerencia, asunción de control) o de protección (familia, función pública, asunción de protección)."
+    },
+    {
+      "termino": "Omissio libera in causa",
+      "definicion": "Hacerse imposible el cumplimiento de un deber de impedir el resultado; responde quien ya actuó con dolo o imprudencia respecto del resultado al ponerse en esa situación."
+    },
+    {
+      "termino": "Injerencia",
+      "definicion": "Posición de garante por una conducta previa generadora de peligro, que exige una causación del peligro objetivamente contraria al deber, sin importar su conocibilidad."
+    },
+    {
+      "termino": "Probabilidad lindante con la seguridad",
+      "definicion": "Grado de certeza hipotética necesario para afirmar que la acción omitida habría impedido el resultado; si es seriamente dudoso, rige in dubio pro reo."
+    },
+    {
+      "termino": "Decisión al hecho",
+      "definicion": "Primer paso de la tipicidad de tentativa: dolo y demás elementos subjetivos del tipo, salvo la consciencia de realización; el autor debe estar resuelto a realizar todo su plan."
+    },
+    {
+      "termino": "Ponerse inmediatamente a realizar el tipo",
+      "definicion": "Límite entre preparación y tentativa: según la representación del autor, realiza una acción que puede producir el resultado sin otra decisión autónoma suya."
+    },
+    {
+      "termino": "Delito putativo",
+      "definicion": "El autor se equivoca sobre la norma penal misma (o sobre elementos valorativos) y cree punible lo que no lo es; es impune, a diferencia de la tentativa inidónea, donde yerra sobre los hechos."
+    },
+    {
+      "termino": "Puente de oro",
+      "definicion": "Idea de que el desistimiento por impedir la consumación se premia con impunidad para dar al autor un motivo de salvar el bien jurídico."
+    },
+    {
+      "termino": "Impresión conmovedora del Derecho",
+      "definicion": "Nombre dado a la contradicción de la norma que implica el hecho; para Frister es el fundamento de punición de la tentativa."
+    },
+    {
+      "termino": "Motivación autónoma / heterónoma",
+      "definicion": "Criterio de voluntariedad del desistimiento: autónoma si el autor valora distinto las alternativas de decisión; heterónoma si las alternativas mismas cambiaron (más riesgo, menos utilidad)."
+    },
+    {
+      "termino": "Autoría mediata",
+      "definicion": "Realizar el tipo por medio de la acción de otro usado como instrumento, sin su voluntad: requiere un defecto de voluntad (error, coacción, capacidad de decisión disminuida) en el intermediario."
+    },
+    {
+      "termino": "Plan del hecho vinculante",
+      "definicion": "Proyecto de un hecho común que cada interviniente acepta y cuya parte ejecuta; para Frister es elemento del tipo objetivo, se refiere solo a la acción común y no al resultado."
+    },
+    {
+      "termino": "Competencia interna en la decisión",
+      "definicion": "Según el plan común, tener a cargo (solo o con otros) decidir sobre la comisión del hecho; fundamenta la coautoría aunque no se ejecute ni sea importante el aporte."
+    },
+    {
+      "termino": "Exceso",
+      "definicion": "Conducta de un interviniente que se sale del plan vinculante; no se imputa a los demás como parte de la acción común."
+    },
+    {
+      "termino": "Principio de responsabilidad",
+      "definicion": "Idea (rechazada por Frister) de que solo hay autoría mediata si el ejecutor no es penalmente responsable."
+    },
+    {
+      "termino": "Instrumento fungible / dominio de la organización",
+      "definicion": "Figura de la autoría mediata por aparatos de poder organizados que Frister rechaza por innecesaria: lo resuelve con coautoría o con coacción según las reglas generales."
+    },
+    {
+      "termino": "Omnimodo facturus",
+      "definicion": "Autor ya firmemente decidido a cometer el hecho; el consejo no causa su decisión, por lo que no hay instigación consumada."
+    },
+    {
+      "termino": "Determinar (instigación)",
+      "definicion": "Causar en otro la decisión al hecho aconsejándole cometer un delito determinado; basta que el consejo sea condición necesaria de la decisión."
+    },
+    {
+      "termino": "Prestar ayuda",
+      "definicion": "Realizar una acción que forma parte del hecho cometido, es decir, del plan del hecho efectivamente ejecutado, sin exigir causalidad ni incremento del riesgo."
+    },
+    {
+      "termino": "Exceso del autor",
+      "definicion": "Hecho que va más allá del consejo impartido; no se imputa al instigador porque falta ya el tipo objetivo de la instigación."
+    },
+    {
+      "termino": "Complicidad psíquica",
+      "definicion": "Aprobación expresa o concluyente que da al hecho un sentido adicional para el autor; requiere un actuar y no un mero no oponerse."
+    },
+    {
+      "termino": "Agent provocateur",
+      "definicion": "Quien instiga esperando que el autor sea detenido antes de la consumación; carece del dolo de consumación y no es punible por instigación a la tentativa."
     }
   ],
   "capitulos": [
@@ -239,5 +502,37 @@
       "resumen": "Comunidad del actuar: plan vinculante, acción unitaria, exclusión de excesos, coautoría sucesiva. Medida de intervención: teoría subjetiva vs. dominio del hecho.",
       "paginas": "557-572"
     }
-  ]
+  ],
+  "fuente_y_calidad": {
+    "nota": "Síntesis rehecha el 10-dic-2026 con el texto completo del libro. Hasta la p. 163 el texto viene del PDF; desde ahí es OCR (Tesseract) de los pedazos del PDF en Drive. La versión anterior de esta síntesis, desde el cap. 8, se había armado sobre el índice y NO sobre el texto de Frister.",
+    "paginas_por_episodio": {
+      "01": "67-86, 148-158",
+      "02": "161-197",
+      "03": "201-217",
+      "04": "221-248",
+      "05": "249-262",
+      "06": "265-318",
+      "07": "322-360",
+      "08": "364-404",
+      "09": "425-459",
+      "10": "455-527",
+      "11": "533-605",
+      "12": "609-635, 644-646"
+    },
+    "calidad_ocr_por_episodio": {
+      "01": "buena. Las páginas 67-86 y 148-158 tienen ruido menor (letras sueltas, notas al pie mezcladas, algunas anotaciones manuscritas intercaladas en pp. 151-153 que se ignoraron). La parte final del rango (líneas 6746-6806) es un OCR duplicado de la p. 162 del capítulo 8, fuera del tema, y no se usó. El capítulo 7 termina en la p. 158.",
+      "02": "irregular: hasta la página 163 el texto viene del PDF y es buena; el resto es OCR con ruido (palabras cortadas, manuscritos y notas al pie mezcladas, algunas frases truncadas en el cap. 9, hojas 40a-41a). El contenido principal se pudo reconstruir con confianza; ignoré notas manuscritas y fragmentos ilegibles. La hoja 48a está vacía y la 48b ya pertenece al cap. 10. La tabla-resumen de la p. 193 está en parte desordenada.",
+      "03": "irregular: texto legible en general, con ruido en columnas, notas al pie mezcladas y la tabla-resumen (esquema de riesgos) parcialmente ilegible; se usaron solo pasajes claros. Las líneas ~8885-8960 (inicio del cap. 11, dolo) quedaron fuera por no pertenecer al tema. El guion mide 1898 palabras sin el comentario HTML inicial (~1966 con él); si hay que ajustar al tope de 1900 incluyéndolo, recortar unas 70 palabras.",
+      "04": "irregular. Hay ruido en las notas al pie y en algunas hojas, como 19a, 22a-23a y partes de 17a. Los números de página impresos salen deformados (por ejemplo 291 por 221 y 997 por 227), por eso las páginas 221-248 se dedujeron del orden de las hojas. El texto principal es legible. Las líneas 9950 a 10030 ya pertenecen al capítulo 12 y no se usaron.",
+      "05": "irregular: texto legible en lo esencial, con ruido y palabras cortadas en notas al pie y algunos renglones; las ideas centrales y los ejemplos se reconstruyen sin dudas. Las líneas del capítulo 13 (10437-10510) solo se usaron para ubicar el final.",
+      "06": "irregular: el texto es legible en general, con ruido puntual (palabras cortadas, notas al pie mezcladas con el cuerpo, algunos párrafos truncados en págs. 272, 286 y 316); la síntesis se apoya solo en pasajes claros. Se agregó el límite 265 por el inicio de la hoja 32a; el tramo 12265-12400 es el capítulo 16 (legítima defensa) y quedó para el episodio 7. Nota de forma: se descartó el apartado de justificación en el delito imprudente por límite de extensión; el archivo ocupa ~1.850 palabras contando el comentario de fuentes.",
+      "07": "irregular: texto legible en lo sustancial, con ruido frecuente (palabras partidas, parágrafos y signos corruptos, notas al pie mezcladas con el cuerpo). El inicio del cap. 16 queda fuera del tramo y la pág. 342 está truncada. El cierre del cap. 17 ocupa el tramo, y a partir de la línea 13860 comienza el cap. 18, que no se usó. Algunos pasajes dudosos (p. ej. la relación del parágrafo 34 con el estado de coacción) se reconstruyeron por contexto.",
+      "08": "irregular: el cap. 18 y gran parte del 19 y 20 son legibles con ruido menor (acentos, números de nota pegados al texto); las págs. 388-389 y 404 (cap. 20, inicio del fundamento y cierre del supralegal) tienen texto en columnas mezcladas y fragmentos perdidos que se reconstruyeron solo con lo legible; la cifra de alcoholemia y varias notas al pie son ilegibles. Nota: la clave de estamento extra \"\" en sintesis es un residuo, ignorar; las claves reales son culpabilidad y error_de_prohibicion. El episodio cubre las págs. 364-404; no usé el cap. 21.",
+      "09": "irregular: texto legible en general, pero con ruido en números de página (deducidos por secuencia), algunas notas al pie rotas y esquemas finales parcialmente ilegibles; no afecta lo sustantivo. Nota: el cierre 'En el próximo' usa 'Tentativa y desistimiento'; la lista de ejemplos del texto se ajustó a lo legible.",
+      "10": "irregular: texto legible en general, con ruido en párrafos sueltos (notas al pie truncadas, palabras cortadas, símbolos de párrafo confundidos, cuadros de esquemas ilegibles). El tramo 17440-19750 incluye además el comienzo del cap. 25 (desde ~línea 19672), que no se usó; el inicio del cap. 23 quedó fuera del rango asignado, por lo que el apartado inicial sobre teoría objetiva/subjetiva se toma solo de lo que aparece desde la página 455. Las páginas impresas se leen con dificultad (p. 455 inferida de la sucesión).",
+      "11": "irregular: texto legible en general, pero con ruido y omisiones en notas al pie, algunos párrafos truncados y un bloque de esquema ilegible (inicio p. 555); se usó solo el texto principal claro. El episodio abarca p. 533-605 (el cap. 25 aparece desde la mitad, por el recorte de líneas).",
+      "12": "irregular: el tramo disponible arranca en la página 609, a mitad del capítulo 28, y termina en la página 659 con el cap. 29. Hay notas al pie y varias líneas parcialmente ilegibles (por ejemplo, partes de las hojas 43a y 53a), pero el cuerpo del texto es en general comprensible. Quedaron fuera del guion el comienzo del capítulo 28, la autoría mediata y coautoría tentadas, el desistimiento y el parágrafo 30."
+    },
+    "no_cubierto": "Caps. 1, 4-6 (fuentes, legalidad, validez, consecuencias), 21 (otros presupuestos de punibilidad), 29 parcial y 30-31 (concursos): no entran en la teoría del delito que usa el trabajo final."
+  }
 }

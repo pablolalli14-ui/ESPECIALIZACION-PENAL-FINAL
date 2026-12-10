@@ -16,14 +16,23 @@ import sys
 from pathlib import Path
 
 ETAPAS_LABEL = {
+    "fundamentos_culpabilidad": "Fundamentos: pena y principio de culpabilidad",
+    "sistema_delito": "Sistema del delito",
     "accion": "Acción",
     "tipicidad_objetiva": "Tipicidad objetiva",
+    "causalidad": "Causalidad",
     "imputacion_objetiva": "Imputación objetiva",
     "tipicidad_subjetiva_dolo": "Tipo subjetivo · Dolo",
     "error_de_tipo": "Error de tipo",
+    "dolus_generalis": "Desviaciones del curso causal · dolus generalis",
+    "imprudencia": "Imprudencia",
     "antijuridicidad": "Antijuridicidad",
+    "consentimiento": "Consentimiento",
+    "legitima_defensa": "Legítima defensa",
+    "estado_de_necesidad": "Estado de necesidad",
     "culpabilidad": "Culpabilidad",
     "error_de_prohibicion": "Error de prohibición",
+    "omision": "Omisión",
     "tentativa": "Tentativa",
     "autoria_participacion": "Autoría y participación",
 }
@@ -39,6 +48,10 @@ def render_autor(d):
         L.append("")
         L.append(f"**Línea teórica:** {d['linea_teorica']}")
     L.append("")
+    nota = (d.get("fuente_y_calidad") or {}).get("nota")
+    if nota:
+        L.append(f"> **Fuente:** {nota}")
+        L.append("")
     if d.get("tesis_central"):
         L.append("## Tesis central")
         L.append("")
@@ -53,7 +66,8 @@ def render_autor(d):
     if any(est.values()):
         L.append("## Postura en la teoría del delito")
         L.append("")
-        for key, label in ETAPAS_LABEL.items():
+        extra = {k: k.replace("_", " ").capitalize() for k in est if k not in ETAPAS_LABEL}
+        for key, label in {**ETAPAS_LABEL, **extra}.items():
             val = est.get(key)
             if val:
                 L.append(f"### {label}")
