@@ -60,7 +60,7 @@ Requisito tres: sin exceso. Lo que se hace fuera del plan no se imputa a los dem
 
 ## La medida de intervención en los delitos dolosos
 
-Acá está lo más importante. Frister critica dos criterios. Uno mira si el sujeto quiere el hecho como propio o como ajeno. El otro, el dominio del hecho de Roxin, mira el dominio objetivo. Dice que ambos terminan en una valoración "como totalidad", sin parámetros objetivos firmes.
+Acá está lo más importante. Frister critica dos criterios. Uno mira si el sujeto quiere el hecho como propio o como ajeno. El otro, el del dominio del hecho, mira el dominio objetivo. Dice que ambos terminan en una valoración "como totalidad", sin parámetros objetivos firmes.
 
 Su propuesta: es autor quien ejecuta de propia mano una parte de la acción ejecutiva, o quien según el plan común tiene competencia interna en la decisión sobre la comisión del hecho.
 
