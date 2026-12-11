@@ -12,15 +12,15 @@ Estamos en el tipo objetivo de los delitos de resultado, dentro de la imputació
 
 Todo resultado se explica por la convergencia de cuatro variables. El autor. La propia víctima. Un tercero. O un mero infortunio, es decir, una desgracia. Casi siempre se combinan.
 
-No hace falta que el aporte del autor explique el resultado él solo. Basta con que se realice, en todo o en parte. Una cuota de infortunio o un aporte de la víctima no impiden la imputación por sí mismos.
+No hace falta que el aporte del autor explique el resultado él solo. Basta con que se realice en todo o en parte. Un aporte de la víctima o una cuota de infortunio no impiden la imputación.
 
 Pero hay límites. Si el resultado se explica por sí solo a partir de la competencia de la víctima, por su propia imprudencia o por haberse metido en una actividad riesgosa, el caso queda fuera del interés penal. Si el aporte de la víctima no alcanza y hace falta el del autor, puede haber imputación contra él.
 
-Su ejemplo es una sentencia española. Alguien reta a otro, que tiene un arma, a hacer un alarde de puntería. La víctima se mueve de golpe en el disparo y muere. Hubo condena por homicidio imprudente, con la pena atenuada.
+Su ejemplo es una sentencia española. Alguien reta a otro, que tiene un arma, a hacer un alarde de puntería. La víctima se mueve de golpe en el disparo y muere. Hubo condena por homicidio imprudente, con pena atenuada.
 
 Si el resultado lo explica un tercero que no se había considerado, hay que recomenzar el análisis tratándolo como posible autor. Su ejemplo: un auto choca a una moto y después se descubre que quedó sin frenos por una mala reparación del día anterior, imposible de prever para el conductor. El mecánico pasa a ser el posible autor.
 
-Si el resultado se explica enteramente por un infortunio imprevisible, como un rayo o un mar embravecido, no hay imputación. Si la mala suerte solo acompaña, se considera, si corresponde, al medir la pena.
+Si un infortunio imprevisible, como un rayo, explica todo el resultado, no hay imputación. Si solo acompaña, se considera al medir la pena.
 
 ## El comportamiento alternativo conforme a Derecho
 
@@ -46,7 +46,7 @@ Primera variante. Si el resultado se habría producido igual, aunque el autor hu
 
 Segunda variante. Los peritos dicen que cumplir la norma solo posible o probablemente habría evitado el resultado. Ahí queda una chance, aunque sea mínima, de que hubiera sido inútil. Entonces se aplica in dubio pro reo, o sea, la duda favorece al acusado, y no hay imputación.
 
-Los ejemplos de Rafecas son varios. El conductor que va diez kilómetros por hora sobre el límite y atropella a un peatón que cruzaba distraído a mitad de cuadra. Una anestesia con cocaína en lugar de novocaína, con un paciente que posiblemente habría muerto igual. Y el caso alemán del camionero que adelanta a un ciclista muy ebrio a setenta y cinco centímetros. El ciclista gira y cae bajo las ruedas. Probablemente el accidente habría ocurrido igual con la distancia debida. Decir que lo habría esquivado es una conjetura, y con una conjetura no se imputa.
+Sus ejemplos. El conductor que va diez kilómetros por hora sobre el límite y atropella a un peatón que cruzaba distraído a mitad de cuadra. Una anestesia con cocaína en lugar de novocaína, con un paciente que posiblemente habría muerto igual. Y el caso alemán del camionero que adelanta a un ciclista muy ebrio a setenta y cinco centímetros. El ciclista gira y cae bajo las ruedas. Probablemente el accidente habría ocurrido igual con la distancia debida. Decir que lo habría esquivado es una conjetura, y con una conjetura no se imputa.
 
 Rafecas agrega dos casos parecidos. Primero, cuando el autor entra al terreno desaprobado de un modo casi imperceptible: ir a ciento treinta y dos kilómetros por hora donde el máximo es ciento treinta. Por regla general, la imputación fracasa, porque es muy difícil mostrar que cumplir la norma habría evitado el resultado con certeza. Segundo, la víctima con una constitución anómala. Si alguien tira una piedrita y el golpeado, hemofílico, muere por un corte mínimo, se realizó el peligro latente de ser hemofílico y no el de la pedrada.
 
@@ -54,7 +54,7 @@ Rafecas agrega dos casos parecidos. Primero, cuando el autor entra al terreno de
 
 Existe una postura minoritaria. Dice que basta la mera posibilidad o probabilidad de que el comportamiento correcto hubiera salvado el bien. Se apoya en que las normas existen para cumplirse, también cuando evitar el resultado solo es posible.
 
-Rafecas la rechaza. Dice que esas razones son de la primera regla, no de la segunda. Dice que convertiría los delitos de daño en delitos de peligro condicionados por el resultado. Y dice que lo decisivo es si el resultado encaja en el fin de la norma. Señala que la jurisprudencia alemana no la aceptó, y que en Argentina la jurisprudencia mayoritaria aplica in dubio pro reo, como en el caso Storchi, de la Casación Penal de la Ciudad de Buenos Aires.
+Rafecas la rechaza. Dice que esas razones son de la primera regla, no de la segunda. Dice que convertiría los delitos de daño en delitos de peligro. Y dice que lo decisivo es si el resultado encaja en el fin de la norma. Señala que la jurisprudencia alemana no la aceptó, y que en Argentina la jurisprudencia mayoritaria aplica in dubio pro reo, como en el caso Storchi, de la Casación Penal de la Ciudad de Buenos Aires.
 
 ## Más allá del alcance de la norma
 
@@ -62,11 +62,11 @@ Acá el comportamiento alternativo sí habría evitado el resultado. Pero no hay
 
 Primer grupo, el tiempo y el lugar. Un conductor sale de Buenos Aires con exceso de velocidad durante unos kilómetros. Sesenta kilómetros después, en La Plata, ya dentro del límite, atropella a un niño que cruza de improviso. El exceso fue condición del resultado y riesgo no permitido. Pero el sentido de los límites de velocidad no es que el conductor llegue más tarde al lugar del accidente.
 
-Segundo grupo, la desviación decisiva del curso causal. Por ejemplo, el conductor ebrio que choca solo porque había aceite en la ruta. Su ejemplo: un asaltante, con dolo de matar, le dispara a un policía que intentó detenerlo. Un helicóptero policial lleva al herido al hospital y se cae por una falla mecánica. El policía muere en el acto. La causalidad natural se mantiene, porque sin el disparo el policía no habría estado en el helicóptero. Pero el resultado se explica por el mantenimiento deficiente y por la mala suerte de estar a bordo. El curso nuevo desplaza al del autor. Solo cabe fundar una tentativa de homicidio.
+Segundo grupo, la desviación decisiva del curso causal. Por ejemplo, el conductor ebrio que choca solo por el aceite en la ruta. Otro caso: un asaltante, con dolo de matar, le dispara a un policía que intentó detenerlo. Un helicóptero policial lleva al herido al hospital y se cae por una falla mecánica. El policía muere en el acto. La causalidad natural se mantiene, porque sin el disparo el policía no habría estado en el helicóptero. Pero el resultado se explica por el mantenimiento deficiente y por la mala suerte de estar a bordo. El curso nuevo desplaza al del autor. Solo cabe fundar una tentativa de homicidio.
 
 Algo similar pasa con la pulmonía que se contrae en el hospital. En cambio, se imputan las consecuencias dentro del peligro primario, como una infección mortal por una lesión peligrosa. En el caso límite que cuenta Rafecas, un hombre apuñala a otro con dolo de matar, pero la billetera frena el cuchillo. El herido muere en el hospital por una infección de las heridas. Se imputa, porque la lesión incrementó el riesgo de infección.
 
-Tercer grupo, las consecuencias que el legislador no tuvo en cuenta. Alguien maneja a exceso de velocidad en una zona residencial. Un niño cruza y el conductor no frena. Un vecino que lo mira desde su ventana sufre un shock y muere. El autor responde por el niño. No por el vecino, porque las reglas de tránsito protegen de colisiones, no de presenciar la escena. Distinto es el robo con violencia donde la víctima muere de un paro cardíaco por el terror. Eso sí está dentro del alcance.
+Tercer grupo, las consecuencias que el legislador no tuvo en cuenta. Alguien maneja a exceso de velocidad en una zona residencial. Un niño cruza y el conductor no frena. Un vecino que lo mira desde su ventana sufre un shock y muere. El autor responde por el niño y no por el vecino: las reglas de tránsito protegen de colisiones, no de presenciar la escena. Distinto es el robo con violencia donde la víctima muere de un paro cardíaco por el terror. Eso sí está dentro del alcance.
 
 Las consecuencias tardías se imputan si son la realización, aunque tardía, del riesgo. Así, el médico que transfunde sangre infectada con el virus del sida responde si el paciente muere tiempo después.
 
@@ -84,7 +84,7 @@ Tres. Aunque el comportamiento correcto habría evitado el resultado, no se impu
 
 ## Preguntas de repaso
 
-Pregunta uno. ¿Qué grado de certeza pide Rafecas para decir que el riesgo se realizó en el resultado?
+Pregunta uno. ¿Qué certeza pide Rafecas para decir que el riesgo se realizó en el resultado?
 
 [PAUSA]
 

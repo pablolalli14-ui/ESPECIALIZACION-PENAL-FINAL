@@ -14,7 +14,7 @@ De los miles de aportes que condicionan un resultado, casi todos se descartan po
 
 ## El punto de partida: los riesgos permitidos
 
-Toda actividad humana trae riesgos para terceros: conducir, construir, operar a un paciente, volar. Si se quisieran bajar a cero, la actividad se paralizaría. Rafecas rechaza la imagen de los bienes jurídicos como piezas de museo. La política criminal razonable reconoce riesgos permitidos: aunque haya consecuencias lesivas, el Derecho penal no interviene. Interviene solo cuando el autor se pasa al riesgo ya no permitido.
+Toda actividad humana trae riesgos para terceros: conducir, construir, operar a un paciente, volar. Si se quisieran bajar a cero, la actividad se paralizaría. La política criminal razonable reconoce riesgos permitidos: aunque haya consecuencias lesivas, el Derecho penal no interviene. Interviene solo cuando el autor se pasa al riesgo ya no permitido.
 
 Lo explica con María, que baja en ascensor, desayuna, toma un taxi y vuela. Cientos de personas la ayudaron y ella no conoce a ninguna. Si cada uno controlara a todos, la sociedad se trabaría. Los contactos anónimos funcionan si confiamos en que cada uno cumple su rol.
 
@@ -34,7 +34,7 @@ El límite de una autopista es ciento treinta kilómetros por hora. Si el conduc
 
 Con la omisión es igual: si las normas exigen revisar un avión cada noventa días, a los cien el dueño entró en el riesgo no permitido.
 
-Dos aclaraciones. Quien desvía un disparo para que hiera en el brazo y no en el corazón disminuye el riesgo, y la imputación fracasa. En cambio, quien salva a un niño atrapado en un incendio arrojándolo a los brazos de un vecino, y el niño se fractura la clavícula, crea por sí mismo un riesgo desaprobado, aunque luego, en la antijuridicidad, se diga que actuó conforme a derecho. Y el riesgo debe superar la insignificancia: arrojar un guijarro desde un avión no la supera.
+Quien desvía un disparo para que hiera en el brazo y no en el corazón disminuye el riesgo, y la imputación fracasa. En cambio, quien salva a un niño atrapado en un incendio arrojándolo a los brazos de un vecino, y el niño se fractura la clavícula, crea por sí mismo un riesgo desaprobado, aunque luego, en la antijuridicidad, se diga que actuó conforme a derecho. Y el riesgo debe superar la insignificancia: arrojar un guijarro desde un avión no la supera.
 
 ## Riesgo permitido y justificación
 
@@ -50,7 +50,7 @@ El mozo estudiante de biología sirve una ensalada y, por sus conocimientos, adv
 
 **Principio de confianza.** Rige cuando una actividad la hace un grupo con reparto de tareas, como una empresa, un juzgado o el tránsito. Todos pueden confiar en que los demás cumplen su rol. Si cada uno controlara al resto, nadie podría concentrarse en lo suyo. Si alguien se sale de su rol sin que los demás lo adviertan, la imputación en principio no los alcanza. 
 
-Tiene límites. Se reduce si la función exclusiva es controlar, como un auditor. Cede cuando el desvío es ostensible: un empleado entrega un expediente a un desconocido a cambio de dinero, y lo ven el secretario o el juez. Ahí tienen que intervenir. Cede cuando el otro perdió la capacidad de cumplir, y cuando hay infracciones frecuentes de terceros. En una sentencia chilena, un cirujano operó con un anestesista que casi no conocía, no atendió las alarmas del monitor y la paciente murió. Se lo hizo responsable de homicidio culposo.
+Tiene límites. Cede cuando el desvío es ostensible: un empleado entrega un expediente a un desconocido a cambio de dinero, y lo ven el secretario o el juez. Ahí tienen que intervenir. Cede cuando el otro perdió la capacidad de cumplir, y cuando hay infracciones frecuentes de terceros. En una sentencia chilena, un cirujano operó con un anestesista que casi no conocía, no atendió las alarmas del monitor y la paciente murió. Se lo hizo responsable de homicidio culposo.
 
 **Prohibición de regreso a conductas neutrales.** Para Rafecas deriva del principio de confianza. Quien cumple un rol básico y estereotipado no responde por lo que otro haga con su aporte, aun si conoce el plan delictivo. Ahí se diferencia de la confianza. Sus ejemplos: el panadero que vende pan a quien dice que lo va a envenenar, el taxista que lleva a tres que se ponen pasamontañas para asaltar un banco, el kiosquero que vende fósforos a quien dice que quemará la Facultad, y el empleado de la estación de servicio que carga nafta a quien lleva cocaína. Hay conducta y causalidad. Pero nadie se salió de su rol, y lo que haga el cliente no forma parte de él. Lo más que se les puede reprochar es una omisión de auxilio, no el resultado.
 

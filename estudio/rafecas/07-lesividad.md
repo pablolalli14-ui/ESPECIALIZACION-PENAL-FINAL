@@ -2,23 +2,23 @@
 
 # Rafecas, episodio 7. Lesividad: bien jurídico, consentimiento, insignificancia y peligro abstracto
 
-Hoy vemos el último filtro grande de la tipicidad objetiva según Rafecas: la lesividad. Es una exigencia constitucional que se aplica en todos los casos. Para el caso final importa porque te da razones para decir que un hecho que solo en apariencia encaja en un tipo no es típico.
+Hoy vemos la lesividad, un filtro de la tipicidad objetiva según Rafecas. Es una exigencia constitucional que se aplica en todos los casos. Para el caso final importa porque te da razones para decir que un hecho que solo en apariencia encaja en un tipo no es típico.
 
 ## Dónde estamos
 
-Estamos en la tipicidad objetiva. Ya vimos la causalidad y la imputación objetiva. Rafecas agrega un paso aparte, uno de los tres pilares constitucionales del Derecho penal, que sale del artículo diecinueve de la Constitución Nacional. Ese artículo dice que las acciones privadas que no ofenden al orden y a la moral pública ni perjudican a un tercero están exentas de la autoridad de los magistrados.
+Estamos en la tipicidad objetiva. Rafecas suma un paso aparte, uno de los tres pilares constitucionales del Derecho penal, que sale del artículo diecinueve de la Constitución Nacional. Ese artículo dice que las acciones privadas que no ofenden al orden y a la moral pública ni perjudican a un tercero están exentas de la autoridad de los magistrados.
 
-Rafecas sigue el voto del juez Petracchi en el caso Montalvo. Lo que autoriza la intervención del Estado es el daño o el peligro concreto para bienes de otros, no cualquier efecto sobre el mundo exterior.
+Sigue el voto del juez Petracchi en el caso Montalvo: lo que autoriza la intervención del Estado es el daño o el peligro concreto para bienes de otros, no cualquier efecto sobre el mundo exterior.
 
-Rafecas dice que este análisis también se puede ver como parte de la imputación objetiva: si el caso no pasa el test, queda fuera del alcance de la prohibición.
+Este análisis también se puede ver como parte de la imputación objetiva: si el caso no pasa el test, queda fuera del alcance de la prohibición.
 
 ## Para qué sirven las normas penales
 
 Rafecas le reconoce dos funciones a la norma penal. La primera es la de determinación. La norma orienta la conducta de las personas para que no dañen ni pongan en peligro bienes jurídicos ajenos. La segunda es la de valoración. Al comparar la conducta con la norma, aparece un juicio negativo que permite hablar de injusto.
 
-De cada función sale un componente del injusto. De la función de determinación sale el disvalor de resultado, que exige afectar o poner en peligro un bien jurídico. De la función de valoración sale el disvalor de acción, cuyo componente principal es el dolo. Los dos hacen falta en todos los casos, sean activos u omisivos, dolosos o imprudentes.
+De cada función sale un componente del injusto. De la función de determinación sale el disvalor de resultado, que exige afectar o poner en peligro un bien jurídico. De la función de valoración sale el disvalor de acción, cuyo componente principal es el dolo. Los dos hacen falta en todos los casos.
 
-Rafecas rechaza los dos extremos. Un injusto solo con disvalor de resultado lleva a la responsabilidad objetiva, el viejo versari in re illicita, o sea, responder incluso por el caso fortuito. Un injusto solo con disvalor de acción castiga la mera desobediencia. Si falta alguno de los dos componentes, por ausencia o por insignificancia, no hay injusto penal.
+Rafecas rechaza los dos extremos. Un injusto solo con disvalor de resultado lleva a la responsabilidad objetiva, el viejo versari in re illicita, o sea, responder incluso por el caso fortuito. Un injusto solo con disvalor de acción castiga la mera desobediencia. Si falta alguno, o es insignificante, no hay injusto penal.
 
 ## El bien jurídico
 
@@ -30,11 +30,9 @@ Aclara que el bien ya está protegido por todo el ordenamiento. El Derecho penal
 
 Hay dos clases de bienes. Los individuales son la vida, la integridad sexual, la libertad, la salud, la propiedad, el honor, la intimidad y otros. Son disponibles por su titular y tienen objeto de ataque tangible. Sus tipos son delitos de daño. Los colectivos, como el ambiente, la salud pública, la fe pública o el orden constitucional, no son disponibles por una persona sola. Se los puede poner en peligro pero no dañar, y los tipos que los protegen son delitos de peligro. En estos el resultado jurídico es una puesta en peligro seria y concreta.
 
-Rafecas critica la inflación penal: el legislador inventa supuestos bienes y el Derecho penal se confunde con el administrativo.
-
 ## Primera regla de exclusión: no hay afectación al bien jurídico
 
-Hay casos donde la conducta encaja formalmente en un tipo, pero no afecta ni pone en peligro el bien, y quedan fuera del sentido de la prohibición. Dos ejemplos. Un policía conduce un auto robado con patente falsa al depósito judicial. Un laboratorio autorizado almacena heroína para proveer a hospitales. En ambos hay atipicidad. No se resuelve en la antijuridicidad, porque la actividad está fomentada por el ordenamiento.
+Hay casos donde la conducta encaja formalmente en un tipo, pero no afecta ni pone en peligro el bien, y quedan fuera del sentido de la prohibición. Dos ejemplos. Un policía conduce un auto robado con patente falsa al depósito judicial. Un laboratorio autorizado almacena heroína para hospitales. En ambos hay atipicidad, no justificación, porque el ordenamiento fomenta esa actividad.
 
 ### El consentimiento
 
@@ -48,9 +46,9 @@ Requisitos para que valga. Primero, capacidad de obrar y plena comprensión. Par
 
 Para Rafecas, en un Estado de derecho el punto de partida es que la vida es disponible, como cualquier bien individual. Cita a Arthur Kaufmann: nadie está obligado frente a la comunidad a vivir. Critica a Roxin, que ve la vida como indisponible, una especie de tabú social. Para Rafecas eso es paternalista.
 
-Sobre Argentina cita el caso Albarracini de la Corte Suprema, donde se respetó la negativa a una transfusión de un testigo de Jehová, con base en el artículo diecinueve. Para Rafecas, si el paciente está consciente y en plenitud, su consentimiento es directamente atípico para quien lo ayuda.
+Sobre Argentina, cita el caso Albarracini de la Corte Suprema, donde se respetó la negativa a una transfusión de un testigo de Jehová, con base en el artículo diecinueve. Para Rafecas, si el paciente está consciente y en plenitud, su consentimiento es directamente atípico para quien lo ayuda.
 
-Reconoce que la mayoría de la doctrina nacional no dio este paso y que la ley de derechos del paciente tiene como inexistentes las directivas anticipadas que impliquen prácticas eutanásicas. Duda de que eso sea compatible con el artículo diecinueve, pero dice que excede su obra.
+Reconoce que la mayoría de la doctrina nacional no dio este paso y que la ley de derechos del paciente tiene como inexistentes las directivas anticipadas que impliquen eutanasia. Duda de que eso sea compatible con el artículo diecinueve.
 
 Distingue la instigación o ayuda al suicidio del artículo ochenta y tres. Lo que ahí se protege no es la vida del suicida, sino su autodeterminación frente a terceros interesados. Si el autor aprovecha una perturbación psíquica, el consentimiento no cubre su actuación.
 
@@ -78,7 +76,7 @@ Primera. Afecta el equilibrio republicano. El juicio que vincula la conducta, el
 
 Segunda. Ignora la garantía de lesividad, que exige verificar en concreto una afectación mínima del bien.
 
-Tercera. Es incompatible con la culpabilidad, porque se presume sin prueba en contrario hasta la culpabilidad del autor.
+Tercera. Es incompatible con la culpabilidad, porque esta también se presume sin prueba en contrario.
 
 Como caso testigo cuenta el caso Telenoche, que él decidió como juez en 2005. Un programa periodístico consiguió un documento falso para mostrar lo fácil que era, con el consentimiento de la cantante cuyo nombre usó, y entregó todo a la autoridad. Con la lógica del peligro abstracto había que imputar a todos. Rafecas los sobreseyó, porque dejaron a la fe pública en mejor situación.
 
@@ -94,7 +92,7 @@ Las señales son estas: alguien consintió lo que le hicieron, el hecho es de es
 
 ## Resumen en tres ideas
 
-Una. La lesividad sale del artículo diecinueve y exige disvalor de resultado: lesión o peligro real de un bien jurídico material, de rango constitucional.
+Una. La lesividad sale del artículo diecinueve y exige disvalor de resultado: lesión o peligro real de un bien jurídico material.
 
 Dos. Quedan fuera del tipo los casos sin afectación, como los de consentimiento expreso válido sobre bienes individuales, y los de afectación insignificante.
 
@@ -108,11 +106,11 @@ Pregunta uno. ¿Qué dos componentes del injusto exige Rafecas y de qué funció
 
 Respuesta: el disvalor de resultado, que sale de la función de determinación, y el disvalor de acción, que sale de la función de valoración. Si falta uno, no hay injusto.
 
-Pregunta dos. ¿Qué requisitos debe tener un consentimiento para excluir la tipicidad?
+Pregunta dos. ¿Qué requisitos tiene el consentimiento que excluye la tipicidad?
 
 [PAUSA]
 
-Respuesta: capacidad de obrar y comprensión, consentimiento informado, ausencia de error o engaño, y ausencia de violencia o coacción. Además, el que consiente debe ser el único titular y el bien debe ser individual.
+Respuesta: capacidad de obrar y comprensión, consentimiento informado, ausencia de error o engaño, y ausencia de violencia o coacción. Además, debe ser el único titular y el bien debe ser individual.
 
 Pregunta tres. ¿Por qué considera inconstitucional el peligro abstracto?
 
