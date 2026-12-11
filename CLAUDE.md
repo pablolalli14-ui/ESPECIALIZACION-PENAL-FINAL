@@ -147,12 +147,18 @@ falle por tamaño. Su síntesis tiene calidad desigual por ruido de OCR (ver
 dolo, error de tipo, antijuridicidad, culpabilidad y error de prohibición; sin
 síntesis confiable en tentativa y autoría/participación.
 
-Rafecas — *Derecho penal sobre bases constitucionales* (37–41 MB, escaneado sin
-capa de texto real, ni siquiera vía Google Docs) sigue sin extraerse. Se usa como
-bibliografía secundaria en varios trabajos-modelo del banco, pero su enfoque
-constitucional no puede ser la línea única del trabajo final (la pauta prohíbe
-discusión constitucional) — solo serviría como referencia complementaria, no como
-una 7ª línea de autor.
+Rafecas — *Derecho penal sobre bases constitucionales* (Didot, 2021): extraído el
+11-dic-2026. El PDF de 41 MB estaba compartido por enlace, así que se bajó directo
+(`drive.usercontent.google.com/download?id=...&confirm=t`) y se le hizo OCR local; texto y
+síntesis en `doctrina/_auxiliar/rafecas/`, serie de estudio de 14 episodios en
+`estudio/rafecas/`. Es material de **base** para entender la estructura de la teoría del
+delito con el CP argentino; su enfoque constitucional no puede ser la línea única del
+trabajo final (la pauta prohíbe discusión constitucional), así que no es una 7ª línea de autor.
+
+Libros escaneados en general: si el PDF de Drive pesa más de 10 MB y no está compartido
+por enlace, pedir al usuario los pedazos de menos de 10 MB (así se hizo con Frister);
+OCR con dos páginas por hoja: script de recorte por mitades + Tesseract `spa` con
+`OMP_THREAD_LIMIT=1` para no trabar procesos en paralelo.
 
 ## Skill de resolución (`.claude/skills/resolver-caso-penal/`)
 

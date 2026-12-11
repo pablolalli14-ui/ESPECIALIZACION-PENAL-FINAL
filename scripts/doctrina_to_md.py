@@ -16,12 +16,16 @@ import sys
 from pathlib import Path
 
 ETAPAS_LABEL = {
+    "concepto_derecho_penal": "Concepto de Derecho penal",
+    "sistema_garantias": "Sistema de garantías",
+    "teoria_pena": "Teoría de la pena",
     "fundamentos_culpabilidad": "Fundamentos: pena y principio de culpabilidad",
     "sistema_delito": "Sistema del delito",
     "accion": "Acción",
     "tipicidad_objetiva": "Tipicidad objetiva",
     "causalidad": "Causalidad",
     "imputacion_objetiva": "Imputación objetiva",
+    "lesividad": "Lesividad",
     "tipicidad_subjetiva_dolo": "Tipo subjetivo · Dolo",
     "error_de_tipo": "Error de tipo",
     "dolus_generalis": "Desviaciones del curso causal · dolus generalis",

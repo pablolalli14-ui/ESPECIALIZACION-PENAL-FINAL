@@ -45,6 +45,29 @@ solo lo legible. Resumen para leer: `RESUMEN_FRISTER.pdf`.
 | 11 | Autoría: coautoría y autoría mediata | 533-605 |
 | 12 | Participación: instigación y complicidad | 609-635, 644-646 |
 
+## Rafecas — *Derecho penal sobre bases constitucionales* (`estudio/rafecas/`)
+
+**Serie de base, no de línea.** Sirve para entender la estructura de la teoría del delito con el
+Código Penal argentino antes de profundizar con el autor elegido. No se usa como línea del trabajo
+final (la pauta prohíbe la discusión constitucional). Texto completo por OCR; resumen: `RESUMEN_RAFECAS.pdf`.
+
+| Nº | Tema | Páginas del libro |
+|----|------|-------------------|
+| 01 | Bases constitucionales: Derecho penal y sistema de garantías | 31-89 |
+| 02 | Teoría de la pena | 129-175 |
+| 03 | Teoría del delito y conducta | 177-232 |
+| 04 | Tipicidad objetiva: estructura y causalidad | 233-250; 379-396 |
+| 05 | Imputación objetiva I: el riesgo no permitido | 250-297 |
+| 06 | Imputación objetiva II: realización del riesgo y alcance de la norma | 297-316 |
+| 07 | Lesividad: bien jurídico, consentimiento, insignificancia y peligro abstracto | 316-377 |
+| 08 | Dolo y error de tipo | 397-438 |
+| 09 | Tipos imprudentes | 439-465 |
+| 10 | Tipos omisivos | 467-508 |
+| 11 | Antijuridicidad | 509-583 |
+| 12 | Culpabilidad | 585-670 |
+| 13 | Participación criminal | 671-746 |
+| 14 | Preparación, tentativa y consumación | 747-800 |
+
 ## Próximas series
 Otto, Wessels, Hilgendorf, Jakobs: misma mecánica, con los temas según el índice de cada libro.
 Antes de armar una serie, verificar que el `.txt` del autor esté completo (el de Roxin estaba cortado
@@ -54,7 +77,7 @@ en la página ~120 y el de Frister en la 163; los dos se completaron desde el PD
 
 ```
 python3 -m pip install edge-tts
-for f in estudio/roxin/[0-9]*.md; do python3 scripts/md_to_audio.py "$f"; done
+for f in estudio/<autor>/[0-9]*.md; do python3 scripts/md_to_audio.py "$f"; done
 ```
 
 Opciones: `--voz es-AR-ElenaNeural` (voz de mujer), `--rate +10%` (más rápido), `--pausa 8`
