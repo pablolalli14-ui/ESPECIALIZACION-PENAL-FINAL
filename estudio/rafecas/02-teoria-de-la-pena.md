@@ -46,7 +46,7 @@ Rafecas da cuatro combinaciones. Máximo de ambos, como múltiples homicidios ag
 
 Después viene la culpabilidad. Rafecas la presenta como un filtro constitucional que solo funciona a favor del autor y nunca en su contra. Puede eliminar el injusto o reducir el reproche. La pena no puede superar ni la intensidad del injusto ni la culpabilidad.
 
-Rafecas dice que esta teoría supera las objeciones. No cosifica al condenado, porque no persigue otro fin que retribuir el hecho. Respeta las garantías constitucionales. Reconoce a las normas como normas de determinación de conductas y como normas de valoración. Y pone a la culpabilidad como límite que no se puede pasar. Tampoco cede ante demandas de ley y orden. Sobre la prisión, sostiene dos exigencias: dignidad intramuros, con las reglas Mandela, y oferta no compulsiva de instrucción y trabajo.
+Rafecas dice que esta teoría supera las objeciones. No cosifica al condenado, porque no persigue otro fin que retribuir el hecho. Respeta las garantías constitucionales. Reconoce a las normas como normas de determinación de conductas y como normas de valoración. Y pone a la culpabilidad como límite que no se puede pasar. Tampoco cede ante demandas de ley y orden. Para la prisión exige dignidad intramuros, según las reglas Mandela, y oferta no compulsiva de instrucción.
 
 El legislador define las escalas y clases de pena, y los jueces deben respetarlas. Para apartarse de un mínimo legal, Rafecas admite solo la declaración de inconstitucionalidad.
 
@@ -56,7 +56,7 @@ Rafecas se aparta de Welzel. Welzel decía que la misión más profunda del dere
 
 ## El abolicionismo
 
-Rafecas responde a Hulsman y Mathiesen, que proponen reemplazar el sistema penal por mediación, reparación o diálogo. Su objeción: sin monopolio estatal vuelven las venganzas privadas y públicas, con exceso y espirales de violencia. Cita a Ferrajoli: la verdadera utopía no es el abolicionismo, sino el garantismo, siempre parcial e imperfecto. Para Rafecas, la tarea es achicar la distancia entre lo que dicen las garantías y lo que pasa en la práctica.
+Rafecas responde a Hulsman y Mathiesen, que proponen reemplazar el sistema penal por mediación, reparación o diálogo. Su objeción: sin monopolio estatal vuelven las venganzas privadas y públicas, con exceso y espirales de violencia. Cita a Ferrajoli: la verdadera utopía no es el abolicionismo, sino el garantismo, siempre parcial e imperfecto. Para Rafecas, la tarea es achicar la distancia entre garantías y práctica.
 
 ## Cómo usarlo en el caso final
 
