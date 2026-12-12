@@ -167,5 +167,28 @@
       "resumen": "Presenta la estructura fundamental del injusto penal, la definición de tipo en sentido amplio y restringido, el tipo de injusto global (teoría minoritaria), y los elementos individuales del tipo (descriptivos, normativos, objetivos, subjetivos). NOTA: Este capítulo está incompleto en el texto disponible.",
       "paginas": "170-210"
     }
-  ]
+  ],
+  "fuente_y_calidad": {
+    "nota": "Revisada el 12-dic-2026. Esta síntesis no está armada sobre el índice, sino sobre un .txt truncado: termina en la p. 131 del pdf, a mitad del § 5 (teoría del tipo, n. m. 180). Lo que dice sobre los §§ 1 a 5 viene del texto. Las entradas de estructura_delito desde imputacion_objetiva en adelante (dolo, error de tipo, antijuridicidad, culpabilidad, error de prohibición, tentativa, autoría y participación) NO salen del libro: son doctrina general redactada sin fuente y tienen errores (por ejemplo, dice que el error de prohibición evitable permite condena por imprudencia). No usarlas como postura de Wessels.",
+    "cobertura": "§§ 1-4 completos y § 5 hasta el n. m. 180 (pp. 1-131 del pdf).",
+    "faltante": [
+      "imputación objetiva",
+      "dolo y error de tipo",
+      "antijuridicidad",
+      "culpabilidad",
+      "error de prohibición",
+      "tentativa y desistimiento",
+      "autoría y participación",
+      "omisión",
+      "imprudencia",
+      "concursos"
+    ],
+    "como_completar": "El PDF completo está en Drive ('Derecho-Penal-Parte-General-El-Delito-y-Su-Estructura-Wessel(1).pdf', 32 MB, privado). El conector no baja archivos de más de 10 MB. Hace falta que Pablo lo parta en pedazos de menos de 10 MB, o lo abra en Drive con 'Abrir con → Documentos de Google', o lo comparta por enlace. Ver doctrina/wessels/_PENDIENTE.md.",
+    "paginas_por_episodio": {
+      "01": "pdf 54-77",
+      "02": "pdf 78-90",
+      "03": "pdf 110-121",
+      "04": "pdf 122-131"
+    }
+  }
 }

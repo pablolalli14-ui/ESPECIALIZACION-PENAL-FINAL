@@ -88,8 +88,44 @@ no tienen episodio. Resumen para leer: `RESUMEN_JAKOBS.pdf`.
 | 09 | La justificación y la legítima defensa | 415-488 |
 | 10 | El estado de necesidad justificante | 489-518 |
 
+## Hilgendorf / Valerius — *Derecho Penal. Parte General* (`estudio/hilgendorf/`)
+
+Libro completo: pp. 1-137 de la extracción de Drive y pp. 138-357 por OCR local. Resumen para leer:
+`RESUMEN_HILGENDORF.pdf`.
+
+| Nº | Tema | Páginas del libro |
+|----|------|-------------------|
+| 01 | La pena y los principios del Derecho Penal | 1-21 |
+| 02 | La acción y la causalidad | 49-63 |
+| 03 | Imputación objetiva I: la creación del riesgo | 63-67, 299 |
+| 04 | Imputación objetiva II: la realización del riesgo | 67-71, 299-301 |
+| 05 | El dolo | 71-88 |
+| 06 | La justificación y la legítima defensa | 88-102 |
+| 07 | El estado de necesidad y el consentimiento | 103-128 |
+| 08 | La culpabilidad y las causas de exculpación | 129-148 |
+| 09 | La teoría del error | 154-173 |
+| 10 | La autoría | 175-203 |
+| 11 | La participación: instigación y complicidad | 205-223 |
+| 12 | La tentativa | 225-241 |
+| 13 | El desistimiento y la tentativa de participación | 242-264 |
+| 14 | Los delitos de omisión | 265-291 |
+| 15 | Los delitos imprudentes y los calificados por el resultado | 293-315 |
+
+## Wessels / Beulke / Satzger — *Derecho Penal. Parte General. El delito y su estructura* (`estudio/wessels/`)
+
+Incompleta: el `.txt` termina en la p. 131 del pdf, a mitad del § 5. Ver `doctrina/wessels/_PENDIENTE.md`
+(el PDF de Drive pesa 32 MB y es privado). Resumen: `RESUMEN_WESSELS.pdf`.
+
+| Nº | Tema | Páginas del pdf |
+|----|------|-----------------|
+| 01 | Función del derecho penal, fin de la pena y clasificación de los delitos | 54-77 |
+| 02 | Legalidad, analogía e interpretación | 78-90 |
+| 03 | La acción | 110-121 |
+| 04 | Los tipos penales y la teoría del tipo | 122-131 |
+
 ## Próximas series
-Otto, Wessels, Hilgendorf: misma mecánica, con los temas según el índice de cada libro.
+Otto: misma mecánica, con los temas según el índice del libro.
+Wessels: seguir desde el episodio 05 cuando esté el texto completo.
 Jakobs: completar con la Parte II del tratado cuando aparezca.
 Antes de armar una serie, verificar que el `.txt` del autor esté completo (el de Roxin estaba cortado
 en la página ~120 y el de Frister en la 163; los dos se completaron desde el PDF de Drive; el de

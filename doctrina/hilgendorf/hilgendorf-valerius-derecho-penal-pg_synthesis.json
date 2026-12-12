@@ -1,173 +1,331 @@
 {
   "autor": "Hilgendorf y Valerius (Eric Hilgendorf / Brian Valerius)",
   "obra": "Derecho Penal. Parte General",
-  "edicion": "trad. de la 2.ª ed. alemana, Ad-Hoc, Buenos Aires, 2017",
-  "linea_teorica": "Teoría sistemático-racional de cuño alemán, orientada a la estructura del delito como concatenación de niveles (tipicidad, antijuridicidad, culpabilidad). Enfoque didáctico-panorámico con énfasis en esquemas de análisis y recomendaciones prácticas para exámenes jurídicos. Recepción moderada de teorías de imputación objetiva, dominio del hecho y filosofía de la pena de cuño Roxiniano.",
-  "overview": "Manual introductorio de Derecho Penal Parte General que estructura el delito en sus niveles constitutivos (acción, tipicidad objetiva, tipicidad subjetiva/dolo, imputación objetiva, antijuridicidad con causas de justificación, culpabilidad). Hace pie en la teoría penal alemana de postgrado pero con vocación didáctica para estudiantes de primer semestre. Desarrolla extensamente tentativa, autoría y participación, delitos de omisión, imprudencia, y teoría del error. Incluye referencias a jurisprudencia y juristas alemanes de referencia.",
-  "tesis_central": "El delito requiere necesariamente la realización de una acción típica y antijurídica cometida culpablemente. La culpabilidad presupone capacidad de culpabilidad (comprensión de la ilicitud y capacidad de conducción) y está limitada por el principio de coincidencia temporal: la capacidad debe existir al momento del hecho. El análisis sistemático por niveles es la herramienta esencial para evaluar la punibilidad en casos concretos.",
+  "edicion": "trad. de la 2.ª ed. alemana por Leandro A. Dias y Marcelo A. Sancinetti, Ad-Hoc, Buenos Aires, 2017",
+  "linea_teorica": "Manual de estudio de la doctrina alemana dominante, con sistema finalista-moderado (dolo en el tipo subjetivo, culpabilidad normativa), imputación objetiva aceptada en su idea básica pero criticada por indefinida, dominio del hecho para la autoría y teoría limitada de la culpabilidad que remite a las consecuencias jurídicas para el error sobre causas de justificación. Expone cada problema con esquemas de análisis, opiniones en pugna (opinión dominante, jurisprudencia del BGH, críticas) y consejos para resolver casos de examen.",
+  "overview": "Manual didáctico de Parte General pensado para resolver casos. Recorre el delito de comisión doloso consumado (tipo, antijuridicidad, culpabilidad), la teoría del error, autoría y participación, tentativa y desistimiento, omisión, imprudencia (con los delitos calificados por el resultado), concursos y dudas sobre los hechos. Su rasgo propio es el método: cada instituto viene con un esquema de análisis, la opinión dominante, la posición de la jurisprudencia, la crítica y la toma de postura de los autores, que suelen acompañar a la doctrina mayoritaria con reservas puntuales (imputación objetiva todavía indefinida, actio libera in causa difícil de compatibilizar con la ley, rechazo del dolus generalis y del incremento del riesgo).",
+  "tesis_central": "El delito es una acción típica, antijurídica y culpable, y se analiza por niveles con esquemas fijos. El tipo tiene un lado objetivo (acción, causalidad por conditio sine qua non, imputación objetiva) y uno subjetivo (dolo como saber y querer al momento de la acción, más elementos subjetivos especiales). La justificación tiene la misma estructura que el tipo (situación objetiva, acción permitida, elemento subjetivo). La culpabilidad es un reproche jurídico personal por falta de fidelidad al Derecho. Las formas especiales (tentativa, omisión, imprudencia, participación) modifican ese esquema básico en puntos precisos.",
+  "fuente_y_calidad": {
+    "nota": "Síntesis rehecha el 12-dic-2026 con el texto completo del libro. La versión anterior (2-jul-2026) se había armado cuando el .txt solo tenía la extracción de Google Drive hasta la p. 137 (con páginas desordenadas); para los §§ 6 a 15 se apoyaba en el índice y en conocimiento general, no en el texto. El .txt actual tiene las pp. 1-137 de la extracción de Drive (legible, con números de página sueltos y algo de desorden) y las pp. 138-357 por OCR local (Tesseract spa, marcas [p. N]). Calidad: buena en el cuerpo del texto; con ruido en notas al pie, que se descartaron; algunos pasajes sueltos ilegibles (por ej. § 8 n. m. 1-4 y parte del elemento subjetivo de justificación en § 5).",
+    "cobertura": "Libro completo: §§ 1-15 (pp. 1-357).",
+    "faltante": [],
+    "paginas_por_episodio": {
+      "01": "1-21",
+      "02": "49-63",
+      "03": "63-67, 299",
+      "04": "67-71, 299-301",
+      "05": "71-88",
+      "06": "88-102",
+      "07": "103-128",
+      "08": "129-148",
+      "09": "154-173",
+      "10": "175-203",
+      "11": "205-223",
+      "12": "225-241",
+      "13": "242-264",
+      "14": "265-291",
+      "15": "293-315"
+    }
+  },
   "estructura_delito": {
-    "accion": "Acción entendida como conducta humana voluntaria que puede ser comisión (hacer activo) u omisión (no hacer cuando había un deber). Se rechazan teorías de acción puramente psicológicas o causales, considerando el concepto de acción como elemento de vinculación entre sujeto y situación típica. En los delitos de omisión impropia se exige posición de garante (§ 13 StGB).",
-    "tipicidad_objetiva": "Subsunción del hecho concreto bajo los elementos descriptivos del tipo penal. La causalidad se rige por la teoría de la condición (equivalencia de condiciones): toda condición que no pudiera ser mentalmente suprimida sin que desapareciera el resultado es causa del mismo. Se discuten casos especiales (cursos causales improbables, sobrecausas). El tipo objetivo requiere que se cumplan todos los elementos positivos del tipo (acción, objeto, resultado si lo hay).",
-    "imputacion_objetiva": "Teoría que va más allá de la causalidad fáctica: vincula el resultado típico con la acción del autor mediante criterios de imputación (relación de riesgo, ámbito de protección de la norma, fin de protección). No todo resultado causalmente conectado es objetivamente imputable; se requiere que el resultado sea expresión del riesgo prohibido y que se encuentre dentro del ámbito de protección de la norma penal violada.",
-    "tipicidad_subjetiva_dolo": "El dolo requiere conocimiento y voluntad de realizar los elementos del tipo objetivo. Se distinguen elementos intelectual (conocimiento de las circunstancias típicas) y volitivo (voluntad de realizarlas). Se reconocen dolo directo de primer grado (intención directa), dolo directo de segundo grado (necesidad concurrente) y dolo eventual (aceptación del resultado como posible). No es necesario motivo alguno para el dolo.",
-    "error_de_tipo": "Error sobre circunstancias de hecho que integran el tipo objetivo excluye el dolo y, por regla, también la imprudencia (error de tipo vencible). Solo en delitos que admiten comisión imprudente entra en consideración esta forma de punibilidad. Error sobre la identidad de la persona o del objeto (error in persona vel obiecto) y aberratio ictus se tratan como especificidades que afectan la realización típica.",
-    "antijuridicidad": "Una conducta típica es antijurídica cuando no concurre causa de justificación. Se reconocen: legítima defensa (frente a ataque injusto), estado de necesidad justificante (preservación de bien jurídico propio o ajeno de peligro), consentimiento del titular (cuando disponible y sin vulneración de buenas costumbres), autorización legal (derecho de detención, corrección parental). El consentimiento presunto es admisible subsidiariamente y el consentimiento hipotético se discute crecientemente en intervenciones médicas.",
-    "culpabilidad": "Reproche personal por la actitud de ánimo censurable manifestada en el hecho antijurídico. Requiere capacidad de culpabilidad: comprensión de la ilicitud del hecho y capacidad de conducirse conforme a esa comprensión. El § 19 StGB excluye a menores de 14 años; los §§ 20-21 rigen trastornos psíquicos, debilidad mental y embriaguez. La culpabilidad está limitada por el principio de coincidencia: debe existir al momento del hecho.",
-    "error_de_prohibicion": "Error sobre la ilicitud del hecho (no sobre circunstancias de hecho sino sobre la permisión legal). Error de prohibición vencible reduce la pena (culpabilidad disminuida); error invencible la excluye. Se discuten cuatro teorías sobre el error en las circunstancias de hecho de la justificación: teoría de elementos negativos del tipo, teoría del dolo, teoría estricta de culpabilidad, teoría limitada de culpabilidad (esta última probablemente dominante).",
-    "tentativa": "Punible el acto que comienza la ejecución inmediata de un delito si no se alcanza su consumación. Requiere decisión al hecho (representación concreta y voluntad de realizar el tipo), ponerse inmediatamente a ejecutar (superación de estadio preparatorio) y no consumación. El desistimiento voluntario excluye pena en tentativa inacabada; en tentativa acabada solo si se impide la consumación.",
-    "autoria_participacion": "Distinción entre autoría y participación según teoría del dominio del hecho (probablemente dominante): autor es quien tiene el dominio del hecho, participante quien facilita sin tener ese dominio. Se reconocen autoría directa (realización típica personal), autoría mediata (actuación a través de otro sin capacidad culpable), coautoría (acuerdo previo y ejecución conjunta). Participación comprende instigación y complicidad con requisitos diversos. Accesoriedad limitada: la participación es punible aunque el autor sea imputable."
+    "accion": "Acción es la conducta humana socialmente relevante dominada o dominable por la voluntad. No son acción los movimientos reflejos, los actos durante el sueño o la inconsciencia ni la fuerza física irresistible (vis absoluta); pero se puede responder por una conducta previa que sí fue acción (por ej., manejar sabiendo que uno puede dormirse). El concepto de acción cumple sobre todo una función negativa de filtro; los autores no hacen depender la solución de casos de la disputa entre teorías causal, final y social (§ 4 B I, pp. 49-63).",
+    "tipicidad_objetiva": "El tipo objetivo de un delito de resultado exige acción, resultado, causalidad e imputación objetiva. La causalidad se determina con la fórmula de la conditio sine qua non referida al resultado en su configuración concreta; no se toman en cuenta cursos causales hipotéticos ni causas de reserva. El nexo se interrumpe si una condición posterior desplaza por completo a la anterior y produce sola el resultado (causalidad que se adelanta). En la causalidad alternativa (dos condiciones suficientes por sí solas) se modifica la fórmula: cada una es causa. En la causalidad acumulativa (cada una insuficiente sola) hay causalidad y el problema pasa a la imputación (§ 4 B II-III, pp. 49-63).",
+    "imputacion_objetiva": "La causalidad va demasiado lejos y hay que corregirla; la doctrina dominante lo hace en el tipo objetivo con la imputación objetiva: el resultado es imputable si el autor creó un riesgo jurídicamente desaprobado que se realizó en el resultado. Los autores aprueban la idea básica pero la consideran todavía demasiado indefinida, y prefieren trabajar con grupos de casos. Falta la creación del riesgo en el riesgo general de la vida (mandar a alguien al bosque esperando un rayo) y en la disminución del riesgo (desviar un golpe a la cabeza hacia el hombro); no en la sustitución del riesgo. Falta la realización si el curso causal es extraordinario, si interviene la autolesión responsable de la víctima o el hecho doloso y responsable de un tercero. En la imprudencia agregan la relación de fin de protección de la norma de cuidado y la relación de contrariedad al deber: si con la conducta correcta el resultado se habría producido igual, o no puede descartarse, no hay imputación (in dubio pro reo); rechazan la teoría del incremento del riesgo porque convierte delitos de lesión en delitos de peligro (§ 4 B IV, pp. 63-71; § 12 B III, pp. 299-301).",
+    "tipicidad_subjetiva_dolo": "Dolo es saber y querer la realización del tipo, y tiene que existir en el momento de la acción (principio de simultaneidad): no cuentan el dolo previo (dolus antecedens) ni el posterior (dolus subsequens). En los elementos descriptivos basta conocer el hecho; en los normativos hace falta la valoración paralela en la esfera del lego. Formas: intención (dolo directo de primer grado), saber (segundo grado) y dolo eventual. Para la teoría dominante del consentimiento o aprobación, hay dolo eventual cuando el autor considera posible y no del todo remota la realización del tipo y la acepta aprobándola o se conforma con ella; hay imprudencia consciente si confía seriamente en que no ocurrirá. Los autores exigen un elemento volitivo y critican a las teorías de la posibilidad y la probabilidad porque harían dolosa cualquier conducta temeraria reconocida como peligrosa. Indicadores: peligrosidad de la acción, espontaneidad, riesgo propio; el 'umbral de inhibición' del homicidio solo eleva la exigencia de prueba. Dolo alternativo: dolo respecto de ambos tipos. En el caso del pozo rechazan el dolus generalis (viola la simultaneidad) y siguen la solución de la consumación: se ancla en el primer acto doloso y se aplican las reglas del error sobre el curso causal (§ 4 C, pp. 71-88).",
+    "error_de_tipo": "Quien desconoce una circunstancia del tipo actúa sin dolo (§ 16 StGB); queda la punibilidad por imprudencia si está prevista. En los elementos normativos el error excluye el dolo si falta la valoración paralela del lego; el error de subsunción es irrelevante para el dolo. Error sobre el curso causal: excluye el dolo solo si la desviación es esencial, es decir, si sale de lo previsible según la experiencia general de la vida y justifica otra valoración. Error in persona vel obiecto: irrelevante si los objetos son típicamente equivalentes. Aberratio ictus: la opinión dominante (teoría de la concreción) da tentativa respecto del objeto apuntado y eventualmente imprudencia respecto del alcanzado; la teoría de la equivalencia, minoritaria, da consumación (§ 8, pp. 154-173).",
+    "antijuridicidad": "El tipo es indicio de la antijuridicidad. Las causas de justificación tienen la misma estructura que el tipo: situación objetiva, acción de justificación y elemento subjetivo. Se agrupan en defensa de otro bien jurídico (legítima defensa, estado de necesidad, estados de necesidad civiles, derecho de detención) y aprobación del titular (consentimiento, consentimiento presunto e hipotético). Legítima defensa: agresión actual y antijurídica; defensa necesaria (apta y del medio menos lesivo entre los igualmente seguros), sin ponderación de bienes y sin deber de huir; límites por falta de 'imperiosidad' en la insignificancia, la desproporción extrema, los agresores no culpables (teoría de los tres niveles: esquivar, protección defensiva, contraataque) y la provocación. Estado de necesidad justificante (§ 34): peligro actual, también duradero (caso del tirano de la casa), ponderación de intereses con prevalencia esencial del protegido, adecuación; nunca justifica matar. Consentimiento: el acuerdo excluye el tipo cuando el delito presupone actuar contra la voluntad; el consentimiento justifica en lesiones y daños, si el bien es disponible, el titular capaz, sin vicios esenciales, previo y, en lesiones, no contrario a las buenas costumbres. Si falta el elemento subjetivo, la opinión probablemente dominante castiga por consumación; otra posición, por tentativa (§ 5, pp. 88-128).",
+    "culpabilidad": "Principio de culpabilidad: la pena presupone culpabilidad y está limitada por su medida. El objeto del reproche es la actitud de ánimo censurable manifestada en el hecho; es un reproche jurídico por falta de fidelidad al Derecho, no moral. Se distinguen causas de exclusión de la culpabilidad (incapacidad, error de prohibición inevitable) y causas de exculpación (exceso en la legítima defensa, estado de necesidad exculpante), que dejan el hecho antijurídico: cabe legítima defensa contra él y participación en él. Incapacidad (§ 20): piso biológico-psicológico (trastorno patológico, trastorno profundo de la conciencia, debilidad mental, otra anomalía grave) y piso normativo (no poder comprender lo ilícito o actuar conforme a esa comprensión); el § 21 prevé la capacidad disminuida. Actio libera in causa: los autores critican los modelos del tipo, de la excepción y de la ampliación, y ven con simpatía que haría falta una reforma legal. Exceso en la legítima defensa (§ 33): exculpa el exceso intensivo por miedo, turbación o susto, no por ira; la opinión dominante no lo aplica al extensivo ni al putativo. Estado de necesidad exculpante (§ 35): protege vida, cuerpo y libertad propios o de allegados, sin ponderación, y puede cubrir el matar, salvo que sea exigible soportar el peligro. Estado de necesidad supralegal para casos de vida contra vida. La inexigibilidad solo funciona como principio regulativo en la omisión y en la imprudencia (§ 6, pp. 129-148).",
+    "error_de_prohibicion": "Quien obra sin conciencia de lo ilícito actúa sin culpabilidad si el error era inevitable; si era evitable, la pena puede atenuarse (§ 17). La conciencia del ilícito es parte de la culpabilidad, no del dolo (teoría de la culpabilidad). Formas: error de prohibición directo (sobre la norma), indirecto o error de permisión (sobre la existencia o los límites de una causa de justificación) y error de subsunción. La evitabilidad se exige con rigor: deber de reflexionar e informarse. El error sobre los presupuestos fácticos de una causa de justificación (legítima defensa putativa) es el más discutido: los autores rechazan la teoría de los elementos negativos del tipo, la teoría del dolo y la teoría estricta de la culpabilidad, y siguen la teoría limitada de la culpabilidad en su variante que remite a las consecuencias jurídicas: queda el dolo del tipo pero cae la culpabilidad dolosa; si el error era evitable, pena por imprudencia; y el hecho sigue siendo doloso y antijurídico para la participación. Antes de discutir hay que verificar si el autor estaría justificado si su representación fuera cierta (§ 8, pp. 154-173).",
+    "tentativa": "La tentativa se pena porque subsiste el ilícito de acción y la impresión de peligrosidad para el orden jurídico. Esquema: análisis previo (no consumación, punibilidad de la tentativa), decisión al hecho (dolo y elementos subjetivos, incluso eventual) y comienzo inmediato de la ejecución (§ 22): el autor, según su representación, traspasa el umbral del 'ahora empiezo' y pone en peligro inmediato el bien jurídico, sin pasos intermedios esenciales. La tentativa inidónea es punible; solo la burda insensatez permite eximir o atenuar (§ 23 párr. 3); la tentativa supersticiosa es impune; el delito putativo (creer prohibido lo permitido) es impune. Coautoría: para la solución global todos entran en tentativa cuando uno de ellos empieza según el plan común. Autoría mediata: el de atrás empieza cuando suelta el curso causal y deja al instrumento actuar enseguida. Desistimiento (§ 24): no cabe en la tentativa fracasada (el autor cree que ya no puede consumar con los medios a mano); para juzgarlo se mira el suceso total (horizonte de desistimiento, no el acto aislado). En la tentativa inacabada basta abandonar; en la acabada hay que impedir el resultado o esforzarse seriamente. Debe ser voluntario, por motivos autónomos, sin importar su valor ético; los fines extratípicos alcanzados no lo excluyen (BGH). Varios intervinientes: cada uno debe impedir la consumación o esforzarse seriamente (§ 10, pp. 225-264).",
+    "autoria_participacion": "Sistema diferenciador. Autor es la figura central del suceso que tiene el dominio del hecho; partícipe, la figura marginal que motiva o favorece un hecho ajeno. La jurisprudencia sigue una teoría subjetiva moderada (voluntad de autor, valorada con interés, aporte y dominio); los autores señalan que en la práctica ambas llegan casi siempre a lo mismo. Autoría mediata (§ 25 I 2): el de atrás domina por conocimiento o voluntad a un instrumento que suele tener un déficit de punibilidad (instrumento contra sí mismo, doloso no calificado, sin dolo, sin intención, justificado, inculpable); excepcionalmente, autor detrás del autor por dominio de un aparato organizado de poder. Coautoría (§ 25 II): plan común (también tácito o sucesivo) y aporte esencial en la ejecución; para la teoría moderada del dominio del hecho, un aporte en la preparación compensado por su peso; los excesos de un coautor no se imputan a los demás; el error in persona dentro del plan, sí. Participación accesoria limitada: hecho principal doloso y antijurídico, al menos tentado; la culpabilidad es de cada uno (§ 29). Instigación: causar la decisión al hecho por contacto comunicativo (teoría de la comunicación); no al ya decidido (omnimodo facturus); doble dolo dirigido a la consumación, por eso el agente provocador queda impune; el error in persona del autor es aberratio ictus para el instigador (opinión dominante, 'argumento del baño de sangre'). Complicidad: favorecer el hecho; la jurisprudencia no exige causalidad; las acciones neutrales se restringen cuando hay conocimiento seguro del plan delictivo. Elementos personales especiales (§ 28). En la imprudencia rige el concepto unitario de autor y no hay participación; la coautoría imprudente es discutida (§ 9, pp. 175-223; § 12, pp. 293-316)."
   },
   "posturas_debates": [
     {
-      "tema": "Concepto de acción y teorías rivales",
-      "postura": "Se reconocen múltiples teorías (causal, final, social) pero el manual no opta por una única, sino que opera con una noción intuitiva de acción como conducta voluntaria. La acción es punto de conexión necesario pero su definición exacta queda abierta a debate.",
-      "fuente_paginas": "§4, A y B; n.m. 49-51"
+      "tema": "Teorías de la pena",
+      "postura": "Describen las teorías absolutas, relativas (prevención general y especial, negativa y positiva) y de la unión. Hoy dominan las teorías de la unión, con peso preventivo y la culpabilidad como límite de la pena.",
+      "fuente_paginas": "§ 1, pp. 1-21"
     },
     {
-      "tema": "Teoría de la imputación objetiva vs. causalidad pura",
-      "postura": "Se supera la simple teoría de la equivalencia de condiciones exigiendo que el resultado esté dentro del ámbito de protección de la norma y sea manifestación del riesgo prohibido. Esto reduce significativamente los casos de responsabilidad comparado con criterios puramente causales.",
-      "fuente_paginas": "§4, C; n.m. 63-70"
+      "tema": "Imputación objetiva",
+      "postura": "Aceptan la idea básica (riesgo desaprobado que se realiza en el resultado) pero la consideran todavía demasiado indefinida en su formulación general; prefieren grupos de casos. Lo decisivo es ser consecuente: la jurisprudencia corrige en el dolo lo que la doctrina corrige en el tipo objetivo.",
+      "fuente_paginas": "§ 4 B IV, n. m. 43-62, pp. 63-71"
     },
     {
-      "tema": "Dolo eventual y su tratamiento procesal",
-      "postura": "Se reconoce el dolo eventual como auténtico dolo (no se sigue la teoría de la representación) pero se advierte sobre las dificultades probatorias de establecer la intención del autor de aceptar el riesgo. Se ofrecen distinciones prácticas para exámenes jurídicos.",
-      "fuente_paginas": "§4, C, II; n.m. 74-86"
+      "tema": "Teoría del incremento del riesgo",
+      "postura": "La rechazan: si no puede descartarse que con la conducta correcta el resultado se habría producido igual, rige in dubio pro reo y falta la relación de contrariedad al deber; el incremento del riesgo convierte delitos de lesión en delitos de peligro.",
+      "fuente_paginas": "§ 12 B III, pp. 299-301"
     },
     {
-      "tema": "Consentimiento vs. acuerdo excluyente del tipo",
-      "postura": "Distinta la función: el consentimiento excluye antijuridicidad cuando procede; el acuerdo excluyente del tipo (cuando la redacción típica lo permite: libertad, domicilio) evita ya la tipicidad. Esto tiene consecuencias en materia de error: solo en consentimiento son relevantes vicios de la voluntad.",
-      "fuente_paginas": "§5, C, I; n.m. 109-114"
+      "tema": "Dolo eventual frente a imprudencia consciente",
+      "postura": "Exigen un elemento volitivo (teoría del consentimiento o aprobación, dominante): aceptar o conformarse con el resultado. Critican las teorías de la posibilidad y la probabilidad porque ampliarían demasiado el dolo.",
+      "fuente_paginas": "§ 4 C, pp. 71-88"
     },
     {
-      "tema": "Culpabilidad disminuida por embriaguez y valores de concentración de alcohol",
-      "postura": "A partir de 2,0% de BAC se presume culpabilidad disminuida; a partir de 3,0% se presume incapacidad. Pero no son límites automáticos: se requiere evaluación de conjunto considerando tolerancia individual, gravedad del delito, pérdida de consciencia. En delitos de acción por omisión (conducción) estos valores aumentan 10%.",
-      "fuente_paginas": "§6, B, I; n.m. 10"
+      "tema": "Dolus generalis (caso del pozo)",
+      "postura": "Rechazan el dolus generalis por violar el principio de simultaneidad. Siguen la solución de la consumación: el primer acto doloso es el punto de apoyo y se aplican las reglas sobre la desviación esencial del curso causal.",
+      "fuente_paginas": "§ 4 C, pp. 71-88"
     },
     {
-      "tema": "Actio libera in causa (acción libre en la causa) y sus modelos",
-      "postura": "Se exponen tres modelos (excepción, ampliación, tipo/adelantamiento) sin adherencia definitiva. El texto critica el modelo de ampliación por vulneración del texto legal y el de tipo por adelantamiento excesivo del comienzo de tentativa. El BGH rechaza la aplicación en delitos de propia mano (conducción). Esta es una de las construcciones más discutidas de la teoría alemana.",
-      "fuente_paginas": "§6, B, II; n.m. 11-28"
+      "tema": "Falta del elemento subjetivo de justificación",
+      "postura": "La opinión probablemente dominante castiga por delito consumado; otra posición, por tentativa, porque el desvalor de resultado queda compensado por la situación objetiva de justificación. Los autores exponen ambas; la fuente es incompleta en la toma de postura.",
+      "fuente_paginas": "§ 5 B II, pp. 88-102"
     },
     {
-      "tema": "Dominio del hecho vs. teoría subjetiva en delimitación autoría-participación",
-      "postura": "Se reconoce la teoría del dominio del hecho como probablemente dominante en doctrina alemana: autor es quien tiene dominio sobre el hecho concreto. Se mencionan criticas desde teorías subjetivas pero sin adherencia exclusiva. Esto es crucial en coautoría (exige acuerdo previo y ejecución conjunta).",
-      "fuente_paginas": "§9, A, II; n.m. 32-42"
+      "tema": "Provocación de la legítima defensa",
+      "postura": "Frente a la opinión dominante, que niega toda defensa al provocador intencional, presentan la objeción de que es desproporcionado dejarlo sin protección y la alternativa de aplicar la teoría de los tres niveles.",
+      "fuente_paginas": "§ 5 B II, pp. 88-102"
     },
     {
-      "tema": "Tentativa de instigación y actos preparatorios del § 30 StGB",
-      "postura": "La tentativa de instigación es punible según § 30 I StGB cuando el instigador persuade de modo inequívoco al otro. Los actos preparatorios (declararse dispuesto, aceptar ofrecimiento, ponerse de acuerdo para crimen) son punibles según § 30 II StGB como innovación político-criminal alemana. Se discute extensión y límites.",
-      "fuente_paginas": "§10, F; n.m. 256-264"
+      "tema": "Actio libera in causa",
+      "postura": "Critican los tres modelos (del tipo o adelantamiento, de la excepción, de la ampliación). Coinciden con las voces que la consideran incompatible con el derecho vigente y ven necesaria una reforma legal. La jurisprudencia la mantiene, salvo en delitos de propia mano o ligados a una conducta.",
+      "fuente_paginas": "§ 6, pp. 129-148"
+    },
+    {
+      "tema": "Error sobre los presupuestos de una causa de justificación",
+      "postura": "Siguen la teoría limitada de la culpabilidad que remite a las consecuencias jurídicas: subsiste el dolo del tipo, cae la culpabilidad dolosa y, si el error fue evitable, se pena por imprudencia. Rechazan la teoría de los elementos negativos del tipo (borra la diferencia entre lo atípico y lo justificado), la teoría del dolo y la teoría estricta de la culpabilidad (castigar por dolo parece excesivo).",
+      "fuente_paginas": "§ 8, pp. 154-173"
+    },
+    {
+      "tema": "Aberratio ictus",
+      "postura": "Opinión dominante, teoría de la concreción: tentativa respecto del objeto apuntado e imprudencia respecto del alcanzado. La teoría de la equivalencia, minoritaria, da consumación.",
+      "fuente_paginas": "§ 8, pp. 154-173"
+    },
+    {
+      "tema": "Dominio del hecho frente a teoría subjetiva",
+      "postura": "La doctrina dominante sigue el dominio del hecho; la jurisprudencia, una teoría subjetiva moderada que también mira el dominio. Para los autores la discusión tiene poca importancia práctica porque las dos llegan casi siempre al mismo resultado.",
+      "fuente_paginas": "§ 9 A, pp. 175-203"
+    },
+    {
+      "tema": "Error in persona del autor y responsabilidad del instigador",
+      "postura": "Opinión dominante: aberratio ictus para el instigador (tentativa de instigación y eventual imprudencia), con el 'argumento del baño de sangre'. La solución de la individualización, que gana terreno, lo hace irrelevante si el autor siguió la descripción dada.",
+      "fuente_paginas": "§ 9 C, pp. 205-223"
+    },
+    {
+      "tema": "Tentativa inidónea",
+      "postura": "Es punible porque lo decisivo es la voluntad hostil al Derecho manifestada; solo la burda insensatez permite prescindir de pena o atenuarla. La supersticiosa y el delito putativo son impunes.",
+      "fuente_paginas": "§ 10 A-D, pp. 225-241"
+    },
+    {
+      "tema": "Desistimiento y fines extratípicos",
+      "postura": "Siguen al BGH: el desistimiento no se excluye porque el autor haya alcanzado un fin extratípico (por ej., dar una lección); se mira el horizonte de desistimiento según la representación del autor después del último acto.",
+      "fuente_paginas": "§ 10 E, pp. 242-264"
+    },
+    {
+      "tema": "Delimitación entre hacer y omitir",
+      "postura": "Criterio del centro de gravedad del reproche, con el uso de energía como indicio; casos dudosos: interrupción de cursos salvadores ajenos o propios (tratamiento médico).",
+      "fuente_paginas": "§ 11, pp. 265-291"
+    },
+    {
+      "tema": "Coautoría imprudente",
+      "postura": "En principio no se admite porque en la imprudencia rige el concepto unitario de autor; señalan una opinión en ascenso que la acepta (petardos en una multitud, rocas desde un acantilado).",
+      "fuente_paginas": "§ 9 B, pp. 175-203; § 12, pp. 293-316"
     }
   ],
   "glosario": [
     {
-      "termino": "Culpabilidad (Schuld)",
-      "definicion": "Reproche personal dirigido al autor por su actitud de ánimo censurable manifestada en la comisión de un hecho ilícito. Presupone capacidad de culpabilidad (comprensión de ilicitud y capacidad de conducción) y está limitada por el principio de coincidencia temporal. Fundamento y límite de la pena según § 46 StGB."
+      "termino": "Acción",
+      "definicion": "Conducta humana socialmente relevante dominada o dominable por la voluntad."
     },
     {
-      "termino": "Imputación objetiva (objektive Zurechnung)",
-      "definicion": "Criterio de atribución del resultado típico a la conducta más allá de la causalidad. Exige que el resultado sea manifestación del riesgo prohibido (relación de riesgo) y que se encuentre dentro del ámbito de protección de la norma penal (fin de protección). Supera la teoría de equivalencia de condiciones."
+      "termino": "Conditio sine qua non",
+      "definicion": "Una acción es causal de un resultado si no puede suprimirse mentalmente sin que el resultado desaparezca en su configuración concreta."
     },
     {
-      "termino": "Posición de garante (Garantenstellung)",
-      "definicion": "Situación jurídica que genera en ciertos sujetos el deber de velar porque no se produzca un resultado típico, de modo que su omisión puede constituir delito impropio de omisión. Existen garantes de protección (padres de menor) y garantes de supervisión (médicos, custodios)."
+      "termino": "Imputación objetiva",
+      "definicion": "El resultado es imputable al autor si en él se realiza un riesgo jurídicamente desaprobado creado por él."
     },
     {
-      "termino": "Dolo (Vorsatz)",
-      "definicion": "Voluntad consciente de realizar los elementos del tipo objetivo. Requiere conocimiento de las circunstancias típicas (elemento intelectual) y voluntad de realizarlas (elemento volitivo). Se reconocen grados: dolo directo de primer grado (intención), dolo directo de segundo grado (necesidad), dolo eventual (aceptación del riesgo)."
+      "termino": "Dolo",
+      "definicion": "Voluntad de realizar un tipo penal en conocimiento de todas sus circunstancias de hecho objetivas, al momento de la acción."
     },
     {
-      "termino": "Causa de justificación (Rechtfertigungsgrund)",
-      "definicion": "Circunstancia que, aunque el hecho sea típico y culpable, lo hace lícito y no punible. Incluye legítima defensa, estado de necesidad justificante, consentimiento del titular (si disponible), derecho de detención, corrección parental. El consentimiento presunto es admisible cuando no puede consultarse al titular."
+      "termino": "Dolo eventual",
+      "definicion": "El autor reconoce como posible y no totalmente remota la realización del tipo y la acepta aprobándola o se conforma con ella."
     },
     {
-      "termino": "Error de prohibición (Verbotsirrtum)",
-      "definicion": "Error sobre la ilicitud de la conducta (no sobre circunstancias de hecho). Si es vencible, reduce la pena (culpabilidad disminuida); si es invencible, la excluye. Se discute si afecta el dolo o solo la culpabilidad (teorías de elementos negativos vs. teoría del dolo)."
+      "termino": "Imprudencia consciente",
+      "definicion": "El autor advierte la posibilidad de realizar el tipo pero confía seriamente, contra su deber, en que no ocurrirá."
     },
     {
-      "termino": "Principio de coincidencia (Konkurrenzprinzip)",
-      "definicion": "Exigencia de que la capacidad de culpabilidad debe existir al momento del hecho, no antes ni después. Fundamental para rechazar construcciones como la actio libera in causa que pretenden castigar hechos cometidos sin culpabilidad apelando a culpabilidad anterior."
+      "termino": "Error sobre el curso causal",
+      "definicion": "Excluye el dolo cuando el curso real diverge esencialmente del representado, es decir, sale de lo previsible según la experiencia general de la vida y justifica otra valoración."
     },
     {
-      "termino": "Dominio del hecho (Tatherrschaft)",
-      "definicion": "Criterio de atribución de autoría: es autor quien tiene control sobre el decurso fáctico y puede decidir realizarlo u omitirlo. Se distingue de participación (instigación, complicidad) en que el participante no tiene tal dominio. Teoría probablemente dominante en Alemania."
+      "termino": "Aberratio ictus",
+      "definicion": "El golpe se desvía y alcanza un objeto distinto del apuntado; para la teoría de la concreción, tentativa sobre el apuntado e imprudencia sobre el alcanzado."
+    },
+    {
+      "termino": "Legítima defensa",
+      "definicion": "Defensa necesaria para repeler una agresión actual y antijurídica contra sí o un tercero (§ 32 StGB)."
+    },
+    {
+      "termino": "Estado de necesidad justificante",
+      "definicion": "Acción para conjurar un peligro actual para un bien jurídico, si el interés protegido prevalece esencialmente sobre el afectado y el medio es adecuado (§ 34 StGB)."
+    },
+    {
+      "termino": "Acuerdo",
+      "definicion": "Conformidad del titular que excluye ya el tipo en delitos que presuponen actuar contra su voluntad (hurto, privación de libertad, violación de domicilio)."
+    },
+    {
+      "termino": "Culpabilidad",
+      "definicion": "Reproche jurídico personal por la actitud de ánimo censurable, de falta de fidelidad al Derecho, manifestada en el hecho antijurídico."
+    },
+    {
+      "termino": "Causa de exculpación",
+      "definicion": "Reduce ilícito y culpabilidad por debajo del límite del merecimiento de pena; el hecho sigue antijurídico (exceso en la legítima defensa, estado de necesidad exculpante)."
+    },
+    {
+      "termino": "Actio libera in causa",
+      "definicion": "Figura para castigar a quien se pone en estado de incapacidad y comete el hecho en ese estado; los autores la consideran difícil de compatibilizar con la ley."
+    },
+    {
+      "termino": "Error de prohibición",
+      "definicion": "Falta de conciencia del ilícito; excluye la culpabilidad si era inevitable y permite atenuar si era evitable (§ 17 StGB)."
+    },
+    {
+      "termino": "Dominio del hecho",
+      "definicion": "Tener en las manos, con dolo, el curso típico: poder frenarlo o dejarlo correr. Es el criterio de la figura central (autor)."
+    },
+    {
+      "termino": "Autoría mediata",
+      "definicion": "Cometer el hecho por medio de otro, dominándolo por conocimiento o voluntad superiores (§ 25 I 2 StGB)."
+    },
+    {
+      "termino": "Coautoría",
+      "definicion": "Comisión conjunta del hecho sobre la base de un plan común y aportes esenciales (§ 25 II StGB)."
+    },
+    {
+      "termino": "Accesoriedad limitada",
+      "definicion": "La participación requiere un hecho principal doloso y antijurídico, no necesariamente culpable."
+    },
+    {
+      "termino": "Instigación",
+      "definicion": "Determinar dolosamente a otro, por contacto comunicativo, a cometer un hecho doloso y antijurídico (§ 26 StGB)."
+    },
+    {
+      "termino": "Complicidad",
+      "definicion": "Prestar ayuda dolosa a otro para su hecho doloso y antijurídico (§ 27 StGB)."
+    },
+    {
+      "termino": "Comienzo de la tentativa",
+      "definicion": "El autor, según su representación, pone en peligro inmediato el bien jurídico; el umbral del 'ahora empiezo' sin pasos intermedios esenciales."
+    },
+    {
+      "termino": "Tentativa fracasada",
+      "definicion": "El autor cree que ya no puede consumar con los medios a mano; excluye el desistimiento."
+    },
+    {
+      "termino": "Horizonte de desistimiento",
+      "definicion": "La representación del autor después del último acto de ejecución, que decide si la tentativa está acabada o inacabada."
+    },
+    {
+      "termino": "Posición de garante",
+      "definicion": "Deber jurídico especial de evitar el resultado, por protección de un bien jurídico (relaciones estrechas, asunción, función) o por supervisión de una fuente de peligro (incluida la injerencia contraria al deber)."
+    },
+    {
+      "termino": "Cuasi causalidad",
+      "definicion": "En la omisión, la acción mandada habría evitado el resultado con una probabilidad rayana en la certeza."
+    },
+    {
+      "termino": "Deber objetivo de cuidado",
+      "definicion": "Cuidado que tendría una persona juiciosa y concienzuda del ámbito del autor, juzgado ex ante, considerando los conocimientos especiales del autor."
+    },
+    {
+      "termino": "Principio de confianza",
+      "definicion": "Quien se comporta conforme a cuidado puede confiar en que los demás también lo harán, salvo indicios concretos en contra."
+    },
+    {
+      "termino": "Culpa por asunción",
+      "definicion": "Reproche por haber asumido una actividad para la que el autor sabía o podía saber que no estaba preparado."
+    },
+    {
+      "termino": "Delito calificado por el resultado",
+      "definicion": "Delito básico doloso con una consecuencia grave causada al menos imprudentemente, en la que se realiza el peligro específico del delito básico (§ 18 StGB)."
+    },
+    {
+      "termino": "Unidad de acción",
+      "definicion": "Una sola acción en sentido natural o jurídico; lleva al concurso ideal (§ 52 StGB). La pluralidad de acciones lleva al concurso real (§ 53 StGB)."
+    },
+    {
+      "termino": "Determinación alternativa",
+      "definicion": "Condena cuando consta que ocurrió uno de dos cursos de hechos, ambos punibles, sin poder establecer cuál."
     }
   ],
   "capitulos": [
     {
       "titulo": "§ 1. Introducción",
-      "resumen": "Ubicación del Derecho Penal (material vs. procesal). Teorías de la pena: absolutas (retribución), relativas (prevención general y especial), unión. Principios fundamentales: legalidad (nullum crimen sine lege), culpabilidad (nulla poena sine culpa), duda (in dubio pro reo), última ratio, del hecho. Reglas de interpretación canónicas (gramatical, histórica, sistemática, teleológica). Clasificación de delitos (comisión/omisión, dolosos/imprudentes, generales/especiales/propia mano, lesión/peligro, resultado/actividad, estado/permanentes, crímenes/delitos).",
+      "resumen": "Ubicación y fines del Derecho Penal; teorías de la pena (absolutas, relativas, de la unión); principios: legalidad (ley escrita, estricta, previa, cierta; prohibición de analogía in malam partem), culpabilidad, in dubio pro reo, ultima ratio, principio del hecho; interpretación; clasificación de los delitos.",
       "paginas": "1-21"
     },
     {
       "titulo": "§ 2. Ámbito de validez del Derecho Penal",
-      "resumen": "Validez espacial: principio de territorialidad (§ 3), principio de personalidad activa y pasiva (§§ 5, 7), principio de protección del Estado (§ 5), principio de jurisdicción universal (§ 6). Validez temporal: determinación de pena por ley vigente al momento del hecho; ley más benigna si se modifica antes de sentencia; leyes transitorias. Momento del hecho según § 8: para cada participante individualmente (salvo coautoría donde comienza con primer coautor).",
+      "resumen": "Validez temporal y espacial: territorialidad, personalidad activa y pasiva, principio real, universal y de administración de justicia supletoria.",
       "paginas": "23-33"
     },
     {
       "titulo": "§ 3. El tratamiento de casos jurídico-penales",
-      "resumen": "Subsunción de hechos concretos bajo normas generales. Estilo de dictamen jurídico: planteamiento de la cuestión (problematización), discusión de opiniones (con cita de autoridades), conclusión. Particularidades del análisis penal: estructura fija (tipicidad, antijuridicidad, culpabilidad), esquemas de análisis, recomendaciones para exámenes.",
+      "resumen": "Técnica del dictamen: división en complejos de hechos y personas, orden de análisis, estilo de dictamen frente a estilo de sentencia, tratamiento de opiniones en pugna.",
       "paginas": "35-47"
     },
     {
-      "titulo": "§ 4. El delito de comisión doloso consumado: El tipo",
-      "resumen": "Tipo objetivo: concepto de acción, causalidad (teoría de la equivalencia de condiciones, casos especiales), imputación objetiva (fundamentos, grupos de casos: relación de riesgo, ámbito de protección). Tipo subjetivo: dolo (fundamentos, elementos, clases: dolo directo I y II, dolo eventual), error de tipo. Condiciones objetivas de punibilidad (elementos que condicionan la punibilidad pero no la tipicidad).",
-      "paginas": "49-86"
+      "titulo": "§ 4. El delito de comisión doloso consumado: el tipo",
+      "resumen": "Esquema de análisis; acción; causalidad (conditio sine qua non, alternativa, acumulativa, interrupción); imputación objetiva (riesgo general de la vida, disminución del riesgo, curso causal extraordinario, autopuesta en peligro, intervención de terceros); tipo subjetivo: dolo y sus formas, dolo eventual frente a imprudencia consciente, dolo alternativo, simultaneidad, caso del pozo; condiciones objetivas de punibilidad.",
+      "paginas": "49-88"
     },
     {
-      "titulo": "§ 5. El delito de comisión doloso consumado: La antijuridicidad",
-      "resumen": "Tipicidad vs. antijuridicidad. Causas de justificación: legítima defensa (situación, acción, elemento subjetivo), estado de necesidad justificante (situación, acción, elemento subjetivo), autotutela y derechos de necesidad civil, derecho de detención, corrección parental. Consentimiento (disponibilidad del bien, facultad de disposición, capacidad de consentir, ausencia de vicios, manifestación previa, no contrariedad a buenas costumbres, elemento subjetivo). Consentimiento presunto (subsidiariedad, consonancia con voluntad presunta). Consentimiento hipotético (aplicación creciente en medicina).",
-      "paginas": "87-127"
+      "titulo": "§ 5. El delito de comisión doloso consumado: la antijuridicidad",
+      "resumen": "Estructura de las causas de justificación; legítima defensa (agresión, necesidad, imperiosidad, tres niveles, provocación, elemento subjetivo); estado de necesidad justificante (peligro duradero, ponderación, adecuación); estados de necesidad civiles; derecho de detención; acuerdo y consentimiento; consentimiento presunto e hipotético.",
+      "paginas": "88-128"
     },
     {
-      "titulo": "§ 6. El delito de comisión doloso consumado: La culpabilidad",
-      "resumen": "Fundamentos de culpabilidad. Capacidad de culpabilidad: incapacidad de menores de 14 años (§ 19), incapacidad por trastorno psíquico grave (§ 20), culpabilidad disminuida (§ 21). Embriaguez: valores de BAC (2,0% culpabilidad disminuida, 3,0% incapacidad) y evaluación de conjunto. Actio libera in causa: modelos de excepción, ampliación y tipo; limitaciones jurisprudenciales (delitos de propia mano). Causas de exculpación: exceso en legítima defensa, estado de necesidad exculpante, inexigibilidad de la conducta adecuada a la norma.",
-      "paginas": "129-147"
+      "titulo": "§ 6. El delito de comisión doloso consumado: la culpabilidad",
+      "resumen": "Principio de culpabilidad y concepto normativo; incapacidad de culpabilidad y capacidad disminuida; actio libera in causa (crítica); exceso en la legítima defensa; estado de necesidad exculpante legal y supralegal; inexigibilidad.",
+      "paginas": "129-148"
     },
     {
       "titulo": "§ 7. Medición de la pena y persecución penal",
-      "resumen": "Principios generales de medición (culpabilidad como fundamento y límite, consideración de efectos futuros según § 46 StGB). Criterios de persecución penal: persecución obligatoria vs. facultativa, querella previa, autorización o mandato penal en casos especiales.",
-      "paginas": "149-151"
+      "resumen": "Pautas básicas de la medición de la pena y presupuestos de la persecución penal (querella, prescripción).",
+      "paginas": "149-153"
     },
     {
       "titulo": "§ 8. Teoría del error",
-      "resumen": "Error sobre circunstancias de hecho (fundamentos, exclusión de dolo, tipos especiales: error in persona vel obiecto, aberratio ictus). Error de prohibición (exclusión de culpabilidad si invencible, reducción si vencible). Errores sobre causas de justificación (teorías rivales sobre circs. de hecho de la permisión). Errores sobre presupuestos de persecución penal. Error sobre causas de exculpación. Errores sobre causas personales de exclusión de pena.",
+      "resumen": "Error de tipo y elementos normativos; error sobre el curso causal; error in persona y aberratio ictus; error de prohibición y su evitabilidad; error sobre causas de justificación (teorías, teoría limitada de la culpabilidad que remite a las consecuencias); errores sobre causas de exculpación, de exclusión de pena y presupuestos procesales; error inverso.",
       "paginas": "153-173"
     },
     {
       "titulo": "§ 9. Autoría y participación",
-      "resumen": "Formas de participación. Delimitación autoría-participación: teoría del dominio del hecho vs. teoría subjetiva. Autoría: directa (realización personal), mediata (actuación a través de instrumento sin culpabilidad), coautoría (plan común y ejecución conjunta), actuar por otro (§ 14). Participación: instigación (tipo objetivo y subjetivo), complicidad (tipo objetivo y subjetivo), elementos personales especiales (§ 28 StGB).",
-      "paginas": "175-219"
+      "resumen": "Sistema diferenciador; dominio del hecho y teoría subjetiva; autoría directa, mediata (grupos de casos, dominio por organización, errores) y coautoría (plan común, aporte esencial, sucesiva, exceso, error in persona); actuar por otro; participación accesoria limitada; instigación (comunicación, omnimodo facturus, sobreinstigación, agente provocador, error in persona del autor); complicidad (causalidad, acciones neutrales); elementos personales especiales.",
+      "paginas": "175-223"
     },
     {
-      "titulo": "§ 10. Tentativa",
-      "resumen": "Fundamento punitivo (punición de actos previos sin consumación). Grados de realización del delito (actos preparatorios, tentativa, consumación). Análisis previo: decisión al hecho (representación concreta y voluntad). Ponerse inmediatamente (superación de estadio preparatorio, casos especiales). Desistimiento: en tentativa inacabada (desistimiento voluntario excluye pena), en tentativa acabada (solo si se impide consumación), en participación múltiple (responsabilidad individual). Tentativa de participación: instigación tentada y actos preparatorios del § 30 II StGB.",
+      "titulo": "§ 10. Tentativa y desistimiento",
+      "resumen": "Fundamento de la punibilidad; esquema; decisión al hecho; tentativa inidónea, supersticiosa y delito putativo; comienzo de la ejecución; tentativa en coautoría y autoría mediata; desistimiento (fracasada, acabada e inacabada, horizonte de desistimiento, voluntariedad, fines extratípicos, varios intervinientes); tentativa de participación (§ 30).",
       "paginas": "225-264"
     },
     {
       "titulo": "§ 11. Delitos de omisión",
-      "resumen": "Delitos propios e impropios de omisión. Tipo objetivo en delito impropio: omisión de la acción mandada (delimitación actuar/omitir, omitir), causalidad hipotética, posición de garante (garantes de protección y supervisión), cláusula de correspondencia. Tipo subjetivo (dolo), antijuridicidad, culpabilidad. Autoría y participación en delitos de omisión. Delitos de omisión impropio imprudente.",
+      "resumen": "Omisión propia e impropia; delimitación entre hacer y omitir; cuasi causalidad; posiciones de garante de protección y de supervisión (injerencia); cláusula de correspondencia; dolo y errores (sobre la posición y sobre el deber); colisión de deberes; exigibilidad; tentativa y desistimiento; autoría y participación en la omisión.",
       "paginas": "265-291"
     },
     {
       "titulo": "§ 12. Delitos imprudentes",
-      "resumen": "Fundamento punitivo de la imprudencia. Clases de imprudencia (consciente e inconsciente). Tipo: violación del deber objetivo de cuidado, previsibilidad objetiva, imputación objetiva. Antijuridicidad, culpabilidad en imprudencia (exigencia de capacidad culpable). Autoría y participación. Delitos de omisión impropia imprudente. Combinaciones de dolo e imprudencia (tentativa calificada por resultado, tentativa de calificación por resultado).",
-      "paginas": "293-314"
+      "resumen": "Fundamento y clases de imprudencia; doble naturaleza y estructura del tipo imprudente; deber objetivo de cuidado (normas escritas y no escritas, riesgo permitido, baremo ex ante, conocimientos especiales); principio de confianza; previsibilidad; imputación objetiva (fin de protección, contrariedad al deber); antijuridicidad; culpabilidad individual y culpa por asunción; autor unitario; omisión imprudente; delitos calificados por el resultado (relación específica de peligro, casos del perseguidor, de huida y del salvador; tentativa calificada y tentativa de la calificación).",
+      "paginas": "293-316"
     },
     {
       "titulo": "§ 13. Concursos",
-      "resumen": "Unidad de acción o pluralidad de acciones (criterio natural y jurídico). Concurso de leyes (especialidad, subsidiariedad, consunción). Unidad de hecho y pluralidad de hechos (principio ne bis in idem implícito).",
-      "paginas": "317-326"
+      "resumen": "Orden de análisis: unidad o pluralidad de acciones (natural, unidad de acción natural, jurídica); concurso de leyes (especialidad, subsidiariedad, consunción, hecho previo y posterior co-penados); concurso ideal (§ 52) y real (§ 53).",
+      "paginas": "318-328"
     },
     {
       "titulo": "§ 14. Dudas sobre la situación de hecho y determinación alternativa",
-      "resumen": "Incerteza unilateral: aplicación del principio de duda (in dubio pro reo). Incerteza alternativa propia (no se puede determinar cuál de dos hechos ocurrió) e impropia (se sabe que ocurrió uno pero no cuál). Resoluciones alternativas en casos límite.",
-      "paginas": "329-331"
+      "resumen": "In dubio pro reo sobre hechos, no sobre el derecho; relación escalonada y postpendencia; determinación alternativa propia e impropia y sus límites (comparabilidad ético-jurídica y psicológica).",
+      "paginas": "329-335"
     },
     {
       "titulo": "§ 15. Definiciones esenciales",
-      "resumen": "Glosario final de términos clave: causalidad e imputación, dolo e imprudencia, antijuridicidad (legítima defensa, estado de necesidad, consentimiento), culpabilidad, autoría y participación, tentativa, delitos de omisión. Tabla de definiciones accionables para referencia rápida.",
-      "paginas": "332-341"
+      "resumen": "Definiciones breves de los conceptos centrales de la Parte General con remisión al número marginal correspondiente.",
+      "paginas": "337-341"
     }
   ]
 }

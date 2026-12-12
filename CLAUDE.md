@@ -168,6 +168,17 @@ tentativa, autoría y participación, omisión): en Drive no está. Serie de 10 
 `estudio/jakobs/`. Las entradas de Jakobs en `_COMPARATIVA_teoria_del_delito.json` y
 `_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
 
+Hilgendorf / Valerius: el `.txt` viejo llegaba a la p. 137 (extracción de Drive) y la síntesis vieja
+se apoyaba en el índice para los §§ 6-15. El 12-dic-2026 se completó el texto con OCR local
+(pp. 138-357, marcas `[p. N]`) y se rehízo la síntesis con el libro entero. Serie de 15 episodios en
+`estudio/hilgendorf/`. Sus entradas en `_COMPARATIVA_teoria_del_delito.json` y
+`_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
+
+Wessels: el `.txt` termina en la p. 131 del pdf (mitad del § 5). La síntesis vale para los §§ 1-5; el
+resto de `estructura_delito` es doctrina general sin fuente (ver `fuente_y_calidad`). El PDF completo
+está en Drive (32 MB, privado): falta que Pablo lo parta en pedazos de menos de 10 MB, lo convierta a
+Google Doc o lo comparta por enlace (`doctrina/wessels/_PENDIENTE.md`). Serie: episodios 01-04.
+
 Libros escaneados en general: si el PDF de Drive pesa más de 10 MB y no está compartido
 por enlace, pedir al usuario los pedazos de menos de 10 MB (así se hizo con Frister);
 OCR con dos páginas por hoja: script de recorte por mitades + Tesseract `spa` con

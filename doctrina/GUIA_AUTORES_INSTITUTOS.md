@@ -56,13 +56,13 @@ Manual clásico alemán de Derecho Penal Parte General que desarrolla la estruct
 
 ### Hilgendorf y Valerius (Eric Hilgendorf / Brian Valerius)
 
-**Obra:** *Derecho Penal. Parte General* (trad. de la 2.ª ed. alemana, Ad-Hoc, Buenos Aires, 2017)
+**Obra:** *Derecho Penal. Parte General* (trad. de la 2.ª ed. alemana por Leandro A. Dias y Marcelo A. Sancinetti, Ad-Hoc, Buenos Aires, 2017)
 
-**Línea teórica:** Teoría sistemático-racional de cuño alemán, orientada a la estructura del delito como concatenación de niveles (tipicidad, antijuridicidad, culpabilidad). Enfoque didáctico-panorámico con énfasis en esquemas de análisis y recomendaciones prácticas para exámenes jurídicos. Recepción moderada de teorías de imputación objetiva, dominio del hecho y filosofía de la pena de cuño Roxiniano.
+**Línea teórica:** Manual de estudio de la doctrina alemana dominante, con sistema finalista-moderado (dolo en el tipo subjetivo, culpabilidad normativa), imputación objetiva aceptada en su idea básica pero criticada por indefinida, dominio del hecho para la autoría y teoría limitada de la culpabilidad que remite a las consecuencias jurídicas para el error sobre causas de justificación. Expone cada problema con esquemas de análisis, opiniones en pugna (opinión dominante, jurisprudencia del BGH, críticas) y consejos para resolver casos de examen.
 
-**Tesis central:** El delito requiere necesariamente la realización de una acción típica y antijurídica cometida culpablemente. La culpabilidad presupone capacidad de culpabilidad (comprensión de la ilicitud y capacidad de conducción) y está limitada por el principio de coincidencia temporal: la capacidad debe existir al momento del hecho. El análisis sistemático por niveles es la herramienta esencial para evaluar la punibilidad en casos concretos.
+**Tesis central:** El delito es una acción típica, antijurídica y culpable, y se analiza por niveles con esquemas fijos. El tipo tiene un lado objetivo (acción, causalidad por conditio sine qua non, imputación objetiva) y uno subjetivo (dolo como saber y querer al momento de la acción, más elementos subjetivos especiales). La justificación tiene la misma estructura que el tipo (situación objetiva, acción permitida, elemento subjetivo). La culpabilidad es un reproche jurídico personal por falta de fidelidad al Derecho. Las formas especiales (tentativa, omisión, imprudencia, participación) modifican ese esquema básico en puntos precisos.
 
-Manual introductorio de Derecho Penal Parte General que estructura el delito en sus niveles constitutivos (acción, tipicidad objetiva, tipicidad subjetiva/dolo, imputación objetiva, antijuridicidad con causas de justificación, culpabilidad). Hace pie en la teoría penal alemana de postgrado pero con vocación didáctica para estudiantes de primer semestre. Desarrolla extensamente tentativa, autoría y participación, delitos de omisión, imprudencia, y teoría del error. Incluye referencias a jurisprudencia y juristas alemanes de referencia.
+Manual didáctico de Parte General pensado para resolver casos. Recorre el delito de comisión doloso consumado (tipo, antijuridicidad, culpabilidad), la teoría del error, autoría y participación, tentativa y desistimiento, omisión, imprudencia (con los delitos calificados por el resultado), concursos y dudas sobre los hechos. Su rasgo propio es el método: cada instituto viene con un esquema de análisis, la opinión dominante, la posición de la jurisprudencia, la crítica y la toma de postura de los autores, que suelen acompañar a la doctrina mayoritaria con reservas puntuales (imputación objetiva todavía indefinida, actio libera in causa difícil de compatibilizar con la ley, rechazo del dolus generalis y del incremento del riesgo).
 
 ## Parte 2 — Guía por institutos de la teoría del delito
 
@@ -317,14 +317,38 @@ Términos clave de las síntesis, agrupados por autor de origen (puede haber sol
 
 **Hilgendorf y Valerius (Eric Hilgendorf / Brian Valerius)**
 
-- *Culpabilidad (Schuld):* Reproche personal dirigido al autor por su actitud de ánimo censurable manifestada en la comisión de un hecho ilícito. Presupone capacidad de culpabilidad (comprensión de ilicitud y capacidad de conducción) y está limitada por el principio de coincidencia temporal. Fundamento y límite de la pena según § 46 StGB.
-- *Imputación objetiva (objektive Zurechnung):* Criterio de atribución del resultado típico a la conducta más allá de la causalidad. Exige que el resultado sea manifestación del riesgo prohibido (relación de riesgo) y que se encuentre dentro del ámbito de protección de la norma penal (fin de protección). Supera la teoría de equivalencia de condiciones.
-- *Posición de garante (Garantenstellung):* Situación jurídica que genera en ciertos sujetos el deber de velar porque no se produzca un resultado típico, de modo que su omisión puede constituir delito impropio de omisión. Existen garantes de protección (padres de menor) y garantes de supervisión (médicos, custodios).
-- *Dolo (Vorsatz):* Voluntad consciente de realizar los elementos del tipo objetivo. Requiere conocimiento de las circunstancias típicas (elemento intelectual) y voluntad de realizarlas (elemento volitivo). Se reconocen grados: dolo directo de primer grado (intención), dolo directo de segundo grado (necesidad), dolo eventual (aceptación del riesgo).
-- *Causa de justificación (Rechtfertigungsgrund):* Circunstancia que, aunque el hecho sea típico y culpable, lo hace lícito y no punible. Incluye legítima defensa, estado de necesidad justificante, consentimiento del titular (si disponible), derecho de detención, corrección parental. El consentimiento presunto es admisible cuando no puede consultarse al titular.
-- *Error de prohibición (Verbotsirrtum):* Error sobre la ilicitud de la conducta (no sobre circunstancias de hecho). Si es vencible, reduce la pena (culpabilidad disminuida); si es invencible, la excluye. Se discute si afecta el dolo o solo la culpabilidad (teorías de elementos negativos vs. teoría del dolo).
-- *Principio de coincidencia (Konkurrenzprinzip):* Exigencia de que la capacidad de culpabilidad debe existir al momento del hecho, no antes ni después. Fundamental para rechazar construcciones como la actio libera in causa que pretenden castigar hechos cometidos sin culpabilidad apelando a culpabilidad anterior.
-- *Dominio del hecho (Tatherrschaft):* Criterio de atribución de autoría: es autor quien tiene control sobre el decurso fáctico y puede decidir realizarlo u omitirlo. Se distingue de participación (instigación, complicidad) en que el participante no tiene tal dominio. Teoría probablemente dominante en Alemania.
+- *Acción:* Conducta humana socialmente relevante dominada o dominable por la voluntad.
+- *Conditio sine qua non:* Una acción es causal de un resultado si no puede suprimirse mentalmente sin que el resultado desaparezca en su configuración concreta.
+- *Imputación objetiva:* El resultado es imputable al autor si en él se realiza un riesgo jurídicamente desaprobado creado por él.
+- *Dolo:* Voluntad de realizar un tipo penal en conocimiento de todas sus circunstancias de hecho objetivas, al momento de la acción.
+- *Dolo eventual:* El autor reconoce como posible y no totalmente remota la realización del tipo y la acepta aprobándola o se conforma con ella.
+- *Imprudencia consciente:* El autor advierte la posibilidad de realizar el tipo pero confía seriamente, contra su deber, en que no ocurrirá.
+- *Error sobre el curso causal:* Excluye el dolo cuando el curso real diverge esencialmente del representado, es decir, sale de lo previsible según la experiencia general de la vida y justifica otra valoración.
+- *Aberratio ictus:* El golpe se desvía y alcanza un objeto distinto del apuntado; para la teoría de la concreción, tentativa sobre el apuntado e imprudencia sobre el alcanzado.
+- *Legítima defensa:* Defensa necesaria para repeler una agresión actual y antijurídica contra sí o un tercero (§ 32 StGB).
+- *Estado de necesidad justificante:* Acción para conjurar un peligro actual para un bien jurídico, si el interés protegido prevalece esencialmente sobre el afectado y el medio es adecuado (§ 34 StGB).
+- *Acuerdo:* Conformidad del titular que excluye ya el tipo en delitos que presuponen actuar contra su voluntad (hurto, privación de libertad, violación de domicilio).
+- *Culpabilidad:* Reproche jurídico personal por la actitud de ánimo censurable, de falta de fidelidad al Derecho, manifestada en el hecho antijurídico.
+- *Causa de exculpación:* Reduce ilícito y culpabilidad por debajo del límite del merecimiento de pena; el hecho sigue antijurídico (exceso en la legítima defensa, estado de necesidad exculpante).
+- *Actio libera in causa:* Figura para castigar a quien se pone en estado de incapacidad y comete el hecho en ese estado; los autores la consideran difícil de compatibilizar con la ley.
+- *Error de prohibición:* Falta de conciencia del ilícito; excluye la culpabilidad si era inevitable y permite atenuar si era evitable (§ 17 StGB).
+- *Dominio del hecho:* Tener en las manos, con dolo, el curso típico: poder frenarlo o dejarlo correr. Es el criterio de la figura central (autor).
+- *Autoría mediata:* Cometer el hecho por medio de otro, dominándolo por conocimiento o voluntad superiores (§ 25 I 2 StGB).
+- *Coautoría:* Comisión conjunta del hecho sobre la base de un plan común y aportes esenciales (§ 25 II StGB).
+- *Accesoriedad limitada:* La participación requiere un hecho principal doloso y antijurídico, no necesariamente culpable.
+- *Instigación:* Determinar dolosamente a otro, por contacto comunicativo, a cometer un hecho doloso y antijurídico (§ 26 StGB).
+- *Complicidad:* Prestar ayuda dolosa a otro para su hecho doloso y antijurídico (§ 27 StGB).
+- *Comienzo de la tentativa:* El autor, según su representación, pone en peligro inmediato el bien jurídico; el umbral del 'ahora empiezo' sin pasos intermedios esenciales.
+- *Tentativa fracasada:* El autor cree que ya no puede consumar con los medios a mano; excluye el desistimiento.
+- *Horizonte de desistimiento:* La representación del autor después del último acto de ejecución, que decide si la tentativa está acabada o inacabada.
+- *Posición de garante:* Deber jurídico especial de evitar el resultado, por protección de un bien jurídico (relaciones estrechas, asunción, función) o por supervisión de una fuente de peligro (incluida la injerencia contraria al deber).
+- *Cuasi causalidad:* En la omisión, la acción mandada habría evitado el resultado con una probabilidad rayana en la certeza.
+- *Deber objetivo de cuidado:* Cuidado que tendría una persona juiciosa y concienzuda del ámbito del autor, juzgado ex ante, considerando los conocimientos especiales del autor.
+- *Principio de confianza:* Quien se comporta conforme a cuidado puede confiar en que los demás también lo harán, salvo indicios concretos en contra.
+- *Culpa por asunción:* Reproche por haber asumido una actividad para la que el autor sabía o podía saber que no estaba preparado.
+- *Delito calificado por el resultado:* Delito básico doloso con una consecuencia grave causada al menos imprudentemente, en la que se realiza el peligro específico del delito básico (§ 18 StGB).
+- *Unidad de acción:* Una sola acción en sentido natural o jurídico; lleva al concurso ideal (§ 52 StGB). La pluralidad de acciones lleva al concurso real (§ 53 StGB).
+- *Determinación alternativa:* Condena cuando consta que ocurrió uno de dos cursos de hechos, ambos punibles, sin poder establecer cuál.
 
 ## Parte 4 — Cómo elegir el autor para un caso
 

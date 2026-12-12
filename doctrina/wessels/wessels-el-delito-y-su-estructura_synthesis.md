@@ -3,6 +3,8 @@
 
 **Línea teórica:** Teoría de los elementos del injusto; concepción sistemática bipartita del delito (Tipo de injusto + Culpabilidad). Énfasis en la imputación objetiva del resultado, la teoría final de la acción, y la estructura de las causas de justificación como normas permisivas autónomas.
 
+> **Fuente:** Revisada el 12-dic-2026. Esta síntesis no está armada sobre el índice, sino sobre un .txt truncado: termina en la p. 131 del pdf, a mitad del § 5 (teoría del tipo, n. m. 180). Lo que dice sobre los §§ 1 a 5 viene del texto. Las entradas de estructura_delito desde imputacion_objetiva en adelante (dolo, error de tipo, antijuridicidad, culpabilidad, error de prohibición, tentativa, autoría y participación) NO salen del libro: son doctrina general redactada sin fuente y tienen errores (por ejemplo, dice que el error de prohibición evitable permite condena por imprudencia). No usarlas como postura de Wessels.
+
 ## Tesis central
 
 El delito es una acción humana típica, antijurídica y culpable, cuya estructura sistemática requiere el análisis sucesivo de estos elementos diferenciados. La imputación objetiva del resultado es central para determinar si una acción típica fundamenta responsabilidad penal, y las causas de justificación operan como límites autónomos (no negativos) al injusto penal.
