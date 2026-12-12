@@ -137,6 +137,10 @@ autor de línea (ni un caso): p. ej. `esquema_general_cp_argentino.json` (+ rend
 un mapa mnemotécnico de la teoría del delito referido a los artículos del Código
 Penal argentino (art. 34 y ss.), útil como checklist estructural independiente de
 la línea doctrinal elegida.
+`doctrina/_auxiliar/feijoo/`: Feijoo, *Imputación objetiva en el Derecho penal económico y
+empresarial* (InDret 2/2009) + resumen de la cátedra, material de la materia de imputación
+objetiva que Pablo cursó en 2025 (ver `casos/caso-influencer-vegano/`); texto + síntesis corta.
+No es autor de línea.
 
 **Estado de fuentes:** los 6 autores de línea están sintetizados. Frister: el PDF es escaneo desde la p. 163; el texto de ahí en adelante se obtuvo por OCR local (Tesseract) sobre pedazos del PDF de menos de 10 MB bajados de Drive (el conector no baja archivos de más de 10 MB), y la síntesis se rehízo el 10-dic-2026 con ese texto. Antes, la síntesis de Frister desde el cap. 8 estaba armada sobre el índice, no sobre el texto. La entrada de Frister en `_COMPARATIVA_teoria_del_delito.json` y en `_CRITERIO_SELECCION_AUTOR.json` todavía es la vieja. Otto (62 MB, PDF
 no descargable por tamaño) se resolvió convirtiendo el PDF a Google Doc desde Drive

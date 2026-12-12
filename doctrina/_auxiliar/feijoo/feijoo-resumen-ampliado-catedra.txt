@@ -1,0 +1,54 @@
+Fuente: "Resumen_Ampliado_Feijoo_Imputacion_Objetiva.docx" (Google Drive de Pablo, id 15oKP0SHQfELdFaBgUD_RKaoA9HX5Og_t).
+Resumen de estudio del artículo de Feijoo usado en la materia de imputación objetiva (2025). Texto obtenido con read_file_content el 12-dic-2026.
+
+Resumen Ampliado – "Imputación objetiva en el Derecho penal económico y empresarial"
+Bernardo Feijoo Sánchez (InDret 2/2009)
+
+* Tesis central:
+Feijoo sostiene que los delitos económicos deben analizarse desde la teoría de la imputación objetiva, no como un mero traslado de causalidad o dolo, sino como un enfoque normativo que permite determinar cuándo una conducta en el ámbito empresarial y económico constituye un injusto penal. Esto evita criminalizar automáticamente infracciones administrativas o actos formalmente irregulares sin gravedad penal.
+
+* Derecho Penal Económico: concepto amplio
+- Se aplica a quienes actúan en roles económicos: deudores, administradores, asesores, auditores, etc.
+- No solo se protegen bienes jurídicos colectivos (como la "confianza en los mercados") sino también intereses individuales patrimoniales.
+- El sistema jurídico moderno genera nuevos bienes jurídicos, como la transparencia o la lealtad institucional.
+
+* Imputación objetiva: herramientas clave para valorar el injusto penal
+1. Creación de un riesgo no permitido: la conducta debe haber generado un riesgo jurídicamente desaprobado, no solo un resultado.
+2. Concreción del riesgo en el resultado: debe haber conexión entre el riesgo creado y el daño.
+3. Compatibilidad con el rol normativo: el análisis no se centra en lo que quiso el autor, sino en si la conducta contradice el rol que le impone el sistema normativo.
+
+* Rol económico y tipo de deberes:
+- Deberes negativos: no perjudicar, no defraudar (ej. deudor que no puede ocultar activos).
+- Deberes positivos: deber de actuar en beneficio del sistema (ej. informar adecuadamente en mercados de valores).
+- Las relaciones jurídicas previas (derecho concursal, bursátil, etc.) son claves para definir si hay tipicidad penal.
+
+* Caso 1: Concurso punible (art. 260 CP)
+- Feijoo critica a Nieto Martín, quien sostiene que el deudor tiene deberes similares al administrador societario.
+- Para Feijoo, el deudor no debe anteponer los intereses de los acreedores, solo evitar fraudes.
+- Solo cuando hay "insolvencia inminente" surgen deberes positivos. Antes de eso, el deber es solo negativo.
+- El tipo penal requiere fraude, no solo mala gestión.
+
+* Caso 2: Información privilegiada (art. 285 CP)
+- Feijoo sostiene que no se trata de un delito patrimonial, sino de un delito que protege la transparencia del mercado de valores.
+- La autoría solo es posible en sujetos que tienen un deber legal específico (ej. directivos, entidades financieras, emisores).
+- El uso de información por parte de sujetos "casuales" (taxistas, empleados domésticos, etc.) puede ser sancionado administrativamente, pero no penalmente.
+- El bien jurídico no es la igualdad en el acceso a la información, sino una "regla de juego" que obliga a no usar información relevante antes de que sea pública.
+
+* Delitos de infracción de deber (según Roxin, Jakobs, etc.)
+- Hay delitos donde lo relevante no es causar daño, sino incumplir un deber especial según el rol del autor.
+- En el derecho penal económico, esto es clave: un administrador, un auditor o un representante legal puede tener deberes reforzados cuya infracción justifica la pena.
+- No basta con decir que "violó una norma extrapenal", sino que se debe justificar normativamente por qué esa infracción configura un injusto penal.
+
+* Críticas y aportes dogmáticos:
+- Rechaza que el Derecho Penal económico se convierta en un "derecho administrativo agravado".
+- Insiste en que la imputación objetiva permite evitar castigar errores de gestión o infracciones administrativas como si fueran delitos.
+- Subraya que el juicio penal debe ser cualitativo, no cuantitativo ni puramente técnico.
+
+* Conclusión clave para el parcial:
+Feijoo proporciona una lente para pensar penalmente los casos complejos del mundo empresarial. El foco no está en la intención del autor ni en la infracción formal, sino en si se quebrantó un deber relevante que, desde una perspectiva normativa, genera un riesgo no permitido con relevancia penal.
+
+* En un caso práctico, siempre preguntate:
+- ¿El sujeto tenía un deber jurídico específico?
+- ¿Su conducta creó un riesgo no permitido?
+- ¿Ese riesgo se concretó en un daño o injusto penal?
+- ¿La conducta era evitable, o estaba habilitada por su rol o contexto normativo?
