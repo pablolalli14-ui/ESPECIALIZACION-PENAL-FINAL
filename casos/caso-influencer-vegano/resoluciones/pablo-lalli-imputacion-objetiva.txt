@@ -1,0 +1,79 @@
+TRABAJO FINAL - IMPUTACIÓN OBJETIVA
+(Pablo Lalli — trabajo aprobado, materia de imputación objetiva de la Especialización, jul-2025.
+Fuente: Google Doc "TRABAJO FINAL - IMPUTACIÓN OBJETIVA" en Drive. Transcripción literal.)
+
+En el presente trabajo me propongo analizar un caso que resultó ser, con agregados que por practicidad y aplicabilidad a lo visto en la materia decidí reformular, el trabajo final de la materia "omisión el derecho penal". Me resultó desafiante hacer un doble análisis desde mi propia perspectiva, y agrego, posiblemente llegue a conclusiones distintas desde los puntos de vista propuestos en cada espacio de estudio. Es el caso del "influencer vegano", que plantea lo siguiente:
+
+"El "influencer" vegano, Máximo, confesó ante la justicia ser practicante de la dieta pránica que consiste en una práctica alimentaria en las que las personas pasan mucho tiempo sin comida ni agua y " se alimentan del sol" . También confirmó que en el último año empezó a convivir con su pareja Oxana, quién también practicaba esta dieta - desde que era muy joven - y tenía un hijo, Kosmos, de 3 años, fruto de su relación con su ex esposo, Pedro. También refirió que él convenció a Oxana de "alimentar" a Kosmos con la dieta pránica. Esta declaración fue prestada en el marco del proceso penal iniciado con motivo de la muerte de Kosmos. El fiscal que requirió la instrucción de la causa, al relatar los hechos, refirió "que el niño fue llevado por Máximo al hospital apenas percibió que no ´estaba bien´ en donde se determinó que tenía un cuadro de neumonía grave que según las peritaciones médicas, realizadas con posterioridad, se habría desarrollado como consecuencia de la desnutrición sumado a la debilidad inmunológica por falta de hierro que el bebé padecía desde su nacimiento; probablemente debido a la alimentación insuficiente de la propia Oxana durante el embarazo. Los médicos lograron compensar al niño, pero al mes de estar internado murió por un cuadro infeccioso luego de haber sido trasladado de la sala de cuidado intensivos a una habitación compartida con otros pacientes."
+
+También fue acusado por el Fiscal el Dr. Santiago, quien decidió el traslado del niño a la sala común. Tal requerimiento se motivó en virtud de lo que surgió del dictamen pericial realizado para explicar las causas del fallecimiento de Kosmos. En efecto, se concluyó que el tratamiento que se le suministró en la sala de terapia intensiva resultaba apropiado frente a su condición y que el traslado a otra sala común implicó en definitiva una interrupción de este tratamiento que habría condicionado la posible mejoría del niño que derivó en su muerte. En la primera presentación de la defensa técnica de Santiago, se argumentó - en favor de su desincriminación - que esta peritación no arrojaba conclusiones "seguras" y que no se podía demostrar de modo certero la causalidad en relación al resultado fatal.
+
+Según testimonios de personas cercanas a la pareja, Oxana tenía dudas en relación a la dieta aplicada y los supuestos "efectos beneficiosos" para el niño debido a lo cual en algunas ocasiones le suministró alimentos de mayor calidad nutricional.
+
+Así planteado el caso hipotético, me dispongo a analizar desde la teoría de la imputación objetiva y subjetiva, el alcance de cada una de las conductas descritas.
+
+Doy por resuelto el hecho de que tanto en la situación de Oxana como la de Máximo, existió comisión por omisión. Ambos estaban, desde distintas fuentes, en posición de garantes respecto de Kosmos -una por el vínculo materno filial con las obligaciones que nuestro sistema impone, otro por la convivencia sostenida en el tiempo que implicó en el caso una autopuesta en esa situación de protección. A su vez, el médico también tiene una posición de garante en tanto su rol profesional.
+
+Como marco de análisis teórico propio de la teoría de la imputación, describo aquello que pude entender de las clases y el material leído en los extremos de mi honestidad intelectual, que son las siguientes categorías:
+
+IMPUTACIÓN OBJETIVA:
+
+CREACIÓN DE RIESGO JURÍDICAMENTE DESAPROBADO
+  - RIESGO PERMITIDO
+  - PRINCIPIO DE CONFIANZA
+  - PROHIBICIÓN DE REGRESO
+  - COMPETENCIA DE LA VÍCTIMA
+
+REALIZACIÓN DEL RIESGO EN EL RESULTADO
+  - DAÑOS CONSECUENCIALES
+  - COMPORTAMIENTO ALTERNATIVO AJUSTADO A DERECHO NO VARÍA EL RESULTADO (NEXO DE EVITABILIDAD VS AUMENTO DE RIESGO)
+  - RIESGO GENERAL DE LA VIDA
+  - CASOS NO CUBIERTOS POR EL FIN DE PROTECCIÓN DE LA NORMA
+
+En el caso de la imputación subjetiva, me inclino por una visión del dolo como conocimiento de los elementos del tipo, omitiendo lo volitivo. Según lo leído, la propuesto por Jakobs en su primer período, en donde se trabaja en función de la evitabilidad y los deberes de lo conocido y lo cognoscible, es lo más compatible con este planteo.
+
+Sentado ello, y sumando el desarrollo posterior que pueda hacer a la luz del análisis del caso concreto, inicio la labor.
+
+MAXIMO, EL INFLUENCER VEGANO.-
+
+En la descrita dieta pránica no existe un abanico de protección desde el riesgo permitido, toda vez que alimentarse del sol no se puede concebir como una elección dietaria entre las muchas que hay -las que serían, posiblemente, un riesgo permitido, propio del mundo de la autonomía.
+
+El principio de confianza no aplica al caso en concreto. Creo que si agregáramos un profesional de la alimentación brindando tratamiento a esta familia -en donde les indique que esta dieta es la adecuada para todos ellos-, podríamos llegar a pensar en un factor excluyente que rompería el nexo de causalidad aquí asumido, puesto que la confianza en la diligencia del accionar de terceros, siempre que no haya factores que hagan pensar que esos terceros no están en condiciones de dirigir sus cursos de acción con la responsabilidad que deriva de su rol, podría llegar a ser importante.
+
+No existe escenario de prohibición de regreso a aplicar. Quizá, la mentada influencia de Máximo respecto de su círculo familiar ampliado podría llegar a considerarse en este ámbito, aunque es algo más de las ideas que de lo práctico que hemos visto como ejemplo -la venta de cuchillos a quien luego asesina a puñaladas-. Supongamos que en el caso, Máximo compra protector solar de factor 40 porque eso mejora la calidad nutricional del sol / reduce las kcal que se obtienen de él -siempre que ello termine siendo determinante del resultado-. Allí, no se puede imputar al vendedor de tal producto por las prácticas dietarias de estas personas.
+
+No existe competencia de la víctima. En todo caso, si quien hubiese fallecido fuera Oxana, la autopuesta en peligro sería clara.
+
+Analizando ahora todo aquello que hace al segundo gran filtro que resulta ser la relación entre riesgo creado y resultado típico, en primer lugar he de señalar que, respecto del ejercicio de cursos causales hipotéticos a la hora de determinar si una conducta ajustada a derecho hubiera llevado a un curso causal distinto o no, la postura mayoritaria hoy es la sostenida por Jacobs, esto es, pensar en clave del nexo de evitación, y no el mero aumento del riesgo.
+
+El caso típico para entender este nivel es el caso del camión que rebasa sin respetar la distancia reglamentaria a una persona que, andando en bici, iba borracha y zigzagueando, y que tras ser captada por el efecto succión del camión, muere. Con Roxin se imputa, porque hay aumento cierto del riesgo, y con Jakobs no, porque se decide con certeza que la muerte se hubiera producido igual, por lo que el reproche no tiene razón de ser. Otro caso es el de la madre que brinda un tratamiento a su hijo con antibióticos, producto de cuya ingesta muere, y luego un médico declara que él lo hubiese tratado de la misma forma exactamente.
+
+En la situación de Kosmos, sin la dieta pránica no hay escenario de internación por neumonía, y por lo tanto, tampoco de muerte. Desde cualquiera de las dos posturas el nivel se supera.
+
+Producto de la inmediatez y lo que establecen las pericias relatadas, en principio no hablamos de un daño consecuencial. Es mi postura que seguimos dentro del mismo campo de consecuencias de una acción / omisión de aquellos que están siendo imputados, tanto por la fuerza del nexo causal como de factores como el tiempo y la extensión del daño previamente causado. No es el caso del sr. que pierde la pierna en un accidente, lo que le imposibilita huir de un edificio en llamas 5 años después.
+
+Por supuesto que todos podemos tener neumonía. Ese es un riesgo general de vida, lo mismo que lo que pueda suceder en hospitales en el contexto de una internación. Pero en el caso en concreto, la neumonía y el cuadro general de Kosmos solo se explica desde la omisión de alimentarlo llevada a cabo tanto por Máximo como por Oxana.
+
+Los riesgos no contemplados en el objeto de la norma infringida -en este caso, por lo menos un homicidio cometido por omisión- como filtro, me genera la duda desde los ejemplos prácticos trabajados en clase (por ej., el caso de la madre que muere del shock al enterarse del accidente automovilístico de su hijo). Porque además, en el caso en concreto, es evidente que el accionar del médico puede interrumpir el nexo causal que se viene ajustando objetivamente.
+
+Claro, la norma no prevé ni abarca comportamientos de la víctima ni de, en este caso, médicos que incurren en alguna falla grave. Pero dentro del espectro de lo esperable y contemplable en la conducta prohibida, sí se encuentran las fallas de profesionales de la salud que no revistan una entidad grave, una gruesa impericia o error. Anticipo que el traslado a sala del niño y su muerte producto de un virus intrahospitalario que lo afectó gravemente dada la lesión al bien jurídico que dio origen a dicha internación, la considero leve y por lo tanto no rompe el nexo causal. Si no obstante, se confirmara mediante una pericia que, contrario a lo que dice su defensa, el Dr. Santiago incurrió en un error grave, entonces el resultado muerte no podría ser extensible hasta los padres. Ya por el fin de la norma, ya por un riesgo general de la vida, pero no se pasaría el filtro.
+
+Como dato, la faz subjetiva de esta imputación, en el otro caso la resolví de la siguiente manera:
+A la hora de determinar cuál es el tipo penal que se ajusta a la conducta descrita, me cuesta pensar en una variante dolosa de homicidio por omisión, incluso a la luz de un dolo eventual. Esto, porque no se desprende del texto del caso que Máximo fuese consciente de la creación del peligro tendiente al resultado típico muerte con su dieta pránica, la que incluso practicaba él mismo. Por ello, me inclino por un homicidio culposo por omisión según lo normado por el art. 84 de nuestro código penal, entendiendo que su obrar omisivo resultó negligente.
+Esta solución me causa problemas hoy, entre otras cosas por la willful blindness. Okey, si es cierto que aparentemente Máximo no se representaba dentro de aquello que no le resulta NO IMPROBABLE el resultado muerte por no alimentar como correspondía a Kosmos, y aparentemente, él mismo practicaba esa dieta de "buena fé". De hecho al notar que el niño estaba mal, lo llevó al hospital. Pero en el mundo de hoy, es muy díficil no acceder a un mínimo de información que detente que "alimentar" a un chico mediante la luz del sol es gravemente perjudicial para su salud. Por eso, es que me inclino por una figura dolosa, en donde la evitabilidad deja de ser de lo cognoscible porque si no sabía, entonces fue porque no quiso.
+
+OXANA, LA MADRE.-
+
+El caso de Oxana resulta ser muy similar al de Máximo, con la diferencia en su faz subjetiva, toda vez que al brindar alimentos de mayor valor nutricional Kosmos, deja en claro que de mínimas se puede hablar sin problemas de un dolo eventual, es decir, la discusión respecto de lo conocido y lo cognoscible no se presenta. A su vez, no me parece que la influencia de Máximo se pueda encuadrar en una suerte de principio de confianza -por su calidad de supuesto experto en nutrición-. El resto del análisis es el mismo, con la salvedad realizada del dolo y del tipo penal -aplica por omisión el art. 80 inc. 1ero-.
+
+EL DOCTOR SANTIAGO.-
+
+Finalmente, respecto del Dr. Santiago, sumando a lo que referencié al final del análisis de Máximo (distinguiendo escenarios de errores leves y graves), incluso ahora me pregunto si su accionar fue o no un riesgo permitido. La respuesta es la misma, es decir, que depende del tenor de su yerro. Sí, si Kosmos seguía en terapia intensiva, probablemente seguiría vivo. Pero si su decisión fue diligente y de acuerdo a su mejor entendimiento como profesional de la salud, y en definitiva, fue el cuadro producido por una lesión al bien jurídico que resulta ser tan anterior como ajena el que llevó al resultado muerte, entonces no creo que el filtro del riesgo permitido esté superado.
+
+Claro, si el pase de terapia a sala común fue realizado con ligereza, entonces entrará en juego la ya referenciada sección 2.02 (2) del Model Penal Code, esta vez, no ya con la willful blindness, la ceguera deliberada, sino o bien con la recklessness o la negligence, diferencia que sigue siendo importante toda vez que en la desconsideración (recklessness) se conoce el riesgo y decide correrlo, por lo que en principio habría un dolo eventual, mientras que en la Negligencia (negligence) no conoce el riesgo (o lo asume de buena fe, aunque con cierta ligereza).
+
+Dependiendo del resultado de la pericia podríamos determinar si el error en el que se incurrió fue grave o no, y por lo tanto, su nivel de evitabilidad cierto. Dije en el trabajo original:
+"De allí la relevancia de determinar si la muerte de Kosmos se habría producido de todas formas si la decisión de trasladarlo a sala común no habría tenido lugar, y en el caso puntual del médico, si la decisión tuvo respaldo técnico profesional objetivo. Si, como expuso la defensa en el caso, la pericia no resultó concluyente sobre la causalidad de la muerte del niño, entonces el médico no respondería. Si en cambio, se comprueba el nexo de evitación (la omisión de brindar el tratamiento adecuado), entonces entiendo que responde por el art. 84 del código penal."
+Esta conclusión la comparto aún hoy (señalo que en el caso original, no hablamos de un solo médico, sino de varios con distintas conductas y cargos jerárquicos, por lo que había una responsabilidad tanto individual como compartida en tanto miembros del directorio del nosocomio, la que en el caso no aplica).
+
+Sin más, agradezco el tiempo de lectura dedicado y el desafío que representó pensar en esta clave, concluyendo aquí mi análisis.

@@ -1,7 +1,7 @@
 {
- "generated": "2026-07-02",
- "n_casos": 17,
- "n_con_modelo": 8,
+ "generated": "2026-12-12",
+ "n_casos": 18,
+ "n_con_modelo": 9,
  "casos": [
   {
    "id": "caso-01",
@@ -261,6 +261,38 @@
    "path": "casos/caso-bgh-cinturon/caso.json"
   },
   {
+   "id": "caso-influencer-vegano",
+   "numero": "—",
+   "titulo": "Influencer vegano: dieta pránica, muerte del niño y traslado médico",
+   "institutos_dogmaticos": [
+    "imputación objetiva",
+    "comisión por omisión",
+    "posición de garante",
+    "riesgo permitido",
+    "principio de confianza",
+    "prohibición de regreso",
+    "competencia de la víctima / autopuesta en peligro",
+    "comportamiento alternativo conforme a derecho",
+    "nexo de evitación vs. incremento del riesgo",
+    "daños consecuenciales",
+    "riesgo general de la vida",
+    "fin de protección de la norma",
+    "conducta posterior de terceros (error médico)",
+    "dolo eventual",
+    "ceguera deliberada",
+    "delito imprudente"
+   ],
+   "tiene_modelo": true,
+   "articulos_indicados": [
+    "84",
+    "80 inc. 1"
+   ],
+   "resoluciones": [
+    "resoluciones/pablo-lalli-imputacion-objetiva.txt"
+   ],
+   "path": "casos/caso-influencer-vegano/caso.json"
+  },
+  {
    "id": "caso-ld-terceros",
    "numero": "s/n (legítima defensa de terceros)",
    "titulo": "Emboscada con hierro para robar y el que incapacita al agresor",
@@ -354,8 +386,14 @@
   "causalidad y cursos causales concurrentes": [
    "caso-2021-1"
   ],
+  "ceguera deliberada": [
+   "caso-influencer-vegano"
+  ],
   "coautoría y acuerdo común": [
    "caso-bgh-cinturon"
+  ],
+  "comisión por omisión": [
+   "caso-influencer-vegano"
   ],
   "comisión por omisión / posición de garante": [
    "caso-06"
@@ -363,8 +401,17 @@
   "comisión por omisión / posición de garante (por injerencia)": [
    "caso-2021-8"
   ],
+  "competencia de la víctima / autopuesta en peligro": [
+   "caso-influencer-vegano"
+  ],
+  "comportamiento alternativo conforme a derecho": [
+   "caso-influencer-vegano"
+  ],
   "comunicabilidad de circunstancias agravantes a los partícipes (art. 48 cp)": [
    "caso-sentenciado-muerte"
+  ],
+  "conducta posterior de terceros (error médico)": [
+   "caso-influencer-vegano"
   ],
   "consentimiento presunto / asunción del riesgo por la víctima": [
    "caso-02"
@@ -385,11 +432,15 @@
   "culpabilidad": [
    "caso-09"
   ],
+  "daños consecuenciales": [
+   "caso-influencer-vegano"
+  ],
   "delito imposible por falta de objeto": [
    "caso-11"
   ],
   "delito imprudente": [
-   "caso-01"
+   "caso-01",
+   "caso-influencer-vegano"
   ],
   "desistimiento de la tentativa": [
    "caso-2021-1"
@@ -420,6 +471,9 @@
   ],
   "dolo directo vs. dolo eventual": [
    "caso-06"
+  ],
+  "dolo eventual": [
+   "caso-influencer-vegano"
   ],
   "dolo eventual (en la conducta de a)": [
    "caso-ld-terceros"
@@ -474,7 +528,8 @@
   ],
   "fin de protección de la norma": [
    "caso-01",
-   "caso-05"
+   "caso-05",
+   "caso-influencer-vegano"
   ],
   "heteropuesta en peligro consentida / consentimiento sobre la propia vida": [
    "caso-sentenciado-muerte"
@@ -505,6 +560,7 @@
    "caso-07",
    "caso-12",
    "caso-2021-8",
+   "caso-influencer-vegano",
    "caso-ricardo-jacinto"
   ],
   "instigación (doble dolo)": [
@@ -542,14 +598,26 @@
    "caso-08",
    "caso-10"
   ],
+  "nexo de evitación vs. incremento del riesgo": [
+   "caso-influencer-vegano"
+  ],
   "omisión de auxilio (art. 108 cp)": [
    "caso-06"
   ],
   "peligrosidad de la acción": [
    "caso-11"
   ],
+  "posición de garante": [
+   "caso-influencer-vegano"
+  ],
   "previsibilidad del segundo curso causal": [
    "caso-06"
+  ],
+  "principio de confianza": [
+   "caso-influencer-vegano"
+  ],
+  "prohibición de regreso": [
+   "caso-influencer-vegano"
   ],
   "realización del riesgo en el resultado": [
    "caso-2021-8",
@@ -561,8 +629,12 @@
   "relación causal (ausencia de ley causal)": [
    "caso-12"
   ],
+  "riesgo general de la vida": [
+   "caso-influencer-vegano"
+  ],
   "riesgo permitido": [
-   "caso-01"
+   "caso-01",
+   "caso-influencer-vegano"
   ],
   "riesgo permitido en situación de auxilio/salvamento": [
    "caso-02"

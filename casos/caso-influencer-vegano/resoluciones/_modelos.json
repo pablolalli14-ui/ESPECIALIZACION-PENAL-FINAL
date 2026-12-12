@@ -1,0 +1,38 @@
+{
+  "caso": "caso-influencer-vegano",
+  "modelos": [
+    {
+      "archivo": "pablo-lalli-imputacion-objetiva.txt",
+      "autor_alumno": "Pablo Lalli (trabajo propio, aprobado)",
+      "materia": "Imputación objetiva — Especialización en Derecho Penal (UBA), jul-2025",
+      "linea_doctrinal": "esquema de Jakobs (riesgo permitido, principio de confianza, prohibición de regreso, competencia de la víctima; dolo cognitivo del 'primer Jakobs'); contrasta con Roxin en el nexo de evitación",
+      "autores_citados": [
+        "Jakobs",
+        "Roxin"
+      ],
+      "citas_bibliograficas": false,
+      "tipo_penal": "Máximo: homicidio por omisión (duda entre culposo art. 84 y doloso por ceguera deliberada); Oxana: homicidio agravado por el vínculo por omisión (art. 80 inc. 1) con dolo eventual; Dr. Santiago: art. 84 solo si se prueba el nexo de evitación",
+      "institutos": [
+        "imputación objetiva",
+        "comisión por omisión",
+        "posición de garante",
+        "riesgo permitido",
+        "principio de confianza",
+        "prohibición de regreso",
+        "competencia de la víctima / autopuesta en peligro",
+        "comportamiento alternativo conforme a derecho",
+        "nexo de evitación vs. incremento del riesgo",
+        "daños consecuenciales",
+        "riesgo general de la vida",
+        "fin de protección de la norma",
+        "conducta posterior de terceros (error médico)",
+        "dolo eventual",
+        "ceguera deliberada",
+        "delito imprudente"
+      ],
+      "tesis": "La dieta pránica no es riesgo permitido; no hay principio de confianza, prohibición de regreso ni competencia de la víctima. En la realización del riesgo adopta el nexo de evitación (Jakobs) frente al incremento del riesgo (Roxin). El error médico leve está dentro del fin de protección de la norma y no corta la imputación a los padres; el error grave sí. El médico responde solo si se prueba con certeza que la conducta debida habría evitado la muerte.",
+      "resultado": "Padres responsables por la muerte por omisión; médico condicionado a la prueba del nexo de evitación.",
+      "advertencia_pautas": "Mezcla autores y usa derecho comparado (Model Penal Code §2.02); usar como conocimiento de contenido, no como modelo de estructura."
+    }
+  ]
+}

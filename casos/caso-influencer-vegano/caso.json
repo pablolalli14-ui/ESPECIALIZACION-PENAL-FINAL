@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "id": "caso-influencer-vegano",
+    "numero": "—",
+    "titulo": "Influencer vegano: dieta pránica, muerte del niño y traslado médico",
+    "fuente": "UBA — Especialización en Derecho Penal. Caso del TP final de la materia de omisión, reformulado por Pablo para el TP final de la materia de imputación objetiva (aprobado, jul-2025).",
+    "articulos_indicados": [
+      "84",
+      "80 inc. 1"
+    ],
+    "consigna": "Analizar desde la teoría de la imputación objetiva y subjetiva el alcance de cada conducta.",
+    "tiene_modelo": true
+  },
+  "enunciado": "El \"influencer\" vegano, Máximo, confesó ante la justicia ser practicante de la dieta pránica que consiste en una práctica alimentaria en las que las personas pasan mucho tiempo sin comida ni agua y \" se alimentan del sol\" . También confirmó que en el último año empezó a convivir con su pareja Oxana, quién también practicaba esta dieta - desde que era muy joven - y tenía un hijo, Kosmos, de 3 años, fruto de su relación con su ex esposo, Pedro. También refirió que él convenció a Oxana de \"alimentar\" a Kosmos con la dieta pránica. Esta declaración fue prestada en el marco del proceso penal iniciado con motivo de la muerte de Kosmos. El fiscal que requirió la instrucción de la causa, al relatar los hechos, refirió \"que el niño fue llevado por Máximo al hospital apenas percibió que no ´estaba bien´ en donde se determinó que tenía un cuadro de neumonía grave que según las peritaciones médicas, realizadas con posterioridad, se habría desarrollado como consecuencia de la desnutrición sumado a la debilidad inmunológica por falta de hierro que el bebé padecía desde su nacimiento; probablemente debido a la alimentación insuficiente de la propia Oxana durante el embarazo. Los médicos lograron compensar al niño, pero al mes de estar internado murió por un cuadro infeccioso luego de haber sido trasladado de la sala de cuidado intensivos a una habitación compartida con otros pacientes.\"\n\nTambién fue acusado por el Fiscal el Dr. Santiago, quien decidió el traslado del niño a la sala común. Tal requerimiento se motivó en virtud de lo que surgió del dictamen pericial realizado para explicar las causas del fallecimiento de Kosmos. En efecto, se concluyó que el tratamiento que se le suministró en la sala de terapia intensiva resultaba apropiado frente a su condición y que el traslado a otra sala común implicó en definitiva una interrupción de este tratamiento que habría condicionado la posible mejoría del niño que derivó en su muerte. En la primera presentación de la defensa técnica de Santiago, se argumentó - en favor de su desincriminación - que esta peritación no arrojaba conclusiones \"seguras\" y que no se podía demostrar de modo certero la causalidad en relación al resultado fatal.\n\nSegún testimonios de personas cercanas a la pareja, Oxana tenía dudas en relación a la dieta aplicada y los supuestos \"efectos beneficiosos\" para el niño debido a lo cual en algunas ocasiones le suministró alimentos de mayor calidad nutricional.",
+  "sujetos": [
+    {
+      "nombre": "Máximo",
+      "rol": "activo",
+      "notas": "Pareja conviviente; convenció a Oxana de aplicar la dieta pránica al niño; lo llevó al hospital al verlo mal."
+    },
+    {
+      "nombre": "Oxana",
+      "rol": "activo",
+      "notas": "Madre; dudaba de la dieta y a veces le dio alimentos nutritivos."
+    },
+    {
+      "nombre": "Dr. Santiago",
+      "rol": "activo",
+      "notas": "Médico que trasladó al niño de terapia intensiva a sala común; la pericia sobre causalidad no es concluyente según su defensa."
+    },
+    {
+      "nombre": "Kosmos",
+      "rol": "pasivo",
+      "notas": "Niño de 3 años; muere por cuadro infeccioso tras un mes de internación."
+    },
+    {
+      "nombre": "Pedro",
+      "rol": "otro",
+      "notas": "Padre biológico de Kosmos."
+    }
+  ],
+  "institutos_dogmaticos": [
+    "imputación objetiva",
+    "comisión por omisión",
+    "posición de garante",
+    "riesgo permitido",
+    "principio de confianza",
+    "prohibición de regreso",
+    "competencia de la víctima / autopuesta en peligro",
+    "comportamiento alternativo conforme a derecho",
+    "nexo de evitación vs. incremento del riesgo",
+    "daños consecuenciales",
+    "riesgo general de la vida",
+    "fin de protección de la norma",
+    "conducta posterior de terceros (error médico)",
+    "dolo eventual",
+    "ceguera deliberada",
+    "delito imprudente"
+  ],
+  "problema_central": "Si la muerte de Kosmos es imputable a los garantes (Máximo y Oxana) pese a la intervención posterior del médico, y si la conducta del médico (traslado a sala común) se le imputa cuando la pericia no prueba con certeza que la conducta debida habría evitado el resultado.",
+  "lineas_solucion": {
+    "frister": {
+      "resumen": "",
+      "resultado": ""
+    },
+    "otto": {
+      "resumen": "",
+      "resultado": ""
+    },
+    "roxin": {
+      "resumen": "",
+      "resultado": ""
+    },
+    "jakobs": {
+      "resumen": "",
+      "resultado": ""
+    },
+    "wessels": {
+      "resumen": "",
+      "resultado": ""
+    },
+    "hilgendorf": {
+      "resumen": "",
+      "resultado": ""
+    }
+  },
+  "modelos_disponibles": [
+    "resoluciones/pablo-lalli-imputacion-objetiva.txt"
+  ],
+  "notas": "Trabajo propio aprobado. Sirve como conocimiento específico de imputación objetiva (esquema de Jakobs). No respeta la pauta del trabajo final de la Especialización: mezcla autores, usa derecho comparado (Model Penal Code) y no tiene citas."
+}
