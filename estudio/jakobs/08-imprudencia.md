@@ -82,13 +82,13 @@ Algunos tipos exigen imprudencia grave o temeraria. Jakobs no la define como may
 
 Nadie puede cumplir la exigencia ideal de atención continua y tensa. Y no se le puede exigir que, cuando no la cumple, se abstenga de actuar. Por eso hay también un riesgo permitido respecto de cuánta atención se exige: solo cuentan los conocimientos que se obtienen con un empleo de atención proporcionado.
 
-## Para el trabajo final
+## Cómo usarlo en el caso final
 
 Con Jakobs, la imprudencia se fundamenta en la cognoscibilidad individual de la realización del tipo y en su evitabilidad, no en la infracción de un deber de cuidado. Si el enunciado da datos sobre lo que el autor sabía o podía saber, como su oficio o su estado, usalos. Y verificá siempre que el riesgo cognoscible sea el que se realizó.
 
-## Ideas clave
+## Resumen en tres ideas
 
-Uno. La imprudencia es un error: el autor no advierte la realización del tipo que podía conocer. Dolo e imprudencia son formas de la evitabilidad; la imprudencia es el concepto más general.
+Una. La imprudencia es un error: el autor no advierte la realización del tipo que podía conocer. Dolo e imprudencia son formas de la evitabilidad; la imprudencia es el concepto más general.
 
 Dos. No hay un deber de cuidado aparte: el deber es el de la norma, omitir el comportamiento descuidado. La previsibilidad es individual y está en el tipo.
 

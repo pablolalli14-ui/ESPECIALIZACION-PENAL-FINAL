@@ -68,10 +68,32 @@ final (la pauta prohíbe la discusión constitucional). Texto completo por OCR; 
 | 13 | Participación criminal | 671-746 |
 | 14 | Preparación, tentativa y consumación | 747-800 |
 
+## Jakobs — *Derecho Penal. Parte General* (`estudio/jakobs/`)
+
+Solo la Parte I del tratado (apartados 1 a 13, pp. 1-521), por OCR; la imputación objetiva se
+completó con *La imputación objetiva en el Derecho penal* (Ad-Hoc, 1996), páginas marcadas "IO".
+Falta la Parte II: culpabilidad, error de prohibición, tentativa, autoría y participación y omisión
+no tienen episodio. Resumen para leer: `RESUMEN_JAKOBS.pdf`.
+
+| Nº | Tema | Páginas del libro |
+|----|------|-------------------|
+| 01 | La misión de la pena y la prevención general positiva | 8-21, 44-48 |
+| 02 | La acción | 168-177 |
+| 03 | El tipo objetivo y la causalidad | 223-231 |
+| 04 | Imputación objetiva del comportamiento | IO 13-39, 62-68 |
+| 05 | La realización del riesgo | IO 101-124 |
+| 06 | El dolo | 309-330 |
+| 07 | El error de tipo y las desviaciones del curso causal | 346-366 |
+| 08 | La imprudencia | 378-393 |
+| 09 | La justificación y la legítima defensa | 415-488 |
+| 10 | El estado de necesidad justificante | 489-518 |
+
 ## Próximas series
-Otto, Wessels, Hilgendorf, Jakobs: misma mecánica, con los temas según el índice de cada libro.
+Otto, Wessels, Hilgendorf: misma mecánica, con los temas según el índice de cada libro.
+Jakobs: completar con la Parte II del tratado cuando aparezca.
 Antes de armar una serie, verificar que el `.txt` del autor esté completo (el de Roxin estaba cortado
-en la página ~120 y el de Frister en la 163; los dos se completaron desde el PDF de Drive).
+en la página ~120 y el de Frister en la 163; los dos se completaron desde el PDF de Drive; el de
+Jakobs solo tenía el índice y se rehízo por OCR).
 
 ## Cómo generar los audios
 

@@ -106,13 +106,13 @@ Si el agredido no quiere que el conflicto se resuelva a costa del agresor, no ha
 
 La defensa de un tercero es admisible siempre que el agredido quiera de verdad ser ayudado, se conozca o no esa voluntad.
 
-## Para el trabajo final
+## Cómo usarlo en el caso final
 
 Si el caso trae una legítima defensa con Jakobs, el orden de análisis queda así: bien defendible, agresión antijurídica y culpable, actualidad, necesidad juzgada ex ante desde las capacidades del defensor, límites por solidaridad mínima, provocación o relación de garantía, y dolo de justificación. Si el agresor es un niño, un enajenado o alguien muy borracho, con Jakobs no hay legítima defensa: hay que ir al estado de necesidad defensivo.
 
-## Ideas clave
+## Resumen en tres ideas
 
-Uno. Las causas de justificación se ordenan por tres principios: responsabilidad de la víctima, definición de intereses por la víctima y solidaridad.
+Una. Las causas de justificación se ordenan por tres principios: responsabilidad de la víctima, definición de intereses por la víctima y solidaridad.
 
 Dos. Para justificar basta el dolo de justificación, el conocimiento de la situación. No hace falta la intención de defenderse.
 

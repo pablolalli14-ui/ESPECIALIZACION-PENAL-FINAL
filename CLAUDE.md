@@ -159,6 +159,15 @@ síntesis en `doctrina/_auxiliar/rafecas/`, serie de estudio de 14 episodios en
 delito con el CP argentino; su enfoque constitucional no puede ser la línea única del
 trabajo final (la pauta prohíbe discusión constitucional), así que no es una 7ª línea de autor.
 
+Jakobs: el `.txt` viejo solo tenía tapa, índice y el comienzo del apartado 1, y la síntesis vieja
+estaba armada sobre el índice. El 12-dic-2026 se rehízo todo con OCR local del escaneo de la
+**Parte I** en Drive (link compartido, 549 pp.; apartados 1-13, libro pp. 1-521; página del libro =
+pdf − 31) y se sumó `jakobs-imputacion-objetiva.txt` (*La imputación objetiva en el Derecho penal*,
+Ad-Hoc 1996). Falta la **Parte II** (apartados 14-33: culpabilidad, error de prohibición,
+tentativa, autoría y participación, omisión): en Drive no está. Serie de 10 episodios en
+`estudio/jakobs/`. Las entradas de Jakobs en `_COMPARATIVA_teoria_del_delito.json` y
+`_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
+
 Libros escaneados en general: si el PDF de Drive pesa más de 10 MB y no está compartido
 por enlace, pedir al usuario los pedazos de menos de 10 MB (así se hizo con Frister);
 OCR con dos páginas por hoja: script de recorte por mitades + Tesseract `spa` con

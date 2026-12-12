@@ -36,13 +36,13 @@ Colección de ensayos y conferencias de Roxin (traducidos al español por Abanto
 
 ### Günther Jakobs
 
-**Obra:** *Derecho Penal. Parte General. Fundamentos y teoría de la imputación* (Trad. Joaquín Cuello Contreras y José Luis Serrano González de Murillo, Marcial Pons, Madrid, 1995 (2ª edición alemana, 1991))
+**Obra:** *Derecho Penal. Parte General. Fundamentos y teoría de la imputación* (Trad. Joaquín Cuello Contreras y José Luis Serrano González de Murillo, Marcial Pons, Madrid, 1995 (2ª edición alemana, 1991). Complemento: Jakobs, La imputación objetiva en el Derecho penal, trad. Manuel Cancio Meliá, Ad-Hoc, Buenos Aires, 1996.)
 
-**Línea teórica:** Funcionalismo normativista sistémico (renormativización de conceptos, teoría de la misión social del Derecho Penal, prevención general positiva, competencia funcional)
+**Línea teórica:** Funcionalismo normativista: el Derecho penal garantiza la vigencia de la norma (prevención general positiva); la imputación se organiza por roles, competencias y expectativas, no por datos naturalistas.
 
-**Tesis central:** El Derecho Penal debe organizarse en torno a su misión social: estabilizar la vigencia de las normas fundamentales frente a decepciones mediante la pena como acto significativo. La culpabilidad es funcional (no psicológica), vinculada al concepto de rol y expectativas normativas. La imputación depende de la evitabilidad del comportamiento imputable y de la infracción del rol del sujeto, no de categorías prejurídicas.
+**Tesis central:** El delito es la expresión de sentido de que la norma no rige; la pena responde a esa infracción y confirma la vigencia de la norma (prevención general positiva). El bien jurídico-penal es la validez fáctica de las normas. La imputación se ordena por los roles: solo responde quien quebranta las expectativas de su rol.
 
-Tratado sistemático de la Parte General del Derecho Penal que organiza el mundo conceptual jurídico-penal conforme a la misión social del Derecho Penal en lugar de datos previos naturales. Rechaza la dogmática ontologista y propone la renormativización de conceptos como acción, culpabilidad y responsabilidad. Desarrolla una teoría funcional de la imputación basada en la infracción normativa, la estabilización de normas mediante la pena y la prevención general positiva.
+Tratado de Parte General que reconstruye la teoría del delito desde la misión de la pena: estabilizar la vigencia de la norma frente a su infracción. Acción, tipo, dolo, imprudencia y justificación se definen en términos de evitabilidad individual, competencia y significado social del comportamiento. La parte disponible cubre fundamentos, acción, tipo objetivo, imputación objetiva, dolo, error de tipo, imprudencia y justificación (legítima defensa y estado de necesidad).
 
 ### Wessels / Beulke / Satzger
 
@@ -275,20 +275,22 @@ Términos clave de las síntesis, agrupados por autor de origen (puede haber sol
 
 **Günther Jakobs**
 
-- *Funcionalismo normativista:* Enfoque que organiza la dogmática penal según la misión (función) del Derecho Penal en la sociedad, no según categorías prejurídicas. Los conceptos dogmáticos (acción, culpabilidad, sujeto) son funcionales, surgiendo en contexto de regulaciones penales.
-- *Renormativización de conceptos:* Proceso de despojar a conceptos jurídico-penales (acción, causalidad, culpabilidad) de su contenido naturalista/prejurídico y redefinirlos como categorías normativas que designan grados de responsabilidad.
-- *Norma (Norm):* Expectativa social sobre cómo debe actuar un sujeto en su rol; su vigencia se estabiliza mediante la pena como reacción significativa a la infracción.
-- *Expectativa normativa (normative Erwartung):* Expectativa que no cede ante decepciones concretas sino que se reafirma mediante sanciones. Estructuran la convivencia social y el Derecho Penal las protege.
-- *Bien jurídico-penal (Rechtsgut):* Para Jakobs, la vigencia (validez, observancia) de la norma frente a decepciones, no el objeto material lesionado. Es la firmeza de expectativas normativas esenciales.
-- *Infracción normativa (Normverletzung):* Violación del significado de una norma de conducta mediante comportamiento imputable. Fundamento del delito; se diferencia de meras lesiones de bienes.
-- *Incorrección del injusto (Unrichtigkeit des Unrechts):* Carácter incorrecto, moralmente reprochable, de la conducta típica y antijurídica desde perspectiva normativa, no meramente fáctica.
-- *Culpabilidad (Schuld):* Capacidad normativa funcional del sujeto para responder por la infracción de su rol, vinculada a la prevención general positiva. No requiere libre albedrío metafísico.
-- *Imputación (Zurechnung):* Asignación de una conducta típica a un sujeto como infracción de su deber de rol. Requiere evitabilidad, dolo/imprudencia, realización del riesgo.
-- *Prohibición de regreso (Rückgriff):* Principio que excluye responsabilidad de quien facilita a otro que actúa dentro de su propia competencia. Protege esferas de libertad decisoria.
-- *Competencia (Zuständigkeit):* Ámbito de responsabilidad de un sujeto definido por su rol o posición. La competencia propia de la víctima sobre sus riesgos limita la imputación al tercero.
-- *Prevención general positiva (positive Generalprävention):* Función de la pena: reafirmar la vigencia de la norma y la confianza de la generalidad en el Derecho, no solo intimidar. Conecta culpabilidad y fines penales.
-- *Responsabilidad por organización (Organisationsverantwortung):* Deber de garante por haber creado o administrado un peligro (ej., padre que no supervisa a hijo). Base de muchos delitos de omisión impropia.
-- *Responsabilidad institucional (Institutionsverantwortung):* Deber de garante inherente a una relación o rol institucional (paterno-filial, matrimonio, relaciones estatales) que genera obligaciones de protección.
+- *Expectativa normativa:* Expectativa que se mantiene aunque sea defraudada; la pena muestra que sigue rigiendo.
+- *Prevención general positiva:* Función de la pena de confirmar la vigencia de la norma ante todos.
+- *Evitabilidad individual:* Criterio de la acción: el autor habría evitado el resultado de haber tenido un motivo dominante para evitarlo.
+- *Rol:* Haz de expectativas ligado a una posición social; su quebrantamiento delimita la imputación.
+- *Riesgo permitido:* Riesgo socialmente aceptado que no da lugar a imputación aunque cause un daño.
+- *Principio de confianza:* Quien actúa correctamente puede confiar en que los demás también lo harán, salvo indicios en contra.
+- *Prohibición de regreso:* Un aporte estereotipado e inocuo no se vuelve participación porque otro lo use para delinquir.
+- *Competencia de la víctima:* El daño se imputa a la víctima cuando entra en su ámbito de organización.
+- *Realización del riesgo:* El resultado se imputa si el riesgo no permitido lo explica de modo planificable.
+- *Dolo:* Conocimiento de la acción y de sus consecuencias.
+- *Ceguera ante los hechos:* No advertir las consecuencias por indiferencia; excluye el dolo con la ley vigente.
+- *Dolus generalis:* El autor cree que ya causó el resultado y lo causa con un acto posterior; con Jakobs, tentativa salvo que el primer riesgo explique el resultado.
+- *Imprudencia por lo emprendido:* Imprudencia en asumir una actividad que después se ejecuta de modo inevitablemente defectuoso.
+- *Dolo de justificación:* Conocimiento de los presupuestos de la causa de justificación; basta para justificar.
+- *Solidaridad mínima:* Límite a la legítima defensa y fundamento del estado de necesidad agresivo.
+- *Estado de necesidad defensivo:* Intervención en los bienes de quien es responsable del peligro sin ser agresor culpable; con proporcionalidad.
 
 **Wessels / Beulke / Satzger**
 

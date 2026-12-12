@@ -86,13 +86,13 @@ Esa exigencia cae cuando la víctima de la intervención es garante del bien en 
 
 El estado de necesidad no sirve para saltear un procedimiento que el derecho establece. Contra un testigo falso solo se puede actuar con los medios del proceso. No se puede allanar una casa para descubrir tráfico de drogas, ni siendo particular ni siendo policía. Y no es admisible liberar presos a cambio de la vida de un rehén.
 
-## Para el trabajo final
+## Cómo usarlo en el caso final
 
 Con Jakobs, el estado de necesidad se analiza así: peligro actual juzgado objetivamente ex ante, intervención adecuada y necesaria, y una ponderación en la que el interés salvado prevalezca de modo esencial. En la ponderación entran la responsabilidad por el peligro, el deber de soportarlo y la voluntad del titular. Si el caso pone una vida contra otra vida, con Jakobs no hay justificación por estado de necesidad agresivo: la pregunta pasa a la culpabilidad, al estado de necesidad disculpante, que está en la Parte II del tratado y no lo tenemos.
 
-## Ideas clave
+## Resumen en tres ideas
 
-Uno. El estado de necesidad agresivo se funda en la solidaridad: exige un interés esencialmente preponderante y un medio adecuado.
+Una. El estado de necesidad agresivo se funda en la solidaridad: exige un interés esencialmente preponderante y un medio adecuado.
 
 Dos. El peligro se juzga objetivamente ex ante. La intervención tiene que ser adecuada y necesaria, y primero se interviene en los bienes del responsable del peligro.
 

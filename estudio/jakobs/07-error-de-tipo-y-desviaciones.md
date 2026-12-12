@@ -80,13 +80,13 @@ El error in persona no impide el dolo porque recae sobre individualizaciones que
 
 Jakobs agrega casos dudosos. El que manda aguardiente envenenado a un amigo, y el amigo lo regala, o el que envenena la comida del lugar donde siempre se sienta el presidente, que ese día cambia de lugar. Para Jakobs son error in persona, no aberratio: la víctima quedó individualizada por su lugar en el curso causal, el que bebe o el que se sienta ahí.
 
-## Para el trabajo final
+## Cómo usarlo en el caso final
 
 Si el enunciado trae un desvío, preguntá siempre: ¿el riesgo que el autor conoció explica el resultado? Si sí, consumación dolosa aunque el detalle haya sido distinto. Si no, tentativa más, en su caso, imprudencia. Con Jakobs, el dolus generalis y la consumación prematura se resuelven con ese mismo criterio, y en la mayoría de los casos terminan en tentativa.
 
-## Ideas clave
+## Resumen en tres ideas
 
-Uno. El error de subsunción no excluye el dolo. En los elementos normativos el autor tiene que conocer la valoración, no compartirla.
+Una. El error de subsunción no excluye el dolo. En los elementos normativos el autor tiene que conocer la valoración, no compartirla.
 
 Dos. El autor tiene que conocer el riesgo que se realiza, no el curso causal concreto. Al dolo se trasladan las reglas de la imputación objetiva.
 
