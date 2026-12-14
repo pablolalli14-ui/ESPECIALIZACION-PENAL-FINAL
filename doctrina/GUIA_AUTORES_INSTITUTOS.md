@@ -48,11 +48,11 @@ Tratado de Parte General que reconstruye la teoría del delito desde la misión 
 
 **Obra:** *Derecho Penal. Parte General. El delito y su estructura* (trad. de la 46.ª ed. alemana (Raúl Pariona Arana), Instituto Pacífico, 2018)
 
-**Línea teórica:** Teoría de los elementos del injusto; concepción sistemática bipartita del delito (Tipo de injusto + Culpabilidad). Énfasis en la imputación objetiva del resultado, la teoría final de la acción, y la estructura de las causas de justificación como normas permisivas autónomas.
+**Línea teórica:** Sistema neoclásico-finalista de la doctrina alemana dominante: acción como comportamiento socialmente relevante dominado o dominable por la voluntad; tipo de injusto con elementos objetivos y subjetivos (el dolo va en el tipo, con doble función: también como forma de culpabilidad); imputación objetiva del resultado en dos niveles (creación de un peligro jurídicamente relevante y su realización); antijuridicidad con causas de justificación con elemento subjetivo; culpabilidad normativa (reprochabilidad) con la conciencia del injusto como elemento independiente (teoría de la culpabilidad); autoría por dominio del hecho como síntesis objetivo-subjetiva.
 
-**Tesis central:** El delito es una acción humana típica, antijurídica y culpable, cuya estructura sistemática requiere el análisis sucesivo de estos elementos diferenciados. La imputación objetiva del resultado es central para determinar si una acción típica fundamenta responsabilidad penal, y las causas de justificación operan como límites autónomos (no negativos) al injusto penal.
+**Tesis central:** El delito es una acción típica, antijurídica y culpable. El injusto se integra con desvalor de acción y de resultado; el resultado solo se imputa si se realizó el peligro jurídicamente desaprobado que creó el autor; la culpabilidad es reproche personal por el hecho concreto, y la conciencia del injusto se separa del dolo, de modo que el error de prohibición solo excluye la culpabilidad si es inevitable.
 
-Manual clásico alemán de Derecho Penal Parte General que desarrolla la estructura del delito mediante un sistema didáctico basado en casos jurídicos y jurisprudencia. Cubre desde conceptos fundamentales hasta la teoría del concurso. ADVERTENCIA: El texto disponible está TRUNCADO a mitad del § 5 (Teoría del tipo); no incluye desde el § 6 en adelante de forma completa, por lo que esta síntesis se basa en la porción inicial disponible de aproximadamente 130 páginas del total.
+Manual alemán clásico (Wessels, continuado por Beulke y Satzger), armado sobre casos de estudio que se resuelven al final de cada capítulo. Recorre los fundamentos (§§ 1-4), el tipo y la imputación objetiva (§§ 5-6), dolo y error de tipo (§ 7), la antijuridicidad y las causas de justificación (§§ 8-12), la culpabilidad y las causas de exculpación (§ 13), la teoría del error (§ 14), autoría y participación (§ 16), tentativa y desistimiento (§ 17), el delito imprudente (§ 18), la omisión (§ 19) y los concursos (§ 20). Suele tomar partido por la opinión dominante, pero marca diferencias propias: rechaza el incremento del riesgo, sigue la teoría limitada de la culpabilidad que remite a las consecuencias jurídicas en el error sobre el tipo permisivo, admite la injerencia dolosa y la coautoría del jefe ausente.
 
 ### Hilgendorf y Valerius (Eric Hilgendorf / Brian Valerius)
 
@@ -294,26 +294,37 @@ Términos clave de las síntesis, agrupados por autor de origen (puede haber sol
 
 **Wessels / Beulke / Satzger**
 
-- *Acción final:* Comportamiento humano dirigido conscientemente hacia un fin, que integra voluntad y conocimiento del sujeto, diferenciándose de la acción causal pura.
-- *Tipo penal:* Descripción normativa de la conducta prohibida por la ley penal, que comprende elementos objetivos, subjetivos, descriptivos y normativos.
-- *Tipicidad objetiva:* Concordancia entre la acción realizada y los elementos objetivos descritos en el tipo penal (sujeto, objeto, circunstancias, resultado, causalidad).
-- *Imputación objetiva:* Criterio jurídico de atribución del resultado típico a la acción peligrosa del sujeto, basado en creación de riesgo desaprobado y realización en el resultado.
-- *Dolo:* Elemento subjetivo del tipo que consiste en el conocimiento y voluntad de realizar los elementos del tipo penal; incluye dolo directo y dolo eventual.
-- *Dolo eventual:* Forma de dolo en la que el sujeto no intenta el resultado pero es consciente del riesgo de su realización y lo acepta como probable consecuencia de su acción.
-- *Error de tipo:* Desconocimiento o representación falsa de los elementos objetivos del tipo penal; excluye el dolo pero puede permitir responsabilidad por imprudencia.
-- *Error de prohibición:* Desconocimiento o representación falsa de la antijuridicidad del hecho; si es evitable, atenúa la culpabilidad; si es inevitable, la excluye.
-- *Antijuridicidad:* Cualidad de la conducta típica que viola el ordenamiento jurídico; se excluye por causas de justificación.
-- *Causas de justificación:* Normas permisivas autónomas que excluyen la antijuridicidad de una conducta típica; incluyen estado de necesidad, legítima defensa y consentimiento del titular del bien.
-- *Estado de necesidad justificante:* Causa de justificación que concurre cuando una acción lesiona un bien jurídico para salvar otro bien de mayor valor en situación de peligro actual e inevitable.
-- *Legítima defensa:* Derecho a repeler una agresión actual e ilícita mediante una acción defensiva que no exceda lo necesario ni sea manifestamente desproporcionada.
-- *Culpabilidad:* Reprochabilidad personal del sujeto imputable y consciente del injusto; se gradúa según libertad de voluntad y capacidad del sujeto de motivarse por la norma.
-- *Imputabilidad:* Capacidad del sujeto para ser responsable penalmente; requiere madurez mental, salud psíquica y conciencia de la ilicitud en el momento del hecho.
-- *Tentativa:* Ejecución inacabada de un delito doloso de comisión con decisión consumada y disposición inmediata; es punible según la ley salvo desistimiento voluntario.
-- *Autoría mediata:* Forma de autoría en la que el sujeto domina la voluntad del ejecutor inmediato, utilizándolo como instrumento para realizar el tipo.
-- *Coautoría:* Autoría conjunta de varios sujetos que comparten dominio sobre la realización del tipo penal mediante acción coordinada.
-- *Instigación:* Forma de participación en la que el instigador determina a otro a ejecutar un delito; es accesoria a la autoría del ejecutor.
-- *Complicidad:* Forma de participación en la que el cómplice auxilia al autor en la comisión del delito; requiere conocimiento y voluntad de ayuda.
-- *Desistimiento:* Renuncia voluntaria del autor a consumar la tentativa; exime de pena pero solo si es efectiva (se evita el resultado delictivo).
+- *Acción:* Comportamiento socialmente relevante dominado o dominable por la voluntad humana.
+- *Tipo de injusto:* Descripción de la materia de prohibición; indicia la antijuridicidad.
+- *Imputación objetiva:* El resultado se imputa si el autor creó un peligro jurídicamente desaprobado que se realizó en él.
+- *Comportamiento alternativo conforme a derecho:* Si el resultado se habría producido igual con la conducta correcta, falta la relación de contrariedad al deber.
+- *Dolo:* Saber y querer la realización del tipo al momento de la acción.
+- *Dolo eventual:* Representarse el peligro concreto, tomarlo en serio y conformarse con él.
+- *Valoración paralela en la esfera del lego:* Para el dolo sobre elementos normativos basta captar su contenido jurídico-social.
+- *Aberratio ictus:* El golpe se desvía: tentativa contra el objeto buscado e imprudencia contra el alcanzado.
+- *Defensa exigida:* Límite ético-social de la legítima defensa, con la teoría de los tres niveles.
+- *Acuerdo:* Conformidad que excluye el tipo cuando este describe una conducta contra la voluntad del afectado.
+- *Consentimiento presunto:* Justificación por juicio de probabilidad sobre la voluntad real del titular.
+- *Culpabilidad:* Reprochabilidad del hecho concreto al autor.
+- *Actio libera in causa:* Responsabilidad del que se pone en inimputabilidad con doble dolo; Wessels la funda en el modelo del tipo.
+- *Afectos asténicos:* Confusión, miedo o terror; exculpan el exceso en la legítima defensa.
+- *Teoría de la culpabilidad:* La conciencia del injusto es elemento de la culpabilidad separado del dolo.
+- *Error sobre el tipo permisivo:* Suponer los hechos de una causa de justificación reconocida.
+- *Error de permisión:* Error sobre la existencia o los límites jurídicos de una justificación; se trata como error de prohibición.
+- *Dominio del hecho:* Tener en las manos, con dolo, el curso del hecho típico; criterio de autoría.
+- *Dominio por aparatos organizados de poder:* Autoría mediata del que da órdenes en un aparato jerárquico apartado del derecho con ejecutores intercambiables.
+- *Accesoriedad limitada:* La participación requiere un hecho principal doloso y antijurídico, no culpable.
+- *Agente provocador:* Instiga sin querer el agotamiento material del hecho; es impune.
+- *Disposición inmediata:* Conducta que, según el plan, desemboca sin otro acto intermedio esencial en la acción típica.
+- *Solución global:* En la coautoría la tentativa empieza para todos cuando uno se dispone inmediatamente.
+- *Tentativa fracasada:* El autor cree que ya no puede consumar con los medios disponibles; excluye el desistimiento.
+- *Horizonte del desistimiento corregido:* Tentativa inacabada o acabada según la representación del autor tras el último acto.
+- *Delito putativo:* Error de prohibición al revés; impune.
+- *Principio de confianza:* Quien se comporta correctamente puede confiar en que los demás también lo harán.
+- *Posición de garante:* Deber jurídico especial de evitar el resultado: de protección o de control de una fuente de peligro.
+- *Colisión de deberes:* Varios deberes de actuar incompatibles; justifica cumplir el superior o uno de igual rango.
+- *Concurso ideal:* Una acción infringe varias leyes o la misma varias veces; absorción limitada.
+- *Hecho posterior copenado:* Aprovechamiento de lo obtenido que no agranda el daño ni ataca otro bien jurídico.
 
 **Hilgendorf y Valerius (Eric Hilgendorf / Brian Valerius)**
 

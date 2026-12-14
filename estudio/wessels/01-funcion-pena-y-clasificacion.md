@@ -1,4 +1,4 @@
-<!-- Fuentes: doctrina/wessels/wessels-el-delito-y-su-estructura.txt (Wessels / Beulke / Satzger, "Derecho Penal. Parte General. El delito y su estructura", trad. Raúl Pariona Arana de la 46.ª ed. alemana, Instituto Pacífico, 2018), § 1 "Función y conceptos fundamentales del derecho penal. La clasificación de los delitos", números marginales 1 a 59; páginas 54 a 77 del pdf (el .txt marca las páginas del pdf, no las del libro). El .txt del repo termina en la página 131 del pdf (§ 5): ver doctrina/wessels/_PENDIENTE.md. -->
+<!-- Fuentes: doctrina/wessels/wessels-el-delito-y-su-estructura.txt (Wessels / Beulke / Satzger, "Derecho Penal. Parte General. El delito y su estructura", trad. Raúl Pariona Arana de la 46.ª ed. alemana, Instituto Pacífico, 2018), § 1 "Función y conceptos fundamentales del derecho penal. La clasificación de los delitos", números marginales 1 a 59; páginas 54 a 77 del pdf (el .txt marca las páginas del pdf, no las del libro). -->
 
 # Wessels, episodio 1. Función del derecho penal, fin de la pena y clasificación de los delitos
 

@@ -113,8 +113,9 @@ Libro completo: pp. 1-137 de la extracción de Drive y pp. 138-357 por OCR local
 
 ## Wessels / Beulke / Satzger — *Derecho Penal. Parte General. El delito y su estructura* (`estudio/wessels/`)
 
-Incompleta: el `.txt` termina en la p. 131 del pdf, a mitad del § 5. Ver `doctrina/wessels/_PENDIENTE.md`
-(el PDF de Drive pesa 32 MB y es privado). Resumen: `RESUMEN_WESSELS.pdf`.
+Libro completo (§§ 1-20). Texto extraído el 13-dic-2026 del PDF entero. Resumen: `RESUMEN_WESSELS.pdf`.
+No tienen episodio el § 2 III-V (vigencia espacial, derecho internacional y europeo), el § 12 (otras
+causas de justificación) ni el § 15 (condiciones de punibilidad).
 
 | Nº | Tema | Páginas del pdf |
 |----|------|-----------------|
@@ -122,10 +123,25 @@ Incompleta: el `.txt` termina en la p. 131 del pdf, a mitad del § 5. Ver `doctr
 | 02 | Legalidad, analogía e interpretación | 78-90 |
 | 03 | La acción | 110-121 |
 | 04 | Los tipos penales y la teoría del tipo | 122-131 |
+| 05 | Elementos del tipo y causalidad | 131-157 |
+| 06 | Imputación objetiva (1): creación del riesgo | 157-178 |
+| 07 | Imputación objetiva (2): realización del riesgo | 172-185 |
+| 08 | El dolo | 186-207 |
+| 09 | El error de tipo | 207-219 |
+| 10 | Antijuridicidad y legítima defensa | 220-241, 262-290 |
+| 11 | Estado de necesidad y consentimiento | 242-261, 291-316 |
+| 12 | Culpabilidad y causas de exculpación | 324-375 |
+| 13 | Teoría del error y error de prohibición | 380-405 |
+| 14 | La autoría | 411-440 |
+| 15 | La participación: instigación y complicidad | 439-467 |
+| 16 | La tentativa | 467-489 |
+| 17 | El desistimiento | 489-516 |
+| 18 | El delito imprudente | 516-543 |
+| 19 | El delito de omisión | 544-588 |
+| 20 | Los concursos | 588-613 |
 
 ## Próximas series
 Otto: misma mecánica, con los temas según el índice del libro.
-Wessels: seguir desde el episodio 05 cuando esté el texto completo.
 Jakobs: completar con la Parte II del tratado cuando aparezca.
 Antes de armar una serie, verificar que el `.txt` del autor esté completo (el de Roxin estaba cortado
 en la página ~120 y el de Frister en la 163; los dos se completaron desde el PDF de Drive; el de

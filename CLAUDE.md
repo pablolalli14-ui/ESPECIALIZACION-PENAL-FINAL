@@ -174,10 +174,11 @@ se apoyaba en el índice para los §§ 6-15. El 12-dic-2026 se completó el text
 `estudio/hilgendorf/`. Sus entradas en `_COMPARATIVA_teoria_del_delito.json` y
 `_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
 
-Wessels: el `.txt` termina en la p. 131 del pdf (mitad del § 5). La síntesis vale para los §§ 1-5; el
-resto de `estructura_delito` es doctrina general sin fuente (ver `fuente_y_calidad`). El PDF completo
-está en Drive (32 MB, privado): falta que Pablo lo parta en pedazos de menos de 10 MB, lo convierta a
-Google Doc o lo comparta por enlace (`doctrina/wessels/_PENDIENTE.md`). Serie: episodios 01-04.
+Wessels: el `.txt` viejo terminaba en la p. 131 del pdf (mitad del § 5). El 13-dic-2026 se sacó el texto
+completo (626 pp., texto nativo, sin OCR) de una copia temporal del PDF en Drive compartida por enlace, que
+después se mandó a la papelera; página del libro = pdf − 55. La síntesis se rehízo con el libro entero
+(§§ 1-20). Serie de 20 episodios en `estudio/wessels/`. Sus entradas en `_COMPARATIVA_teoria_del_delito.json`
+y `_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
 
 Libros escaneados en general: si el PDF de Drive pesa más de 10 MB y no está compartido
 por enlace, pedir al usuario los pedazos de menos de 10 MB (así se hizo con Frister);
