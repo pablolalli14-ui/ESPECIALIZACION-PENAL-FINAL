@@ -1,4 +1,4 @@
-<!-- Fuentes: doctrina/wessels/wessels-el-delito-y-su-estructura.txt (Wessels / Beulke / Satzger, "Derecho Penal. Parte General. El delito y su estructura", trad. Pariona Arana, Instituto Pacífico, 2018), § 4 "La creación de tipos penales y de grupos de delitos en la ley", números marginales 153 a 170, y § 5 "La teoría del tipo", números marginales 171 a 180; páginas 122 a 131 del pdf. El .txt se corta a mitad del número marginal 180 (teoría de los elementos negativos del tipo): lo que sigue del § 5 no está en la fuente. -->
+<!-- Fuentes: doctrina/wessels/wessels-el-delito-y-su-estructura.txt (Wessels / Beulke / Satzger, "Derecho Penal. Parte General. El delito y su estructura", trad. Pariona Arana, Instituto Pacífico, 2018), § 4 "La creación de tipos penales y de grupos de delitos en la ley", números marginales 153 a 170, y § 5 "La teoría del tipo", números marginales 171 a 180; páginas 122 a 131 del pdf. -->
 
 # Wessels, episodio 4. Los tipos penales y la teoría del tipo
 
@@ -7,8 +7,6 @@ Hoy vemos cómo arman Wessels, Beulke y Satzger los tipos penales: tipo básico,
 ## Dónde estamos
 
 Con este tema empieza la Parte Segunda del libro, la de los delitos de comisión dolosa. Ya tenemos la acción como cuestión previa. Ahora entramos al primer escalón del filtro: el tipo. Antes de ver tipo objetivo y subjetivo, los autores explican cómo se construyen los tipos y qué función cumplen.
-
-Un aviso. El texto que tenemos del libro se corta en medio de este tema. Por eso el episodio llega hasta el tipo de injusto global y la teoría de los elementos negativos del tipo, y no sigue más allá.
 
 ## Cómo se crea un tipo
 
@@ -58,7 +56,7 @@ El tipo en sentido restringido, o tipo de injusto, describe solo los elementos q
 
 El tipo de injusto global es un concepto de una opinión minoritaria. Es más amplio que el tipo de injusto y más estrecho que el tipo en sentido amplio. Contiene todo lo que funda y lo que excluye el injusto. En el homicidio, por ejemplo, abarcaría matar a otro y también la ausencia de los requisitos de la legítima defensa.
 
-Ese concepto se apoya en la teoría de los elementos negativos del tipo. Según ella, tipicidad y antijuridicidad se funden en una sola categoría, y el delito queda en dos escalones: tipo de injusto global y culpabilidad. Las causas de justificación serían elementos negativos del tipo. La norma no diría "no matarás", sino "no matarás dolosamente, salvo en legítima defensa". Wessels presenta esta teoría como minoritaria. Hasta acá llega el texto disponible.
+Ese concepto se apoya en la teoría de los elementos negativos del tipo. Según ella, tipicidad y antijuridicidad se funden en una sola categoría, y el delito queda en dos escalones: tipo de injusto global y culpabilidad. Las causas de justificación serían elementos negativos del tipo. La norma no diría "no matarás", sino "no matarás dolosamente, salvo en legítima defensa". Wessels presenta esta teoría como minoritaria. Por qué la rechaza lo vemos al empezar el próximo episodio.
 
 ## Cómo usarlo en el caso final
 
@@ -92,4 +90,4 @@ Pregunta tres. ¿Qué es el tipo en sentido amplio y para qué sirve?
 
 Respuesta. Es el conjunto de todos los requisitos de la punibilidad, y sirve para la función de garantía: ninguno puede crearse o ampliarse por analogía o costumbre en perjuicio del autor.
 
-Fin del episodio 4. La serie de Wessels sigue cuando esté el texto completo del libro, con el tipo objetivo y la causalidad.
+Fin del episodio 4. En el próximo: los elementos del tipo y la causalidad.
