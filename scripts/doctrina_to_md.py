@@ -112,11 +112,18 @@ def render_comparativa(d):
     L.append("*Material de referencia rápida para estudiar y para elegir la línea. "
              "NO se copia al trabajo final, que exige una sola línea doctrinal.*")
     L.append("")
+    if d.get("revisado") or d.get("nota_revision"):
+        L.append(f"> **Revisión ({d.get('revisado', 's/f')}):** {d.get('nota_revision', '')}")
+        L.append("")
     if d.get("autores"):
         L.append("Autores comparados: " + ", ".join(d["autores"]) + ".")
         L.append("")
+        for slug, a in d["autores"].items():
+            if isinstance(a, dict) and a.get("cobertura"):
+                L.append(f"- **{slug.capitalize()}** — fuente en el repo: {a['cobertura']}")
+        L.append("")
     for et in d.get("etapas", []):
-        L.append(f"## {et.get('etapa','').capitalize()}")
+        L.append(f"## {ETAPAS_LABEL.get(et.get('etapa',''), et.get('etapa','').capitalize())}")
         L.append("")
         autores = et.get("autores") or {}
         for autor, postura in autores.items():

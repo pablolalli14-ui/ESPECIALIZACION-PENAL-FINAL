@@ -1,5 +1,7 @@
 {
   "generado": "2026-07-02",
+  "revisado": "2026-12-14",
+  "nota_revision": "Revisado el 14-dic-2026 contra las síntesis nuevas de Frister, Jakobs, Hilgendorf y Wessels y el criterio de selección revisado. Cambian de autor: caso-12 (Otto → Frister, Otto sin fuente de tentativa) y caso-2021-1 (Jakobs → Hilgendorf, Jakobs sin fuente de autoría, desistimiento ni omisión). Se corrigieron justificaciones apoyadas en posturas viejas: caso-07 (prohibición de regreso mal aplicada), caso-09 (postura atribuida a Jakobs sin fuente), caso-ricardo-jacinto (cita de Frister que no está en su texto) y caso-sentenciado-muerte (Frister también admite la figura). Se agregaron advertencias en caso-04, caso-08 y caso-bgh-cinturon. Cada entrada tocada tiene el campo revision_2026_12_14.",
   "proposito": "Recomendación de autor por caso del banco, aplicando doctrina/_CRITERIO_SELECCION_AUTOR.json al instituto dogmático concreto de cada caso (no es una lectura mecánica de la tabla: en varios casos el instituto puntual justifica apartarse del default general de la etapa). Es un punto de partida para elegir la línea del trabajo final, no una obligación — el usuario puede pedir otro autor en cualquier momento.",
   "recomendaciones": [
     {
@@ -18,7 +20,8 @@
       "caso_id": "caso-04",
       "problema_dogmatico": "Muerte de un tercero interpuesto entre el autor y la víctima buscada: ¿aberratio ictus, error in persona o interrupción del nexo?",
       "autor": "roxin",
-      "justificacion": "Su esquema de imputación objetiva (riesgo no permitido + realización del riesgo + fin de protección) separa mejor la tentativa contra el gobernador del resultado sobre el servidor. Es además el autor más citado en el modelo aprobado del banco para este caso."
+      "justificacion": "Su esquema de imputación objetiva (riesgo no permitido + realización del riesgo + fin de protección) separa mejor la tentativa contra el gobernador del resultado sobre el servidor. Es además el autor más citado en el modelo aprobado del banco para este caso. Si se prefiere otro autor, Wessels o Hilgendorf llegan a la misma solución (teoría de la concreción: tentativa sobre el gobernador e imprudencia sobre el servidor). No Frister: trata la aberratio ictus como el error in persona y da homicidio consumado.",
+      "revision_2026_12_14": "Se agregó la advertencia sobre Frister: la versión vieja de su síntesis no registraba que da consumación en la aberratio ictus."
     },
     {
       "caso_id": "caso-05",
@@ -36,19 +39,22 @@
       "caso_id": "caso-07",
       "problema_dogmatico": "Igual que el Caso VI, pero la muerte la causa un tercero (C) que actúa por error sobre una agresión inexistente.",
       "autor": "jakobs",
-      "justificacion": "El instituto decisivo es la interrupción del nexo por conducta de un tercero — es literalmente su concepto de 'prohibición de regreso'. Ningún otro autor lo desarrolla con esa precisión."
+      "justificacion": "Jakobs tiene, con fuente en el repo, las dos herramientas que decide el caso: su solución del dolus generalis (si el riesgo del primer acto no explica el resultado causado después, hay tentativa más, en su caso, imprudencia; si el segundo acto solo modifica ese riesgo, consumación) y su realización del riesgo frente a la conducta de terceros (los errores incidentales de un tercero no cortan la imputación; los gravemente irracionales sí). Con eso se analiza si la muerte por obra de C, que cree ser asaltado, se le imputa a A. Ojo: Jakobs da tentativa en el dolus generalis contra la doctrina dominante. Alternativa con fuente completa también para el error de C sobre la justificante: Wessels (el tercero que crea con plena responsabilidad un peligro nuevo corta la imputación; dolus generalis consumado si la desviación no es esencial).",
+      "revision_2026_12_14": "Corregida. La versión vieja decía que la interrupción del nexo por un tercero 'es literalmente su concepto de prohibición de regreso'. En la síntesis nueva, la prohibición de regreso es otra cosa (un aporte estereotipado e inocuo no se vuelve participación porque otro lo use para delinquir) y no encaja con el apuñalamiento de A. Se mantiene Jakobs por su solución del dolus generalis y su criterio sobre errores de terceros."
     },
     {
       "caso_id": "caso-08",
       "problema_dogmatico": "Necesidad racional del medio empleado en legítima defensa: ¿juicio ex ante o ex post?",
       "autor": "wessels",
-      "justificacion": "Trata las causas de justificación como normas permisivas autónomas con estructura operativa (situación + elemento subjetivo), acorde al 'juicio ex ante desde la posición del agredido'. Confirmado por evidencia empírica: dos modelos aprobados de este caso lo usan como base."
+      "justificacion": "Trata las causas de justificación como normas permisivas autónomas con estructura operativa (situación + elemento subjetivo), acorde al 'juicio ex ante desde la posición del agredido'. Confirmado por evidencia empírica: dos modelos aprobados de este caso lo usan como base. No usar Frister para este caso: juzga la situación justificante con los hechos reales (no ex ante) y trataría la creencia de A como error de tipo permisivo.",
+      "revision_2026_12_14": "Se agregó la advertencia sobre Frister, que surge de la síntesis nueva."
     },
     {
       "caso_id": "caso-09",
       "problema_dogmatico": "¿Afecta la celopatía la capacidad de culpabilidad del art. 34 inc. 1 CP?",
       "autor": "hilgendorf",
-      "justificacion": "Detalla mejor la reprochabilidad personal clásica (comprensión + capacidad de conducirse conforme a ella), el esquema más directo para imputabilidad, sin la reformulación normativista de Frister/Jakobs que complicaría un caso ya acotado por la consigna a dos artículos puntuales."
+      "justificacion": "Detalla con claridad la incapacidad de culpabilidad en dos pisos (biológico-psicológico y normativo: comprender lo ilícito o actuar conforme a esa comprensión) y la capacidad disminuida, el esquema más directo para un caso acotado por la consigna al art. 34 inc. 1 y al art. 80 inc. 1. Frister también sirve, pero relee la fórmula legal de comprensión y conducción con un criterio normativo propio que complica un caso tan acotado.",
+      "revision_2026_12_14": "Corregida: la versión vieja descartaba la 'reformulación normativista de Frister/Jakobs'; del tratado de Jakobs no hay fuente para culpabilidad en el repo, así que no corresponde atribuirle una postura."
     },
     {
       "caso_id": "caso-10",
@@ -65,14 +71,16 @@
     {
       "caso_id": "caso-12",
       "problema_dogmatico": "Tentativa supersticiosa: ¿hay siquiera relación causal entre los actos mágicos y la muerte?",
-      "autor": "otto",
-      "justificacion": "El modelo aprobado real de este caso usa a Otto de forma dominante, y el criterio de selección lo marca como recomendación específica para este instituto. Ahora hay síntesis disponible de Otto (con salvedad de ruido de OCR, más fuerte en imputación objetiva que en tentativa)."
+      "autor": "frister",
+      "justificacion": "Frister da la razón más precisa de la impunidad de la tentativa supersticiosa: los delitos de resultado prohíben causar el resultado por vía natural. Además funda la punición de la tentativa en la decisión antijurídica (por eso la inidónea es punible y la supersticiosa no) y exige para la causalidad una regla general de experiencia, que es lo que falta entre los alfileres y el infarto. El modelo aprobado del caso usó a Otto y resolvió por ausencia de ley causal: sirve como referencia de estructura y razonamiento, pero Otto no tiene síntesis confiable de tentativa en el repo.",
+      "revision_2026_12_14": "Antes: otto. Corregida. Otto no tiene fuente confiable de tentativa (doctrina/otto/_PENDIENTE.md) y la regla nueva del criterio es no recomendar un autor para un estamento sin fuente. Si Pablo quiere seguir a Otto como el modelo, la parte de tentativa hay que sacarla del libro o del propio modelo."
     },
     {
       "caso_id": "caso-2021-1",
       "problema_dogmatico": "Responsabilidad de cada hijo, aporte de Josef, e imputación del resultado entre cáncer/quemaduras/suspensión de tratamiento.",
-      "autor": "jakobs",
-      "justificacion": "Caso de múltiples intervinientes con roles distintos (garante, aporte 'neutral', desistimiento); su marco de roles/competencia y prohibición de regreso ordena mejor responsabilidades diferenciadas en un solo sistema coherente."
+      "autor": "hilgendorf",
+      "justificacion": "Caso de varios intervinientes y varios sucesos que necesita, en un solo autor, autoría y participación, desistimiento, acciones neutrales y omisión. Hilgendorf los trata todos con fuente en el repo: dominio del hecho y coautoría (los hijos); desistimiento con varios intervinientes, donde cada uno debe impedir la consumación o esforzarse seriamente (Anton y Christian); acciones neutrales restringidas cuando hay conocimiento seguro del plan (Josef sabía para qué era el aserrín); y la desconexión del tratamiento por el médico como omisión justificable por consentimiento presunto (Dr. Dorn). Alternativa: Frister, que trata expresamente la desconexión de aparatos y la eutanasia pasiva, pero usa un criterio propio de coautoría y no considera impunes las acciones cotidianas por neutrales.",
+      "revision_2026_12_14": "Antes: jakobs. Corregida. La versión vieja recomendaba Jakobs por su marco de roles y la prohibición de regreso, pero del tratado de Jakobs no hay fuente en el repo para autoría y participación, desistimiento, omisión ni consentimiento (Parte II)."
     },
     {
       "caso_id": "caso-2021-8",
@@ -84,7 +92,8 @@
       "caso_id": "caso-bgh-cinturon",
       "problema_dogmatico": "Dolo eventual vs. culpa consciente en el Lederriemenfall.",
       "autor": "frister",
-      "justificacion": "Coincide con el instituto específico marcado en el criterio: su rechazo del elemento volitivo adicional da el criterio de deslinde más nítido entre dolo eventual y culpa consciente."
+      "justificacion": "Coincide con el instituto específico marcado en el criterio: su rechazo del elemento volitivo adicional da el criterio de deslinde más nítido entre dolo eventual y culpa consciente. Si se prefiere seguir la teoría del consentimiento o aprobación que aplicó el BGH, Wessels o Hilgendorf.",
+      "revision_2026_12_14": "Sin cambio de autor; se agregó la alternativa volitiva. La postura de Frister se confirmó con la síntesis nueva (teoría de la posibilidad, sin elemento volitivo autónomo)."
     },
     {
       "caso_id": "caso-ld-terceros",
@@ -96,13 +105,15 @@
       "caso_id": "caso-ricardo-jacinto",
       "problema_dogmatico": "Ricardo empuja a Jacinto para matarlo ahogado creyendo que no sabía nadar (mentira de la víctima); Jacinto muere ahogado, pero por quedar inconsciente tras golpearse la cabeza, no por incapacidad real de nadar. ¿Desviación esencial (excluye dolo, deja tentativa) o no esencial (mantiene homicidio doloso consumado)?",
       "autor": "roxin",
-      "justificacion": "Roxin es el autor con mejor trayectoria empírica en este banco para toda la familia de casos de desviación del curso causal (Casos IV, V y VI ya resueltos con su esquema), y tiene un desarrollo monográfico específico sobre 'desviación del curso causal y dolus generalis' citado en los propios modelos aprobados. Su fin de protección de la norma permite distinguir con precisión que acá el riesgo que se realizó (golpe + ahogamiento por inconsciencia) está dentro del mismo riesgo típico creado por el empujón violento cerca del agua, a diferencia de un curso causal exótico e imprevisible. Alternativa igual de sólida: Frister, que tiene una regla textual casi calcada de este supuesto ('desviaciones del curso causal no excluyen dolo si el resultado se produce en el bien jurídico abarcado por el dolo')."
+      "justificacion": "Roxin es el autor con mejor trayectoria empírica en este banco para toda la familia de casos de desviación del curso causal (Casos IV, V y VI ya resueltos con su esquema), y tiene un desarrollo monográfico específico sobre 'desviación del curso causal y dolus generalis' citado en los propios modelos aprobados. Su fin de protección de la norma permite distinguir con precisión que acá el riesgo que se realizó (golpe + ahogamiento por inconsciencia) está dentro del mismo riesgo típico creado por el empujón violento cerca del agua, a diferencia de un curso causal exótico e imprevisible. Alternativas con fuente completa que llegan también a homicidio doloso consumado: Wessels (desviación no esencial si queda dentro de lo previsible según la experiencia) y Frister (el dolo no tiene que abarcar el curso causal concreto; se aplican los criterios de la imputación objetiva sobre la representación del autor).",
+      "revision_2026_12_14": "Corregida la cita de Frister: la frase entre comillas de la versión vieja no aparece en el .txt de Frister. Con la síntesis nueva, Frister traslada al dolo los criterios de la imputación objetiva. Se suma Wessels como alternativa."
     },
     {
       "caso_id": "caso-sentenciado-muerte",
       "problema_dogmatico": "El carcelero provoca deliberadamente un error in persona (habilita un intercambio de celdas) para que los ejecutores maten a B creyendo matar a A: ¿es autor mediato (\"autor detrás del autor\") pese a que los ejecutores actuaron con plena responsabilidad? ¿Es A instigador del carcelero? ¿Puede excluirse la culpabilidad de ambos por inexigibilidad de otra conducta?",
       "autor": "roxin",
-      "justificacion": "El instituto central -la autoría mediata por \"autor detrás del autor\" fundada en el dominio de la voluntad mediante un error deliberadamente provocado- es un desarrollo propio y distintivo de Roxin (su obra de referencia es justamente 'Autoría y dominio del hecho en derecho penal'), sin equivalente igual de preciso en los otros 5 autores disponibles. Es además, por lejos, el autor dominante en el modelo aprobado de este caso."
+      "justificacion": "El instituto central -la autoría mediata por \"autor detrás del autor\" fundada en el dominio de la voluntad mediante un error deliberadamente provocado- es un desarrollo propio y distintivo de Roxin (su obra de referencia es justamente 'Autoría y dominio del hecho en derecho penal'). Frister llega a una solución parecida por otra vía (rechaza el 'principio de responsabilidad' y admite autoría mediata del que se aprovecha de un error sobre la persona del ejecutor); Wessels e Hilgendorf, en cambio, por regla niegan el autor detrás del autor fuera de los aparatos de poder. Es además, por lejos, el autor dominante en el modelo aprobado de este caso.",
+      "revision_2026_12_14": "Corregido: la versión vieja decía que ningún otro autor del set desarrollaba la figura; la síntesis nueva de Frister la admite por otra vía."
     }
   ]
 }

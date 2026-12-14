@@ -65,7 +65,9 @@ usaron los trabajos-modelo aprobados del banco para casos con institutos similar
    evidencia); si no hay, mapeá cada instituto a su etapa general en `por_etapa`
    (acción, tipicidad objetiva, imputación objetiva, tipo subjetivo/dolo, error de
    tipo, antijuridicidad, culpabilidad, error de prohibición, tentativa, autoría y
-   participación).
+   participación, omisión). Antes de recomendar, mirá `sin_fuente_en_repo`: no
+   recomiendes un autor para un estamento sin fuente (Jakobs fuera de la Parte I del
+   tratado; Otto en tentativa y autoría).
 2. Si varios institutos del caso apuntan al mismo autor, ese es el recomendado. Si
    hay dispersión, priorizá el que tenga `evidencia_empirica` (un modelo aprobado real)
    por sobre el que solo tiene justificación teórica.
@@ -78,9 +80,10 @@ usaron los trabajos-modelo aprobados del banco para casos con institutos similar
    `doctrina/<autor>/<archivo>_synthesis.json` (primera fuente, barata en tokens). Usá
    su bloque `estructura_delito` y `posturas_debates` para fundamentar cada estamento
    del análisis, y citá la obra en nota al pie.
-5. Si el autor recomendado es Otto y todavía no tiene síntesis (ver
-   `doctrina/otto/_PENDIENTE.md`), avisá al usuario y ofrecé una alternativa
-   (`_CRITERIO_SELECCION_AUTOR.json` sugiere cuál) o esperar a que se genere la síntesis.
+5. Si el usuario elige un autor que no tiene fuente en el repo para el instituto
+   central (Jakobs en culpabilidad, error de prohibición, tentativa, autoría u omisión;
+   Otto en tentativa o autoría), avisale y ofrecé la alternativa que sugiere
+   `_CRITERIO_SELECCION_AUTOR.json`.
 
 Si necesitás contrastar posturas más allá del criterio ya armado, consultá
 `doctrina/_COMPARATIVA_teoria_del_delito.json` — pero recordá: la comparativa y el

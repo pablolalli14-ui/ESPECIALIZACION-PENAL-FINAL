@@ -1,84 +1,191 @@
 {
   "generado": "2026-07-02",
+  "revisado": "2026-12-14",
+  "nota_revision": "Revisado el 14-dic-2026 con la comparativa nueva (síntesis de Frister, Jakobs, Hilgendorf y Wessels rehechas sobre el texto completo, 10 al 13-dic-2026). Cambios de default: error de tipo pasa de Frister a Wessels (Frister da consumación en la aberratio ictus, contra la solución dominante que siguió el modelo del caso IV); tentativa pasa de Roxin a Wessels (fuente completa en el repo, incluido el desistimiento con varios intervinientes); autoría y participación pasa de Jakobs a Wessels (del tratado de Jakobs no hay fuente para autoría); se agrega la etapa omisión (Wessels). Tentativa supersticiosa pasa de Otto a Frister (Otto no tiene síntesis confiable de tentativa). Se agregan institutos específicos (aberratio ictus, dolus generalis, legítima defensa ex ante, exceso, error sobre presupuestos de una justificante, autopuesta en peligro y salvador, nexo de evitación, injerencia, desconexión de aparatos). Regla nueva: no se recomienda un autor para un estamento sin fuente en el repo (ver 'sin_fuente_en_repo').",
   "proposito": "Recomendación (no obligatoria) de qué autor conviene usar como línea única según el/los institutos dogmáticos centrales del caso. Combina (a) qué autor tiene la exposición más distintiva/citable de ese estamento según doctrina/_COMPARATIVA_teoria_del_delito.json, y (b) evidencia empírica: qué autor usaron los trabajos-modelo aprobados del banco para casos con institutos similares. Es un default razonado, no una regla rígida: el usuario puede pedir otro autor y el asistente debe respetarlo.",
-  "como_usar": "1) Tomar institutos_dogmaticos del caso. 2) Mapear cada instituto a su 'etapa' en estructura_delito (tabla de abajo) o buscar coincidencia directa en 'institutos_especificos'. 3) Si varios institutos del caso apuntan al mismo autor, ese es el recomendado. 4) Si hay empate o dispersión, preferir el autor con evidencia_empirica sobre el de solo justificación teórica. 5) Siempre mostrar al usuario la recomendación y el porqué antes de redactar; dejar que confirme o elija otro.",
+  "como_usar": "1) Tomar institutos_dogmaticos del caso. 2) Mapear cada instituto a su 'etapa' en estructura_delito (tabla de abajo) o buscar coincidencia directa en 'institutos_especificos'. 3) Si varios institutos del caso apuntan al mismo autor, ese es el recomendado. 4) Si hay empate o dispersión, preferir el autor con evidencia_empirica sobre el de solo justificación teórica. 5) Siempre mostrar al usuario la recomendación y el porqué antes de redactar; dejar que confirme o elija otro. 6) Antes de recomendar, verificar 'sin_fuente_en_repo': si el instituto central cae en un estamento sin fuente para ese autor, no se lo recomienda.",
+  "sin_fuente_en_repo": {
+    "jakobs": [
+      "culpabilidad",
+      "error_de_prohibicion",
+      "tentativa",
+      "autoria_participacion (salvo la prohibición de regreso, que está en el libro de imputación objetiva)",
+      "omision",
+      "consentimiento"
+    ],
+    "otto": [
+      "tentativa",
+      "autoria_participacion"
+    ],
+    "roxin": [
+      "omision (la síntesis del repo no tiene esta etapa)"
+    ],
+    "nota": "Roxin está completo en lo que trata, pero su síntesis es corta: para un estamento concreto conviene ir al .txt (doctrina/roxin/claus-roxin-teoria-delito.txt)."
+  },
   "por_etapa": {
     "accion": {
       "autor_recomendado": "roxin",
-      "justificacion": "Concepto personal de acción (manifestación de la personalidad) es el más citado como marco general; punto de partida habitual antes de entrar en el problema específico del caso.",
+      "justificacion": "Concepto personal de acción (manifestación de la personalidad), el marco general más citado; rara vez es el instituto central. Si el caso discute reflejos, automatismos o vis compulsiva, Frister o Wessels tienen el desarrollo más detallado (los dos consideran acción a los automatismos).",
       "evidencia_empirica": []
     },
     "tipicidad_objetiva": {
       "autor_recomendado": "roxin",
-      "justificacion": "Formulación clásica de imputación objetiva (riesgo no permitido + realización del riesgo + fin de protección de la norma), la más citada y clara para explicar el nexo entre conducta y resultado.",
-      "evidencia_empirica": ["caso-04 (Roxin, 5 citas)", "caso-05 (Roxin + Frister)", "caso-06 (Roxin, 10 citas)"]
+      "justificacion": "Formulación clásica de imputación objetiva (riesgo no permitido + realización del riesgo + fin de protección de la norma), la más usada en los modelos aprobados del banco para explicar el nexo entre conducta y resultado.",
+      "evidencia_empirica": [
+        "caso-04 (Roxin, 5 citas)",
+        "caso-05 (Roxin + Frister)",
+        "caso-06 (Roxin, 10 citas)"
+      ]
     },
     "imputacion_objetiva": {
       "autor_recomendado": "roxin",
-      "justificacion": "Mismo criterio que tipicidad objetiva: Roxin es la referencia estándar para desviación del curso causal, riesgo permitido y fin de protección de la norma.",
-      "evidencia_empirica": ["caso-04", "caso-05", "caso-06", "caso-12 (imputación objetiva secundaria, con Otto como línea principal por la tentativa)"]
+      "justificacion": "Sigue siendo el default por la evidencia empírica: es la referencia de los modelos para desviación del curso causal y fin de protección de la norma. Su síntesis en el repo es corta. Cuando el instituto central es otro, hay autores con desarrollo más preciso y fuente completa: roles, competencia de la víctima, prohibición de regreso y nexo de evitación → Jakobs; autopuesta en peligro, salvador y principio de confianza → Frister o Wessels. Ojo: Frister rechaza la prohibición de regreso, y Frister, Jakobs, Wessels e Hilgendorf rechazan el incremento del riesgo.",
+      "evidencia_empirica": [
+        "caso-04",
+        "caso-05",
+        "caso-06",
+        "caso-12 (imputación objetiva secundaria, con Otto como línea principal)",
+        "caso-influencer-vegano (trabajo propio aprobado: Jakobs para el nexo de evitación, contrastado con Roxin)"
+      ]
     },
     "tipicidad_subjetiva_dolo": {
       "autor_recomendado": "frister",
-      "justificacion": "Posición distintiva y bien perfilada para dolo eventual vs. imprudencia consciente (representación sin exigir elemento volitivo adicional); útil cuando el caso discute el límite entre dolo eventual y culpa consciente.",
-      "evidencia_empirica": ["caso-05 (Frister, 4 citas)"]
+      "justificacion": "Postura distintiva y desarrollada: dolo como decisión consciente, teoría de la posibilidad para el dolo eventual (la confianza irracional excluye la representación, sin elemento volitivo autónomo) y la intensidad del riesgo como dato de prueba. Da un criterio objetivo para separar dolo eventual de imprudencia consciente. Si el trabajo quiere seguir la teoría del consentimiento o aprobación (la que usa la jurisprudencia alemana), Wessels o Hilgendorf; Jakobs da una versión cognitiva más extrema (basta juzgar no improbable el resultado).",
+      "evidencia_empirica": [
+        "caso-05 (Frister, 4 citas)"
+      ]
     },
     "error_de_tipo": {
-      "autor_recomendado": "frister",
-      "justificacion": "Trata con detalle aberratio ictus y error in persona según similitud del bien jurídico afectado, lo que da una regla operativa clara para aplicar al caso.",
-      "evidencia_empirica": []
+      "autor_recomendado": "wessels",
+      "justificacion": "Cambio respecto de la versión vieja (Frister). Wessels trata en un mismo lugar (§ 7 IV) error in persona, aberratio ictus (tentativa más imprudencia), desviación esencial del curso causal y dolus generalis (consumado si la desviación no es esencial), con las mismas soluciones a las que llegaron los modelos aprobados de los casos IV y VI, y con fuente completa en el repo. Frister trata la aberratio ictus igual que el error in persona y da consumación, contra la opinión dominante: usarlo solo si se quiere esa solución. Jakobs da tentativa en el dolus generalis. Hilgendorf es una alternativa con las mismas soluciones que Wessels.",
+      "evidencia_empirica": [
+        "caso-04 (modelo con Roxin: aberratio ictus → tentativa + homicidio culposo, la solución de Wessels)",
+        "caso-06 (modelo con Roxin: dolus generalis → homicidio consumado, la solución de Wessels)"
+      ]
     },
     "antijuridicidad": {
       "autor_recomendado": "wessels",
-      "justificacion": "Expone las causas de justificación como normas permisivas autónomas con estructura muy operativa (situación justificante + elemento subjetivo); es la línea mejor evidenciada para legítima defensa y sus variantes (exceso, antijuridicidad putativa).",
-      "evidencia_empirica": ["caso-08 (Wessels, 6 y 5 citas en dos modelos distintos)"]
+      "justificacion": "Justificantes como normas permisivas con estructura operativa (situación justificante + elemento subjetivo), necesidad de la defensa juzgada ex ante, límites por la teoría de los tres niveles y exceso desarrollado. Es la línea mejor evidenciada para legítima defensa y sus variantes. No usar Frister si la tesis es el juicio ex ante: él juzga la situación con los hechos reales y manda el error al error de tipo permisivo. Para legítima defensa de terceros, Frister (instituto específico).",
+      "evidencia_empirica": [
+        "caso-08 (Wessels, 6 y 5 citas en dos modelos distintos)"
+      ]
     },
     "culpabilidad": {
       "autor_recomendado": "hilgendorf",
-      "justificacion": "Tratamiento clásico de reprochabilidad personal (imputabilidad + comprensión + capacidad de conducirse conforme a ella) con esquema didáctico claro, útil para imputabilidad y emoción violenta. Alternativa: Frister si el caso amerita una lectura más normativizada de la culpabilidad (auto-determinación social).",
+      "justificacion": "Esquema didáctico claro de imputabilidad (piso biológico-psicológico y piso normativo, capacidad disminuida) y de la diferencia entre causas de exclusión de la culpabilidad y de exculpación, útil para imputabilidad y emoción violenta. Si el caso tiene actio libera in causa, Wessels o Frister (modelo del tipo): Hilgendorf critica todos los modelos. Frister, si se quiere una lectura normativa de la capacidad (decidirse de manera suficientemente sensata). Jakobs no tiene fuente para esta etapa.",
       "evidencia_empirica": []
     },
     "error_de_prohibicion": {
       "autor_recomendado": "hilgendorf",
-      "justificacion": "Es el único de los 5 autores disponibles que desarrolla en detalle las cuatro teorías sobre error en los presupuestos fácticos de una justificante (clave en legítima defensa putativa).",
+      "justificacion": "Desarrolla con orden las teorías sobre el error en los presupuestos fácticos de una justificante (clave en la legítima defensa putativa) y sigue la teoría limitada que remite a las consecuencias jurídicas, con la prueba previa de si el autor estaría justificado si su representación fuera cierta. Ya no es el único que lo trata: Wessels sigue la misma variante y Frister la variante que excluye el ilícito doloso (sin participación posible en ese hecho). Jakobs no tiene fuente para esta etapa.",
       "evidencia_empirica": []
     },
     "tentativa": {
-      "autor_recomendado": "roxin",
-      "justificacion": "Teoría del 'peligro próximo' para el comienzo de ejecución es un criterio autónomo y citable; buen default para tentativa acabada/inacabada y desistimiento.",
+      "autor_recomendado": "wessels",
+      "justificacion": "Cambio respecto de la versión vieja (Roxin, cuya síntesis en el repo es de pocas líneas). Wessels tiene fuente completa: fundamento, decisión al hecho, disposición inmediata (fórmula mixta), tentativa inidónea, supersticiosa y putativa, y un desistimiento detallado (tentativa fracasada, horizonte corregido, fines extratípicos, varios intervinientes). Para tentativa inidónea o supersticiosa, Frister (instituto específico). Roxin sigue siendo opción si se quiere el criterio del peligro próximo. Jakobs y Otto no tienen fuente para esta etapa.",
       "evidencia_empirica": []
     },
     "autoria_participacion": {
-      "autor_recomendado": "jakobs",
-      "justificacion": "La 'prohibición de regreso' es su aporte distintivo para limitar la participación de quien facilita a un tercero autorresponsable; recomendado cuando el instituto central es intervención de terceros o aportes neutrales.",
+      "autor_recomendado": "wessels",
+      "justificacion": "Cambio respecto de la versión vieja (Jakobs, sin fuente en el repo para autoría). Wessels expone el dominio del hecho de la doctrina dominante con fuente completa: coautoría (incluido el jefe que no ejecuta), autoría mediata, participación accesoria, error in persona del ejecutor frente al instigador, acciones cotidianas y desistimiento con varios intervinientes. Para el autor detrás del autor, Roxin (instituto específico); para aportes neutrales por prohibición de regreso, Jakobs (libro de imputación objetiva). Frister tiene un criterio propio de coautoría distinto del dominio del hecho. Otto no tiene fuente para esta etapa.",
+      "evidencia_empirica": []
+    },
+    "omision": {
+      "autor_recomendado": "wessels",
+      "justificacion": "Etapa nueva. Wessels (§ 19) tiene el tratamiento completo: delimitación entre hacer y omitir, tipo de la omisión impropia, causalidad hipotética, garantes de protección y de control, injerencia (también por conducta previa dolosa) y colisión de deberes. Alternativa: Frister, con injerencia por causación contraria al deber y un tratamiento expreso de la desconexión de aparatos médicos. Jakobs no tiene fuente para esta etapa y la síntesis de Roxin no la trata.",
       "evidencia_empirica": []
     }
   },
   "institutos_especificos": {
     "tentativa supersticiosa / irreal": {
-      "autor_recomendado": "otto",
-      "justificacion": "El modelo aprobado del banco para este instituto exacto usó a Otto de forma dominante, y ahora hay síntesis disponible (doctrina/otto/harro-otto-derecho-penal_synthesis.json). Ojo: esa síntesis se hizo sobre un OCR con ruido considerable y no cubre bien tentativa/autoría-participación; para el instituto de imputación objetiva/adecuación social que sustenta la tentativa supersticiosa sí hay contenido confiable. Usar también el trabajo-modelo (casos/caso-12/resoluciones/sofia-woszezenczuk.txt) como referencia de razonamiento.",
-      "evidencia_empirica": ["caso-12 (Otto, 6 citas)"]
+      "autor_recomendado": "frister",
+      "justificacion": "Cambio respecto de la versión vieja (Otto). Otto no tiene síntesis confiable de tentativa (doctrina/otto/_PENDIENTE.md). Frister da la razón más precisa de la impunidad: los delitos de resultado prohíben causar el resultado por vía natural, y la tentativa inidónea (punible) se funda en la decisión antijurídica; además exige para la causalidad una regla general de experiencia, que es justamente lo que falta en los actos mágicos. El modelo aprobado del banco (caso-12) usó a Otto, apoyado en la falta de relación causal: sirve como referencia de razonamiento y estructura, pero para la parte de tentativa no hay fuente de Otto en el repo.",
+      "evidencia_empirica": [
+        "caso-12 (Otto, 6 citas; resuelve por ausencia de ley causal)"
+      ]
+    },
+    "tentativa inidónea": {
+      "autor_recomendado": "frister",
+      "justificacion": "Regla explícita: la tentativa inidónea es punible porque el fundamento es la decisión antijurídica del autor; se separa del delito putativo con las reglas del error de tipo y de subsunción (el autor como jurista penal perfecto).",
+      "evidencia_empirica": []
     },
     "legítima defensa de terceros (art. 34 inc. 7 cp)": {
       "autor_recomendado": "frister",
-      "justificacion": "El modelo aprobado para este instituto exacto usó a Frister de forma dominante (estructura cerrada de causas de justificación que incluye legítima defensa de terceros).",
-      "evidencia_empirica": ["caso-ld-terceros (Frister, 7 citas)"]
+      "justificacion": "El modelo aprobado para este instituto usó a Frister de forma dominante. Su texto trata el auxilio necesario según la voluntad real o presunta del agredido y, para la agresión todavía no inminente, el estado de necesidad defensivo como justificante autónoma.",
+      "evidencia_empirica": [
+        "caso-ld-terceros (Frister, 7 citas)"
+      ]
+    },
+    "legítima defensa: necesidad juzgada ex ante": {
+      "autor_recomendado": "wessels",
+      "justificacion": "Juzga la necesidad de la defensa ex ante, que es la tesis de los dos modelos aprobados del caso VIII. Hilgendorf también (ex ante desde un tercero objetivo y prudente). No usar Frister: juzga el tipo permisivo con la situación real y trata el error como error de tipo permisivo.",
+      "evidencia_empirica": [
+        "caso-08 (Wessels, dos modelos)"
+      ]
+    },
+    "exceso en la legítima defensa": {
+      "autor_recomendado": "wessels",
+      "justificacion": "Exceso por afectos asténicos, intensivo y extensivo posterior (no el anterior ni el putativo), dentro de un tratamiento de la legítima defensa ya validado en el banco. Hilgendorf solo lo admite en el intensivo; Frister lo explica como error de tipo permisivo inevitable regulado por la ley.",
+      "evidencia_empirica": []
+    },
+    "error sobre los presupuestos de una causa de justificación (legítima defensa putativa)": {
+      "autor_recomendado": "hilgendorf",
+      "justificacion": "Expone y descarta con orden las teorías en pugna y sigue la teoría limitada que remite a las consecuencias jurídicas. Wessels sigue la misma variante; Frister, la que hace caer el ilícito doloso.",
+      "evidencia_empirica": []
     },
     "dolo eventual vs. culpa consciente": {
       "autor_recomendado": "frister",
-      "justificacion": "Rechaza el elemento volitivo adicional y da un criterio de deslinde más nítido entre dolo eventual e imprudencia consciente que las fórmulas cognitivo-volitivas tradicionales.",
+      "justificacion": "Teoría de la posibilidad: sin elemento volitivo autónomo, la confianza irracional excluye la representación; la intensidad del riesgo decide la prueba. Da un criterio de deslinde más objetivo que la fórmula de la aprobación. Alternativa si se quiere la teoría del consentimiento o aprobación: Wessels o Hilgendorf.",
       "evidencia_empirica": []
+    },
+    "aberratio ictus": {
+      "autor_recomendado": "wessels",
+      "justificacion": "Teoría de la concreción: tentativa sobre el objeto buscado e imprudencia sobre el alcanzado, la solución del modelo aprobado del caso IV. Hilgendorf y Jakobs llegan a lo mismo. Frister da consumación (trata la aberratio como el error in persona).",
+      "evidencia_empirica": [
+        "caso-04 (modelo: tentativa + homicidio culposo)"
+      ]
+    },
+    "dolus generalis / desviación del curso causal": {
+      "autor_recomendado": "roxin",
+      "justificacion": "Es el autor de los modelos aprobados de esta familia de casos (IV, V y VI) y su fin de protección de la norma separa desviaciones esenciales y no esenciales. Alternativas con fuente completa que también dan homicidio consumado en el dolus generalis: Wessels (desviación no esencial anclada en la primera acción), Frister (problema de imputación objetiva) e Hilgendorf (solución de la consumación). Jakobs da tentativa más imprudencia si el riesgo del primer acto no explica el resultado: usarlo solo si se quiere esa solución.",
+      "evidencia_empirica": [
+        "caso-05 (Roxin + Frister)",
+        "caso-06 (Roxin, homicidio consumado)"
+      ]
+    },
+    "autopuesta en peligro de la víctima / daños del salvador": {
+      "autor_recomendado": "frister",
+      "justificacion": "Desarrolla la autopuesta en peligro autónoma y sus límites (víctima que no puede apreciar el riesgo) y dice expresamente que el salvador no se autopone en peligro de modo autónomo, así que su daño se imputa salvo osadías manifiestamente desproporcionadas. Wessels es una alternativa con criterio parecido. Jakobs lo resuelve como competencia de la víctima.",
+      "evidencia_empirica": []
+    },
+    "comportamiento alternativo conforme a derecho / nexo de evitación": {
+      "autor_recomendado": "jakobs",
+      "justificacion": "El trabajo propio aprobado del caso influencer vegano adoptó el nexo de evitación de Jakobs. Su realización del riesgo (el riesgo no permitido debe explicar el resultado de modo planificable; in dubio pro reo) tiene fuente en el libro de imputación objetiva. Frister, Wessels e Hilgendorf también rechazan el incremento del riesgo.",
+      "evidencia_empirica": [
+        "caso-influencer-vegano (Jakobs, trabajo propio aprobado)"
+      ]
     },
     "aportes neutrales / prohibición de regreso": {
       "autor_recomendado": "jakobs",
-      "justificacion": "Concepto originado y desarrollado específicamente por Jakobs.",
+      "justificacion": "Concepto desarrollado por Jakobs (un aporte estereotipado e inocuo no se vuelve participación porque otro lo use para delinquir), con fuente en el libro de imputación objetiva. Ojo: es un instituto de imputación objetiva, no sirve como teoría general de la autoría (del tratado de Jakobs no hay fuente para autoría). Frister rechaza la prohibición de regreso; Wessels e Hilgendorf resuelven las acciones neutrales por el conocimiento del plan.",
       "evidencia_empirica": []
     },
     "autor detrás del autor / autoría mediata por error deliberadamente provocado": {
       "autor_recomendado": "roxin",
-      "justificacion": "Es un desarrollo propio y distintivo de Roxin (obra de referencia: 'Autoría y dominio del hecho en derecho penal'): fundamenta la autoría mediata en la supradeterminación del hombre de atrás sobre el sentido concreto del resultado, incluso cuando el ejecutor directo actúa con plena responsabilidad. Ningún otro autor del set desarrolla esta figura con igual precisión.",
-      "evidencia_empirica": ["caso-sentenciado-muerte (Roxin, dominante en el modelo aprobado)"]
+      "justificacion": "Desarrollo propio de Roxin (el .txt del repo trata el 'autor detrás del autor'), y autor dominante en el modelo aprobado del caso. Corrección de la versión vieja: no es el único que lo admite. Frister rechaza el 'principio de responsabilidad' y admite autoría mediata del que se aprovecha de un error sobre la persona del ejecutor, aunque este responda. Wessels e Hilgendorf, en cambio, por regla niegan el autor detrás del autor fuera de los aparatos de poder (Wessels también por error de prohibición evitable).",
+      "evidencia_empirica": [
+        "caso-sentenciado-muerte (Roxin, dominante en el modelo aprobado)"
+      ]
+    },
+    "comisión por omisión / injerencia": {
+      "autor_recomendado": "frister",
+      "justificacion": "Garantes de control y de protección, injerencia por causación del peligro contraria al deber, y la regla de que si un actuar ya cumple el tipo la omisión queda por debajo. Wessels es alternativa con fuente completa (admite injerencia por conducta previa dolosa).",
+      "evidencia_empirica": []
+    },
+    "desconexión de aparatos / eutanasia pasiva": {
+      "autor_recomendado": "frister",
+      "justificacion": "Trata expresamente la desconexión del aparato como omisión y la justifica por consentimiento (eutanasia pasiva); seguir un tratamiento contra la voluntad del paciente es acción. Hilgendorf trata el mismo caso (desconexión por el médico tratante como omisión, justificable por consentimiento presunto).",
+      "evidencia_empirica": []
     }
   }
 }

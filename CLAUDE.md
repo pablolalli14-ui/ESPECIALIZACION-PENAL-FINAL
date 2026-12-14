@@ -121,7 +121,12 @@ delito y por instituto específico, qué autor conviene usar como línea única 
 combina la comparativa teórica con evidencia empírica (qué autor usaron los
 modelos aprobados para institutos similares). Es un default razonado, no una regla
 rígida: el skill lo consulta y **siempre se lo muestra al usuario para confirmar**
-antes de redactar.
+antes de redactar. Tiene un campo `sin_fuente_en_repo`: no se recomienda un autor para
+un estamento sin fuente (Jakobs fuera de la Parte I; Otto en tentativa y autoría).
+
+**Revisión del 14-dic-2026:** la comparativa, el criterio y `casos/_RECOMENDACIONES_AUTOR.json`
+se rehicieron con las síntesis nuevas de Frister, Jakobs, Hilgendorf y Wessels (cada archivo
+tiene `revisado` y `nota_revision`; las recomendaciones tocadas, `revision_2026_12_14`).
 
 `doctrina/GUIA_AUTORES_INSTITUTOS.md/.pdf` es el documento maestro de estudio,
 compuesto sin tokens nuevos (`scripts/guia_autores_institutos.py`) a partir de
@@ -142,7 +147,7 @@ empresarial* (InDret 2/2009) + resumen de la cátedra, material de la materia de
 objetiva que Pablo cursó en 2025 (ver `casos/caso-influencer-vegano/`); texto + síntesis corta.
 No es autor de línea.
 
-**Estado de fuentes:** los 6 autores de línea están sintetizados. Frister: el PDF es escaneo desde la p. 163; el texto de ahí en adelante se obtuvo por OCR local (Tesseract) sobre pedazos del PDF de menos de 10 MB bajados de Drive (el conector no baja archivos de más de 10 MB), y la síntesis se rehízo el 10-dic-2026 con ese texto. Antes, la síntesis de Frister desde el cap. 8 estaba armada sobre el índice, no sobre el texto. La entrada de Frister en `_COMPARATIVA_teoria_del_delito.json` y en `_CRITERIO_SELECCION_AUTOR.json` todavía es la vieja. Otto (62 MB, PDF
+**Estado de fuentes:** los 6 autores de línea están sintetizados. Frister: el PDF es escaneo desde la p. 163; el texto de ahí en adelante se obtuvo por OCR local (Tesseract) sobre pedazos del PDF de menos de 10 MB bajados de Drive (el conector no baja archivos de más de 10 MB), y la síntesis se rehízo el 10-dic-2026 con ese texto. Antes, la síntesis de Frister desde el cap. 8 estaba armada sobre el índice, no sobre el texto. Otto (62 MB, PDF
 no descargable por tamaño) se resolvió convirtiendo el PDF a Google Doc desde Drive
 ("Abrir con → Documentos de Google", que dispara OCR del lado de Google) y leyendo
 el documento resultante — método recomendado para cualquier libro grande futuro que
@@ -165,20 +170,17 @@ estaba armada sobre el índice. El 12-dic-2026 se rehízo todo con OCR local del
 pdf − 31) y se sumó `jakobs-imputacion-objetiva.txt` (*La imputación objetiva en el Derecho penal*,
 Ad-Hoc 1996). Falta la **Parte II** (apartados 14-33: culpabilidad, error de prohibición,
 tentativa, autoría y participación, omisión): en Drive no está. Serie de 10 episodios en
-`estudio/jakobs/`. Las entradas de Jakobs en `_COMPARATIVA_teoria_del_delito.json` y
-`_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
+`estudio/jakobs/`.
 
 Hilgendorf / Valerius: el `.txt` viejo llegaba a la p. 137 (extracción de Drive) y la síntesis vieja
 se apoyaba en el índice para los §§ 6-15. El 12-dic-2026 se completó el texto con OCR local
 (pp. 138-357, marcas `[p. N]`) y se rehízo la síntesis con el libro entero. Serie de 15 episodios en
-`estudio/hilgendorf/`. Sus entradas en `_COMPARATIVA_teoria_del_delito.json` y
-`_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
+`estudio/hilgendorf/`.
 
 Wessels: el `.txt` viejo terminaba en la p. 131 del pdf (mitad del § 5). El 13-dic-2026 se sacó el texto
 completo (626 pp., texto nativo, sin OCR) de una copia temporal del PDF en Drive compartida por enlace, que
 después se mandó a la papelera; página del libro = pdf − 55. La síntesis se rehízo con el libro entero
-(§§ 1-20). Serie de 20 episodios en `estudio/wessels/`. Sus entradas en `_COMPARATIVA_teoria_del_delito.json`
-y `_CRITERIO_SELECCION_AUTOR.json` todavía son las viejas.
+(§§ 1-20). Serie de 20 episodios en `estudio/wessels/`.
 
 Libros escaneados en general: si el PDF de Drive pesa más de 10 MB y no está compartido
 por enlace, pedir al usuario los pedazos de menos de 10 MB (así se hizo con Frister);

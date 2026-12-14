@@ -27,6 +27,7 @@ ETAPAS_LABEL = {
     "error_de_prohibicion": "Error de prohibición",
     "tentativa": "Tentativa",
     "autoria_participacion": "Autoría y participación",
+    "omision": "Omisión",
 }
 
 AUTOR_ORDEN = ["frister", "otto", "roxin", "jakobs", "wessels", "hilgendorf"]
@@ -102,6 +103,9 @@ def main():
     lineas.append("")
 
     if comparativa:
+        if comparativa.get("nota_revision"):
+            lineas.append(f"> **Revisión de la comparativa ({comparativa.get('revisado', 's/f')}):** {comparativa['nota_revision']}")
+            lineas.append("")
         for etapa in comparativa.get("etapas", []):
             nombre = ETAPAS_LABEL.get(etapa["etapa"], etapa["etapa"].replace("_", " ").capitalize())
             lineas.append(f"### {nombre}")
@@ -142,6 +146,9 @@ def main():
         lineas.append("")
         lineas.append(criterio.get("proposito", ""))
         lineas.append("")
+        if criterio.get("nota_revision"):
+            lineas.append(f"> **Revisión del criterio ({criterio.get('revisado', 's/f')}):** {criterio['nota_revision']}")
+            lineas.append("")
         lineas.append("**Recomendación por estamento (default, ver `doctrina/_CRITERIO_SELECCION_AUTOR.json` para el detalle y las excepciones por instituto específico):**")
         lineas.append("")
         for etapa_key, info in criterio.get("por_etapa", {}).items():
@@ -159,6 +166,9 @@ def main():
         lineas.append("")
         lineas.append(recs.get("proposito", ""))
         lineas.append("")
+        if recs.get("nota_revision"):
+            lineas.append(f"> **Revisión ({recs.get('revisado', 's/f')}):** {recs['nota_revision']}")
+            lineas.append("")
         for rec in recs.get("recomendaciones", []):
             caso_json = CASOS / rec["caso_id"] / "caso.json"
             if not caso_json.exists():
@@ -182,6 +192,9 @@ def main():
             lineas.append("")
             lineas.append(f"**Autor recomendado: {nombre_autor}.** {rec.get('justificacion', '')}")
             lineas.append("")
+            if rec.get("revision_2026_12_14"):
+                lineas.append(f"*Revisión 14-dic-2026: {rec['revision_2026_12_14']}*")
+                lineas.append("")
 
     contenido = "\n".join(lineas) + "\n"
     salida.write_text(contenido, encoding="utf-8")
